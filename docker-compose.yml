@@ -1,0 +1,29 @@
+services:
+  memgraph:
+    image: memgraph/memgraph-mage:latest
+    container_name: memgraph-electoral
+    ports:
+      - "7687:7687"   # Bolt protocol
+      - "7444:7444"   # Logs / Monitoring
+    environment:
+      - MEMGRAPH="--also-log-to-stderr=true"
+    volumes:
+      - mg_lib:/var/lib/memgraph
+      - mg_log:/var/log/memgraph
+    restart: unless-stopped
+
+  memgraph-lab:
+    image: memgraph/lab:latest
+    container_name: memgraph-lab-electoral
+    ports:
+      - "3000:3000"   # Memgraph Lab Web UI
+    environment:
+      - QUICK_CONNECT_MG_HOST=memgraph
+      - QUICK_CONNECT_MG_PORT=7687
+    depends_on:
+      - memgraph
+    restart: unless-stopped
+
+volumes:
+  mg_lib:
+  mg_log:

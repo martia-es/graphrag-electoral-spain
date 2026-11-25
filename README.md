@@ -1,0 +1,161 @@
+# GraphRAG Electoral 🗳️🕸️
+
+Sistema de **GraphRAG (Retrieval-Augmented Generation con Grafos de Conocimiento y Vectores)** aplicado al análisis comparativo de programas electorales en formato PDF.
+
+El proyecto combina dos capas en una única base de datos (**Memgraph 3.14**):
+1. **Grafo Documental / Vectorial**: Fragmentación con Docling y LangChain, guardando vectores de 1024 dimensiones generados localmente con **`BAAI/bge-m3`** y enlaces secuenciales (`NEXT`).
+2. **Grafo de Conocimiento Semántico**: Extracción con LLM (**Groq: `openai/gpt-oss-120b`**) de propuestas electorales concretas, temas clave y entidades, conectando partidos opuestos a través de conceptos comunes.
+
+---
+
+## 📐 Esquema del Grafo en Memgraph
+
+```
+     [Document] ──(:HAS_CHUNK)──► [Chunk] ──(:NEXT)──► [Chunk]
+                                     ▲
+                                     │ (:EXTRAIDA_DE)
+                                     │
+   [Partido] ──(:PROPONE)──► [Propuesta] ──(:SOBRE_TEMA)──► [Tema]
+                                     │
+                                     └──(:MENCIONA)────► [Entidad]
+```
+
+### Tipos de Nodos:
+- `(:Document)`: Datos del archivo PDF original.
+- `(:Chunk)`: Texto dividido del PDF + metadatos + **vector embedding** (`BAAI/bge-m3`, 1024 dims).
+- `(:Partido)`: Formación política (`PP`, `PSOE`, `VOX`, `Sumar`, `Podemos`, `Frente Amplio`).
+- `(:Propuesta)`: Medida política concreta extraída por el LLM.
+- `(:Tema)`: Área temática normalizada (`Vivienda`, `Fiscalidad`, `Sanidad`, `Empleo`, `Pensiones`, etc.).
+- `(:Entidad)`: Conceptos clave (`IRPF`, `Alquiler`, `SMI`, `Atención Primaria`, etc.).
+
+---
+
+## 🧠 Prompts y Modelos Pydantic (`src/prompts.py`)
+
+Todos los prompts y modelos de extracción están centralizados en [src/prompts.py](file:///Users/marta/Proyectos/GraphRAG%20electoral/src/prompts.py).
+
+El esquema y el prompt vigentes están en [src/prompts.py](src/prompts.py). Cada medida incluye una cita literal verificable y puede recoger acción, objetivo, destinatarios, instrumento, ámbito, plazo y cuantía cuando constan en el documento. El modelo de negocio, las reglas y las limitaciones están en [docs/modelo-grafo.md](docs/modelo-grafo.md).
+
+---
+
+## 🚀 Estructura del Proyecto
+
+```text
+├── docker-compose.yml       # Memgraph 3.14 (MAGE) + Memgraph Lab en Podman
+├── docs/                    # Programas electorales en PDF
+├── grafo.html               # Visualizador web interactivo autónomo (Canvas 2D)
+├── pyproject.toml           # Dependencias del proyecto (uv)
+├── .env                     # Variables de entorno (GROQ_API_KEY)
+└── src/
+    ├── main.py              # Ingesta, chunking con Docling, embeddings e indexación
+    ├── memgraph_store.py    # Clase de abstracción de Memgraph (vectores + grafo)
+    ├── prompts.py           # Prompts y esquemas Pydantic centralizados
+    ├── extract_knowledge.py # Extracción semántica con Groq -> Nodos Tema/Propuesta y Choques
+    ├── query_graphrag.py    # Motor de consultas analíticas y comparativas GraphRAG
+    └── export_graph_html.py # Exportador de Memgraph a grafo interactivo HTML
+```
+
+---
+
+## 🛠️ Cómo ejecutar el proyecto
+
+### 1. Iniciar base de datos Memgraph y visualizador
+```bash
+podman compose up -d
+```
+- **Bolt (Base de datos)**: `bolt://localhost:7687`
+- **Memgraph Lab (Web UI)**: [http://localhost:3000](http://localhost:3000)
+
+### 2. Procesar PDFs e indexar vectores (Docling + Bge-M3)
+```bash
+python src/main.py
+```
+
+El proceso integral indexa los PDF y después ejecuta el mismo extractor semántico que el comando del paso 3, sin límite de fragmentos. No es necesario ejecutar ambos comandos consecutivamente. El resumen distingue fragmentos procesados, vacíos y fallidos; un fallo produce una salida de error. La cobertura corresponde a los fragmentos indexados, no garantiza que la conversión del PDF o el LLM hayan recuperado todas las medidas.
+
+### 3. Extraer el Grafo de Conocimiento Semántico (Groq)
+```bash
+python src/extract_knowledge.py --limite 10  # piloto: primeros 10 fragmentos
+python src/extract_knowledge.py             # todos los fragmentos; consume llamadas LLM
+```
+
+La extracción no borra la capa anterior. Al combinar versiones puede haber duplicados: la migración y limpieza requieren revisión. La misma cita, acción y fragmento producen el mismo identificador, pero una extracción modificada puede crear otra propuesta. Las citas no verificables se descartan. Cada llamada fallida al LLM se reintenta hasta tres veces; si persiste cualquier fallo se muestran los identificadores y el comando devuelve un error. Una ejecución completa puede suponer muchas llamadas y coste. El análisis opcional `--relaciones` es experimental y compara hasta 15 propuestas por tema; las nuevas relaciones quedan pendientes de revisión. No constituye un análisis exhaustivo.
+
+### 4. Generar y Visualizar el Grafo Interactivo en HTML
+Exporta directamente todo el conocimiento de Memgraph a un archivo HTML autónomo (`grafo.html`) con física interactiva en Canvas 2D, filtros de partidos/temas, aristas de conflicto/acuerdo, zoom, buscador y panel lateral:
+```bash
+python src/export_graph_html.py
+open grafo.html
+```
+
+### 5. Consultas y Comparativas con GraphRAG
+Ejecuta preguntas analíticas que cruzan propuestas, consensos y discrepancias entre partidos:
+```bash
+python src/query_graphrag.py "Compara las propuestas de vivienda entre PP, Sumar y Podemos"
+python src/query_graphrag.py "¿Qué medidas proponen en Sanidad y Salud Mental?"
+```
+
+---
+
+### 6. UI web (Explorar, Comparar, Partidos, Preguntar, Propuesta)
+
+```bash
+uv run uvicorn api:app --app-dir src --port 8010
+# abrir http://localhost:8010
+```
+
+API en [src/api.py](src/api.py) (`/api/graph`, `/api/propuesta/{id}`, `/api/ask`) y frontend sin dependencias en [web/](web/). El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
+
+## 📊 Visualización en Memgraph Lab
+
+Abre **[http://localhost:3000](http://localhost:3000)** y navega a **Query Execution**.
+
+### Consultas Cypher útiles:
+
+#### 1. Ver qué propone cada partido sobre Vivienda:
+```cypher
+MATCH (t:Tema {nombre: 'Vivienda'})<-[r2:SOBRE_TEMA]-(pr:Propuesta)<-[r1:PROPONE]-(p:Partido)
+RETURN t, r2, pr, r1, p;
+```
+
+#### 2. Ver todas las propuestas y temas conectados:
+```cypher
+MATCH (p:Partido)-[r1:PROPONE]->(pr:Propuesta)-[r2:SOBRE_TEMA]->(t:Tema)
+RETURN p, r1, pr, r2, t;
+```
+
+#### 3. Búsqueda semántica vectorial combinada con Grafo:
+```cypher
+CALL vector_search.search('chunk_index', 3, $query_vector)
+YIELD node, similarity
+OPTIONAL MATCH (pr:Propuesta)-[:EXTRAIDA_DE]->(node)
+OPTIONAL MATCH (pr)-[:SOBRE_TEMA]->(t:Tema)
+RETURN node.partido, node.text, pr.texto, t.nombre, similarity;
+```
+
+### Estilo visual recomendado (Pestaña "Graph Style editor"):
+```javascript
+@NodeStyle HasLabel(node, "Tema") {
+  color: #10b981
+  size: 14
+  label: Property(node, "nombre")
+}
+
+@NodeStyle HasLabel(node, "Partido") {
+  color: #3b82f6
+  size: 16
+  label: Property(node, "nombre")
+}
+
+@NodeStyle HasLabel(node, "Propuesta") {
+  color: #f59e0b
+  size: 8
+  label: Property(node, "texto")
+}
+
+@NodeStyle HasLabel(node, "Entidad") {
+  color: #8b5cf6
+  size: 7
+  label: Property(node, "nombre")
+}
+```
