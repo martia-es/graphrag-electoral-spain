@@ -1,0 +1,1454 @@
+{
+  "total_propuestas": 6316,
+  "total_estratos": 54,
+  "muestra": [
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Educación",
+        "total": 79
+      },
+      "id": "prop_7721711660abb0c250530779",
+      "partido": "Frente Amplio",
+      "texto": "Impulsar la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico.",
+      "cita": "la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico",
+      "accion": "Promover la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_1059",
+          "seccion": "18.6. Más memoria democrática para el reconocimiento, la justicia y la reparación",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "- Educación y transmisión intergeneracional de la memoria: Desarrollaremos programas educativos y culturales que conecten a las nuevas generaciones con los testimonios de quienes vivieron la Guerra Civil, la dictadura y la Transición. Promoveremos proyectos intergeneracionales, recursos didácticos sobre la historia contemporánea, visitas a lugares de memoria y la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico y"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Empleo",
+        "total": 200
+      },
+      "id": "prop_9cf656e67f42a0c640c4076c",
+      "partido": "Frente Amplio",
+      "texto": "Eliminar los recortes y transformar el programa en un sistema público que ayude a cuidar a los niños y a otras personas que necesitan atención.",
+      "cita": "revertiremos los recortes para convertirlo en un auténtico sistema público de apoyo a los cuidados",
+      "accion": "Revertir los recortes y crear un sistema público de apoyo a los cuidados",
+      "modelo": null,
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_188",
+          "seccion": "Educación Infantil (0-3 años), becas y Plan Corresponsables",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "- 6 niños y niñas entre 1 y 2 años\n- 8 niños y niñas entre 2 y 3 años\n- Garantizaremos el acceso gratuito y universal a servicios de conciliación para todas las familias con hijos e hijas menores de edad. Para ello aumentaremos un 20 % la financiación del Plan Corresponsables, extraescolares, campamentos y demás servicios de conciliación, y revertiremos los recortes para convertirlo en un auténtico sistema público de apoyo a los cuidados."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Fiscalidad",
+        "total": 205
+      },
+      "id": "prop_6aa6ced8fc0f74508a60b25c",
+      "partido": "Frente Amplio",
+      "texto": "Calcular el Impuesto de Sucesiones y Donaciones con un valor de referencia actualizado para los bienes. Este impuesto se paga al heredar o recibir donaciones.",
+      "cita": "el de Sucesiones y Donaciones por un valor normativo actualizado",
+      "accion": "Computar el Impuesto de Sucesiones y Donaciones por un valor normativo actualizado",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_755",
+          "seccion": "11.2. Condonación de deuda y prohibición del dumping fiscal",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "- Las rebajas fiscales autonómicas no las pagará el resto del país. El Impuesto sobre el Patrimonio se computará en el sistema por lo que se recaudaría sin las bonificaciones de cada comunidad, y el de Sucesiones y Donaciones por un valor normativo actualizado. Además, fijaremos por ley un mínimo común de tributación en ambos impuestos en todo el territorio. Las deducciones autonómicas del IRPF dejarán de poder aplicarse para beneficiar a los que más tienen. Quien regale impuestos a los más"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Medio Ambiente",
+        "total": 311
+      },
+      "id": "prop_515b10fb1019c8f1739372a7",
+      "partido": "Frente Amplio",
+      "texto": "Usar la energía renovable del país para cambiar la forma en que producimos, con una política industrial verde.",
+      "cita": "Aprovecharemos el potencial renovable de España para transformar nuestro modelo productivo gracias a una política industrial verde",
+      "accion": "Implementar una política industrial verde para transformar el modelo productivo usando el potencial renovable",
+      "modelo": null,
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_48",
+          "seccion": "Introducción",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "5. Una transición ecológica justa para reindustrializar el país y vivir mejor. Actuaremos contra la emergencia climática con valentía e inversión pública, dedicando el 3,5 % del PIB anual. Aprovecharemos el potencial renovable de España para transformar nuestro modelo productivo gracias a una política industrial verde, una banca pública estatal y un fondo soberano renovable que garanticen soberanía energética, empleo estable y electricidad barata. Democratizaremos la energía con intervención"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Otros",
+        "total": 626
+      },
+      "id": "prop_03eefc89f7c70c5e1845c1f1",
+      "partido": "Frente Amplio",
+      "texto": "Revisar los Acuerdos de 1979 con la Santa Sede y con las otras confesiones religiosas, incluida la legislación de privilegio que se deriva de ellos.",
+      "cita": "Revisaremos los Acuerdos de 1979 con la Santa Sede, así como con las otras confesiones religiosas, incluyendo la legislación de privilegio que se deriva de los mismos.",
+      "accion": "Revisar los Acuerdos de 1979 con la Santa Sede y con las otras confesiones religiosas, incluida la legislación de privilegio que se deriva de los mismos",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_1077",
+          "seccion": "18.8. Laicidad del Estado",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "## 18.8. Laicidad del Estado  \n- Derogaremos exenciones del IBI a bienes confesionales no destinados al culto.\n- Revisaremos los Acuerdos de 1979 con la Santa Sede, así como con las otras confesiones religiosas, incluyendo la legislación de privilegio que se deriva de los mismos. Modificaremos los arts. 16 y 27 de la Constitución.\n- Autofinanciación y supresión de las exenciones y beneficios fiscales de las confesiones religiosas, con especial atención a la exención del IBI."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Pensiones",
+        "total": 19
+      },
+      "id": "prop_b238432e60618ee78c72990e",
+      "partido": "Frente Amplio",
+      "texto": "Incluir en la Constitución que ninguna pensión pueda ser inferior al SMI (salario mínimo interprofesional).",
+      "cita": "que ninguna sea inferior al SMI",
+      "accion": "Ubicar en la Constitución que ninguna pensión sea inferior al SMI",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_430",
+          "seccion": "Blindaje constitucional del carácter público de las pensiones, de su revalorización y pensión mínima igual al SMI",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "## Blindaje constitucional del carácter público de las pensiones, de su revalorización y pensión mínima igual al SMI  \n- Reforzaremos el nivel de protección constitucional por la vía del procedimiento ordinario de reforma constitucional (artículo 167 CE). Para ello, ubicaremos el derecho a la pensión pública y su revalorización automática con arreglo al IPC, que ninguna sea inferior al SMI y que no se privatice la gestión de las pensiones pú-"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Sanidad",
+        "total": 119
+      },
+      "id": "prop_668b29f7c4f40ea6d838e4ab",
+      "partido": "Frente Amplio",
+      "texto": "Incrementar la cantidad de profesionales de salud mental, como psiquiatras y psicólogos, para alcanzar al menos 10 por cada 100.000 habitantes.",
+      "cita": "aumentaremos las ratios de profesionales (psiquiatría, psicología clínica, enfermería especializada, trabajo social, terapeutas y expertos por experiencia) hasta un mínimo de 10 por cada 100.000 habitantes",
+      "accion": "aumentaremos las ratios de profesionales (psiquiatría, psicología clínica, enfermería especializada, trabajo social, terapeutas y expertos por experiencia) hasta un mínimo de 10 por cada 100.000 habitantes",
+      "modelo": null,
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_206",
+          "seccion": "Salud mental y bienestar emocional",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "## Salud mental y bienestar emocional  \n- Inversión finalista en salud mental: Crearemos un fondo específico para la Red de Salud Mental Comunitaria y aumentaremos las ratios de profesionales (psiquiatría, psicología clínica, enfermería especializada, trabajo social, terapeutas y expertos por experiencia) hasta un mínimo de 10 por cada 100.000 habitantes."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Seguridad",
+        "total": 97
+      },
+      "id": "prop_b79e128be5462fc5ebd41c2c",
+      "partido": "Frente Amplio",
+      "texto": "Extender la asistencia jurídica gratuita a víctimas de violencia sexual y vicaria.",
+      "cita": "víctimas de violencia sexual y vicaria",
+      "accion": "Extender el derecho a la asistencia jurídica gratuita a víctimas de violencia sexual y vicaria",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_1074",
+          "seccion": "18.7. Modernización, renovación y democratización del acceso al sistema judicial",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "- Justicia gratuita y turno de oficio: Ampliaremos el derecho a la asistencia jurídica gratuita y reforzaremos el turno de oficio, para que defenderse ante un tribunal no dependa de lo que cada persona tenga en la cuenta corriente. Subiremos los umbrales de renta que dan acceso al derecho y extenderemos el derecho a más colectivos: personas amenazadas de desahucio, víctimas de violencia sexual y vicaria, y personas migrantes en todos los procedimientos que afecten a sus derechos fundamentales."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "tema": "Vivienda",
+        "total": 133
+      },
+      "id": "prop_830c09a382f853f7880b3673",
+      "partido": "Frente Amplio",
+      "texto": "Hacer que la nueva Agencia Estatal de la Vivienda trabaje junto a las comunidades autónomas y los ayuntamientos que ya tengan equipos de inspección y sanción.",
+      "cita": "Se complementará y coordinará con las comunidades autónomas y ayuntamientos que ya dispongan de equipos de inspección y sanción",
+      "accion": "Complementar y coordinar la Agencia Estatal de la Vivienda con las comunidades autónomas y ayuntamientos que ya dispongan de equipos de inspección y sanción",
+      "modelo": null,
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "ProgramaFrenteAmplio_82",
+          "seccion": "Creación de la Agencia Estatal de la Vivienda (AEV) y del Registro Estatal de Arrendamientos (REA)",
+          "source": "ProgramaFrenteAmplio.pdf",
+          "texto": "- Constituiremos la Agencia Estatal de la Vivienda (AEV) como organismo público independiente dotado de un cuerpo especializado de inspección y capacidad sancionadora directa para imponer multas de hasta 1.000.000 € por infracciones graves a la normativa inmobiliaria. Se complementará y coordinará con las comunidades autónomas y ayuntamientos que ya dispongan de equipos de inspección y sanción."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Educación",
+        "total": 40
+      },
+      "id": "prop_9b1a80b255302907a30511b3",
+      "partido": "PP",
+      "texto": "Firmar los conciertos educativos por un mínimo de seis años en todas las etapas educativas.",
+      "cita": "Los conciertos durarán al menos seis años en todas las etapas",
+      "accion": "Establecer una duración mínima de seis años para los conciertos en todas las etapas",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_442",
+          "seccion": "4.7 ESPAÑA TENDRÁ SU MEJOR RESULTADO EN PISA EN CUATRO AÑOS",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "212 LOS PADRES ELEGIRÁN COLEGIO, Y NINGÚN CONCIERTO EDUCATIVO SE ELIMINARÁ DONDE HAYA DEMANDA SUFICIENTE. La demanda de las familias volverá a contar para programar las plazas, y se podrá elegir centro en todo el municipio de residencia, con criterios públicos. Los conciertos durarán al menos seis años en todas las etapas, con módulos que cubran el coste real, para que la plaza concertada sea gratuita de verdad."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Empleo",
+        "total": 75
+      },
+      "id": "prop_8810baa9dc54af139ac4d611",
+      "partido": "PP",
+      "texto": "Aprobar una clasificación profesional de los médicos y demás profesionales que reconozca su formación, su capacitación y su responsabilidad.",
+      "cita": "aprobaremos una clasificación profesional que reconozca su formación, su capacitación y su responsabilidad",
+      "accion": "Aprobar una clasificación profesional que reconozca la formación, la capacitación y la responsabilidad",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_456",
+          "seccion": "220 MEJORAREMOS LAS CONDICIONES DE LOS PROFESIONALES SANITARIOS Y REFORZARE-",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "de trabajo, la conciliación y la retribución de los médicos y demás profesionales, y aprobaremos una clasificación profesional que reconozca su formación, su capacitación y su responsabilidad. Atenderemos la singularidad de los médicos reconociendo un ámbito de negociación propio sobre sus condiciones laborales, sin menoscabo de los derechos del resto de profesionales sanitarios. Abordaremos la reducción de la duración de las guardias médicas mediante una planificación adecuada de los recursos"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Fiscalidad",
+        "total": 68
+      },
+      "id": "prop_9b38e53226f0bb7614683395",
+      "partido": "PP",
+      "texto": "Permitir que las familias con un enfermo de cáncer, ELA u otra enfermedad grave deduzcan en el IRPF (impuesto sobre la renta) los gastos acreditados derivados del tratamiento y los cuidados.",
+      "cita": "Las familias con un enfermo de cáncer, ELA u otra enfermedad grave se deducirán en el IRPF los gastos acreditados derivados del tratamiento y los cuidados.",
+      "accion": "Deducirse en el IRPF los gastos acreditados derivados del tratamiento y los cuidados",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_466",
+          "seccion": "220 MEJORAREMOS LAS CONDICIONES DE LOS PROFESIONALES SANITARIOS Y REFORZARE-",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "225 ALIVIAREMOS EL COSTE DE LA ENFERMEDAD PARA LOS PACIENTES Y SUS FAMILIAS. Las familias con un enfermo de cáncer, ELA u otra enfermedad grave se deducirán en el IRPF los gastos acreditados derivados del tratamiento y los cuidados. Mantendremos la prestación CUME para el cuidado de hijos con cáncer u otra enfermedad grave y su continuidad más allá de los 26 años en los supuestos previstos. Extenderemos a los funcionarios las mejoras de protección. Por ley, las personas celíacas tendrán una"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Medio Ambiente",
+        "total": 54
+      },
+      "id": "prop_992e98efff26842a0658668c",
+      "partido": "PP",
+      "texto": "Modernizar y ampliar los medios aéreos de lucha contra incendios.",
+      "cita": "modernizaremos y ampliaremos los medios aéreos",
+      "accion": "Modernizar y ampliar los medios aéreos",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_142",
+          "seccion": "50 REFORZAREMOS LOS MEDIOS Y LA PREPARACIÓN PARA AFRONTAR LAS EMERGENCIAS.",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "Aprobaremos un nuevo Plan Nacional de Emergencias que deje preparada una respuesta eficaz, profesional y coordinada con las Comunidades Autónomas y las entidades locales. Aumentaremos el número de brigadas integrales de lucha contra el fuego y modernizaremos y ampliaremos los medios aéreos. Aprobaremos una ley de coordinación de bomberos que refuerce su formación y coordinación. Estableceremos un mecanismo de habilitación nacional de Protección Civil y aumentaremos la colaboración con las"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Otros",
+        "total": 432
+      },
+      "id": "prop_7f91fd8947cf1a3508e688c1",
+      "partido": "PP",
+      "texto": "Crear una autoridad única que dirija toda la política migratoria: la entrada, la permanencia, el retorno y la integración de personas extranjeras. Esta autoridad coordinaría a los departamentos implicados y al resto de administraciones.",
+      "cita": "HABRÁ UNA AUTORIDAD ÚNICA PARA TODA LA POLÍTICA MIGRATORIA. Una autoridad única dirigirá la entrada, la permanencia, el retorno y la integración, y coordinará a los departamentos implicados y al resto de administraciones.",
+      "accion": "Crear una autoridad única para toda la política migratoria, que dirija la entrada, la permanencia, el retorno y la integración y coordine a los departamentos y administraciones.",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_107",
+          "seccion": "1.5 NUESTRO PAÍS RECUPERARÁ EL CONTROL DE SUS FRONTERAS",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "## 1.5 NUESTRO PAÍS RECUPERARÁ EL CONTROL DE SUS FRONTERAS  \n35 HABRÁ UNA AUTORIDAD ÚNICA PARA TODA LA POLÍTICA MIGRATORIA. Una autoridad única dirigirá la entrada, la permanencia, el retorno y la integración, y coordinará a los departamentos implicados y al resto de administraciones. Publicaremos cada año un informe sobre el efecto de la inmigración en el empleo, los salarios, la vivienda, los servicios públicos y las cuentas de la Seguridad Social."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Pensiones",
+        "total": 17
+      },
+      "id": "prop_81e5ff549ecfb32e47db2df3",
+      "partido": "PP",
+      "texto": "Aprobar una ley que proteja la caja única de la Seguridad Social. Las cotizaciones seguirán pagando las pensiones y las prestaciones en toda España, sin repartir los recursos por territorios.",
+      "cita": "Blindaremos legalmente la caja única de la Seguridad Social: las cotizaciones seguirán financiando las pensiones y prestaciones en toda España, sin dividir los recursos por territorios.",
+      "accion": "Blindar legalmente la caja única de la Seguridad Social",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_76",
+          "seccion": "18 BLINDAREMOS LA UNIDAD DE LA AGENCIA TRIBUTARIA Y LA CAJA ÚNICA DE LA SEGURIDAD",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "SOCIAL. La gestión de los tributos del Estado no se fragmentará más. Reforzaremos la participación de las Comunidades Autónomas en los órganos de dirección de la Agencia Tributaria para hacer más transparentes sus decisiones, preservando su unidad. Blindaremos legalmente la caja única de la Seguridad Social: las cotizaciones seguirán financiando las pensiones y prestaciones en toda España, sin dividir los recursos por territorios."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Sanidad",
+        "total": 53
+      },
+      "id": "prop_94935baf87acdb0dc1272932",
+      "partido": "PP",
+      "texto": "Reforzar la vacunación, los cribados, el diagnóstico precoz, los hábitos saludables y el envejecimiento activo.",
+      "cita": "refuerce la vacunación, los cribados, el diagnóstico precoz, los hábitos saludables y el envejecimiento activo",
+      "accion": "Reforzar la vacunación, los cribados, el diagnóstico precoz, los hábitos saludables y el envejecimiento activo",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_460",
+          "seccion": "220 MEJORAREMOS LAS CONDICIONES DE LOS PROFESIONALES SANITARIOS Y REFORZARE-",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "222 REFORZAREMOS LA PREVENCIÓN Y LA SALUD PÚBLICA. Vivir más años es una conquista que exige planificar la sanidad a largo plazo. Invertir a tiempo en prevención nos puede permitir ganar años de vida con salud, ahorrando sufrimiento y gasto en el futuro. Por eso, acordaremos con las Comunidades Autónomas una estrategia que garantice servicios preventivos comunes en toda España y refuerce la vacunación, los cribados, el diagnóstico precoz, los hábitos saludables y el envejecimiento activo."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Seguridad",
+        "total": 131
+      },
+      "id": "prop_1521db1081a194fe38d2df22",
+      "partido": "PP",
+      "texto": "Reforzar físicamente la frontera de Ceuta.",
+      "cita": "Fortaleceremos físicamente la frontera y reclamaremos la cooperación de Marruecos en las readmisiones.",
+      "accion": "Fortalecer físicamente la frontera",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_66",
+          "seccion": "1.3 EL ESTADO ESTARÁ PRESENTE EN TODA ESPAÑA",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "13 RECUPERAREMOS LA NORMALIDAD EN CEUTA Y ASEGURAREMOS SU FUTURO. Resolver la crisis de Ceuta será una prioridad desde el primer Consejo de Ministros. Procederemos a las devoluciones de quienes entraron ilegalmente y no tengan derecho a permanecer en España. Fortaleceremos físicamente la frontera y reclamaremos la cooperación de Marruecos en las readmisiones. Aprobaremos el Plan de Reactivación de Ceuta para que el respaldo del Estado continúe después de la emergencia. Reforzaremos la plantilla"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "tema": "Vivienda",
+        "total": 43
+      },
+      "id": "prop_e0d07b4a0d23b0437d229a09",
+      "partido": "PP",
+      "texto": "Reformar la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo de una vivienda ocupada.",
+      "cita": "Reformaremos la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo.",
+      "accion": "Reformar la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_355",
+          "seccion": "152 FORMAREMOS E INCORPORAREMOS A LOS PROFESIONALES QUE NECESITA LA CONSTRUC-",
+          "source": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+          "texto": "157 EL OCUPA SALDRÁ EN 48 HORAS POR ORDEN JUDICIAL. Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día. Reformaremos la Ley de Propiedad Horizontal para que las comunidades de propietarios puedan pedir al juez el desalojo. Quien tenga su vivienda ocupada no estará obligado a pagar el agua, la luz, el gas ni los impuestos de esa vivienda mientras dure la ocupación. Se declarará nulo el empadronamiento del ocupa. Endureceremos las penas para"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Educación",
+        "total": 70
+      },
+      "id": "prop_91159fb794fdf2c9bd77baf7",
+      "partido": "PSOE",
+      "texto": "Garantizar una educación pública y gratuita desde los 0 a los 18 años. Es una aspiración del partido que aparece en el texto como parte de su visión de país.",
+      "cita": "una educación pública y gratuita de los 0 a los 18 años",
+      "accion": "Garantizar educación pública y gratuita de los 0 a los 18 años",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_399",
+          "seccion": "LA FUERZA DA GENTE.",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "Aspiramos a consolidar un Estado de bienestar que acompañe a cada persona en todas las etapas de su vida. Un país donde la igualdad de oportunidades esté garantizada y donde ni la cuna, ni el patrimonio familiar, ni el código postal determinen el futuro de nadie: con una sanidad pública que llegue a tiempo, una educación pública y gratuita de los 0 a los 18 años, y un sistema comunitario de cuidados que no deje solas a las familias ni a las personas mayores. Todo ello es posible gracias a una"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Empleo",
+        "total": 129
+      },
+      "id": "prop_9d6df819191167d33fbc0345",
+      "partido": "PSOE",
+      "texto": "Evaluar cada cierto tiempo los resultados de las políticas de empleo para comprobar si generan más oportunidades de trabajo.",
+      "cita": "Evaluar periódicamente los resultados para comprobar si las medidas se traducen en más oportunidades de empleo.",
+      "accion": "Evaluar periódicamente los resultados de las medidas para comprobar si generan más oportunidades de empleo",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_378",
+          "seccion": "LA AFUERZA LDA GENTE.",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "122. Reforzar las políticas activas de empleo. Mejorar las PAE para que sean más eficaces con el objetivo de alcanzar el pleno empleo. Evaluar periódicamente los resultados para comprobar si las medidas se traducen en más oportunidades de empleo."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Fiscalidad",
+        "total": 54
+      },
+      "id": "prop_f8e2f528765fbdb02e41e279",
+      "partido": "PSOE",
+      "texto": "Hacer que los ultrarricos y las grandes empresas paguen los impuestos que les corresponden.",
+      "cita": "Y que los ultrarricos y las grandes empresas contribuyan con los impuestos que les corresponden",
+      "accion": "Lograr que los ultrarricos y las grandes empresas contribuyan con los impuestos que les corresponden",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_324",
+          "seccion": "Un país que protege: mejores salarios, trabajo digno y menos desigualdad",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "Y queremos que la prosperidad se reparta de forma más justa. Que quienes trabajan puedan vivir dignamente de su salario. Que nuestros mayores mantengan su poder adquisitivo. Que los jóvenes puedan acceder a una vivienda. Que las familias tengan más seguridad y más oportunidades. Y que los ultrarricos y las grandes empresas contribuyan con los impuestos que les corresponden. Porque una economía fuerte no es aquella en la que unos pocos acumulan cada vez más, sino aquella en la que la mayoría"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Medio Ambiente",
+        "total": 117
+      },
+      "id": "prop_4af5b6b8ef6e979736920483",
+      "partido": "PSOE",
+      "texto": "Proponer un Pacto de Estado frente a la Emergencia Climática, que serviría como hoja de ruta para que el país sea más resistente a los fenómenos extremos del cambio climático.",
+      "cita": "Nuestra propuesta de Pacto de Estado frente a la Emergencia Climática sirve como hoja de ruta para hacernos más resilientes",
+      "accion": "Elaborar un Pacto de Estado frente a la Emergencia Climática como hoja de ruta",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_549",
+          "seccion": "Anticiparnos a la emergencia climática para proteger mejor",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "## Anticiparnos a la emergencia climática para proteger mejor  \nAnte incrementos de temperaturas, lluvias más torrenciales y sequías e incendios más intensos, anticiparse a los fenómenos extremos del cambio climático es la mejor forma de proteger a la población. Nuestra propuesta de Pacto de Estado frente a la Emergencia Climática sirve como hoja de ruta para hacernos más resilientes, salvar vidas y reducir daños."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Otros",
+        "total": 371
+      },
+      "id": "prop_df12a22d653747fc9edb06a3",
+      "partido": "PSOE",
+      "texto": "Ampliar la transparencia sobre el patrimonio, las actividades y las incompatibilidades de los cargos públicos. Es decir, que se conozca mejor qué bienes tienen, a qué se dedican y qué actividades no pueden realizar.",
+      "cita": "ampliar la transparencia del patrimonio, las actividades y las incompatibilidades de los cargos públicos",
+      "accion": "ampliar la transparencia del patrimonio, las actividades y las incompatibilidades de los cargos públicos",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_796",
+          "seccion": "Compromisos",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "446. Aprobar una ley de grupos de interés, con registro obligatorio, publicidad de sus reuniones y huella normativa, y ampliar la transparencia del patrimonio, las actividades y las incompatibilidades de los cargos públicos.\n447. Incorporar por ley el programa Cumpliendo, para que las diferentes administraciones rindan cuentas del cumplimiento de sus compromisos."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Pensiones",
+        "total": 32
+      },
+      "id": "prop_6ed4010cef83f075a2d13054",
+      "partido": "PSOE",
+      "texto": "Acabar poco a poco con la alternatividad de las mutualidades, de modo que queden solo para la previsión social complementaria (ahorro privado para la jubilación que va más allá de la pensión pública).",
+      "cita": "poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria.",
+      "accion": "Poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_370",
+          "seccion": "LA FUERZA DA GENTE.",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "116. Garantizar la protección social de los profesionales autónomos. Desarrollar reglamentariamente la pasarela al RETA prevista en la Ley 2/2026, garantizando el reconocimiento de los recursos acumulados en las mutualidades alternativas para acceder a pensiones suficientes y mejorar las prestaciones futuras. Asimismo, poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Sanidad",
+        "total": 67
+      },
+      "id": "prop_50825ac132da18ab6bce6393",
+      "partido": "PSOE",
+      "texto": "Desplegar el Plan Sonríe, un plan de salud bucodental pública (salud de la boca y los dientes).",
+      "cita": "Desplegar el Plan Sonríe: salud bucodental pública.",
+      "accion": "Desplegar el Plan Sonríe: salud bucodental pública",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_423",
+          "seccion": "Compromisos",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "## Compromisos  \n136. Acabar con las listas de espera, consolidando una financiación pública de la 136  \nsanidad en torno al 7% del PIB, reforzando el carácter público del Sistema Nacional de Salud y aumentando progresivamente la inversión en prevención hasta converger con la media europea.  \n137. Desplegar el Plan Sonríe: salud bucodental pública. La mayoría de los adultos 137"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Seguridad",
+        "total": 86
+      },
+      "id": "prop_cbb6660881300e311109c9cc",
+      "partido": "PSOE",
+      "texto": "Incorporar la evacuación y el rescate de animales en la protección civil ante emergencias.",
+      "cita": "Incorporar evacuación y rescate animal en protección civil ante emergencias",
+      "accion": "Incorporar evacuación y rescate animal en protección civil ante emergencias",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_595",
+          "seccion": "Compromisos",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "297. Reforzar la protección y el cuidado a los animales de compañía. Incorporaremos a los animales a la legislación de violencia vicaria con protocolos en violencia de género, impulsaremos una Estrategia Estatal de abandono cero con adopción responsable y facilitaremos la convivencia con animales de compañía y asistencia.\n298. Incorporar evacuación y rescate animal en protección civil ante emergencias."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "tema": "Vivienda",
+        "total": 107
+      },
+      "id": "prop_a9a23e2fdf044f9b1254786c",
+      "partido": "PSOE",
+      "texto": "Hacer que las viviendas construidas con dinero de la Administración General del Estado nunca puedan usarse para la especulación, y que sigan siendo públicas para siempre.",
+      "cita": "que las viviendas que se construyan con recursos de la Administración General del Estado nunca puedan servir a la especulación",
+      "accion": "Impedir que las viviendas construidas con recursos de la Administración General del Estado sirvan a la especulación",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "PROGRAMAPSOE29N26_244",
+          "seccion": "Una política ambiciosa para garantizar el derecho a la vivienda LA FUERZA DA GENTE.",
+          "source": "PROGRAMAPSOE29N26.pdf",
+          "texto": "Y lo hemos hecho priorizando la vivienda pública y protegida, y a precios asequibles. El ritmo de construcción de vivienda protegida ha aumentado un 125% en términos anualizados desde 2018. Esas son las viviendas que van a dar respuesta a la clase media y trabajadora, no los áticos de lujo. Además, hemos introducido un cambio sustancial: que las viviendas que se construyan con recursos de la Administración General del Estado nunca puedan servir a la especulación. Vivienda pública para siempre."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Educación",
+        "total": 174
+      },
+      "id": "prop_e9b4afca1b1b9721254da53c",
+      "partido": "Podemos",
+      "texto": "Paralizar la concesión de nuevas licencias privadas para centros de Educación Infantil de 0 a 3 años.",
+      "cita": "paralizaremos la concesión de nuevas licencias privadas",
+      "accion": "Paralizar la concesión de nuevas licencias privadas",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_558",
+          "seccion": "SERVICIOS PÚBLICOS PARA GARANTIZAR VIDAS DIGNAS",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "allí donde exista demanda, hasta cubrir la totalidad de las necesidades de escolarización en Formación Profesional. En Educación Infantil de 0 a 3 años, construiremos en un plazo máximo de cuatro años todas las plazas públicas necesarias para garantizar una cobertura universal, gratuita y de gestión pública directa. Para ello, paralizaremos la concesión de nuevas licencias privadas y estableceremos vías de incorporación voluntaria a la red pública para las pequeñas empresas y personas autónomas"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Empleo",
+        "total": 170
+      },
+      "id": "prop_7c0987325db92be44d0db803",
+      "partido": "Podemos",
+      "texto": "Garantizar que se apliquen de verdad los protocolos contra el acoso laboral y la violencia de género en las instituciones científicas, tanto públicas como privadas.",
+      "cita": "Garantizaremos la aplicación efectiva de los protocolos contra el acoso laboral y la violencia de género en las instituciones científicas públicas y privadas.",
+      "accion": "Garantizar la aplicación efectiva de los protocolos contra el acoso laboral y la violencia de género en las instituciones científicas públicas y privadas",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_616",
+          "seccion": "Podemos",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "avanzaremos hacia la elección democrática de los equipos directivos de los centros de investigación mediante sufragio directo de sus trabajadores y trabajadoras. Garantizaremos la aplicación efectiva de los protocolos contra el acoso laboral y la violencia de género en las instituciones científicas públicas y privadas."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Fiscalidad",
+        "total": 73
+      },
+      "id": "prop_5f7e4b97fdcfd2ae0b9a57bb",
+      "partido": "Podemos",
+      "texto": "Quitar los beneficios fiscales que hoy se aplican en el IRPF (el impuesto sobre la renta de las personas físicas) a los propietarios que alquilan sus viviendas. El partido quiere hacerlo para frenar la compra de viviendas como inversión especulativa y para que más viviendas salgan al mercado y bajen los precios.",
+      "cita": "Derogaremos los beneficios fiscales aplicados en el IRPF a los caseros para desincentivar la inversión especulativa en vivienda y movilizar todas esas viviendas para bajar los precios.",
+      "accion": "Derogar los beneficios fiscales aplicados en el IRPF a los caseros",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_141",
+          "seccion": "Podemos",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "58. Eliminar los regalos fiscales a los propietarios de viviendas. Derogaremos los beneficios fiscales aplicados en el IRPF a los caseros para desincentivar la inversión especulativa en vivienda y movilizar todas esas viviendas para bajar los precios.\n59. Establecer progresividad en el IBI. Introduciremos tramos en el IBI en función del número de viviendas de las que el propietario sea titular, con el fin de desincentivar la acumulación de propiedad inmobiliaria."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Medio Ambiente",
+        "total": 273
+      },
+      "id": "prop_0a435a0cd37b5a2f84a64243",
+      "partido": "Podemos",
+      "texto": "Implantar en la ley sistemas de depósito, devolución y retorno de envases.",
+      "cita": "implantará sistemas de depósito, devolución y retorno de envases",
+      "accion": "Implantar sistemas de depósito, devolución y retorno de envases",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_702",
+          "seccion": "PLANETA SOLO HAY UNO",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "326. Una ley de residuo cero. Una ley de economía circular prohibirá los plásticos de un solo uso, implantará sistemas de depósito, devolución y retorno de envases y fijará objetivos de reutilización y reciclaje de más del 90 % en algunas líneas, respetando la jerarquía: prevenir, reutilizar, reciclar y, solo al final, eliminar o quemar. Habrá incentivos a los territorios que reciclen más del 60 %, sanciones a las grandes empresas y administraciones negligentes y límites a exportar residuos a"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Otros",
+        "total": 607
+      },
+      "id": "prop_ae2ed654462785778df60188",
+      "partido": "Podemos",
+      "texto": "Impulsar una revisión de las relaciones diplomáticas con el gobierno sirio. El partido quiere que se revisen las relaciones oficiales entre España y el gobierno de Siria.",
+      "cita": "Impulsaremos una revisión de las relaciones diplomáticas con el gobierno sirio.",
+      "accion": "Impulsar una revisión de las relaciones diplomáticas con el gobierno sirio",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_188",
+          "seccion": "PAZ. PARAR LAS GUERRAS.",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "más allá de las propuestas de la Administración estadounidense y apoyaremos los procesos democráticos de defensa de los derechos fundamentales para el pueblo kurdo basados en el respeto a la soberanía de los pueblos y la no injerencia. Impulsaremos una revisión de las relaciones diplomáticas con el gobierno sirio."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Pensiones",
+        "total": 39
+      },
+      "id": "prop_657d2e01168b3e10afacd10f",
+      "partido": "Podemos",
+      "texto": "Hacer compatible la pensión de viudedad con la pensión de jubilación para las parejas de hecho, en las mismas condiciones que en el matrimonio. Así se eliminarían las discriminaciones entre tipos de convivencia.",
+      "cita": "Garantizaremos la compatibilidad de la pensión de viudedad con la pensión de jubilación para las parejas de hecho, en igualdad de condiciones que en el matrimonio, eliminando las discriminaciones y asegurando la protección económica de todas las formas de convivencia familiar.",
+      "accion": "Garantizar la compatibilidad de la pensión de viudedad con la pensión de jubilación para las parejas de hecho, en igualdad de condiciones que en el matrimonio",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_291",
+          "seccion": "TRABAJAR MENOS PARA VIVIR MEJOR.",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "132. Garantizar la igualdad de derechos de las parejas de hecho en las pensiones de viudedad. Garantizaremos la compatibilidad de la pensión de viudedad con la pensión de jubilación para las parejas de hecho, en igualdad de condiciones que en el matrimonio, eliminando las discriminaciones y asegurando la protección económica de todas las formas de convivencia familiar. Además, reconocernos la pensión de viudedad a las parejas de hecho que enviudaron antes de la existencia de los registros"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Sanidad",
+        "total": 168
+      },
+      "id": "prop_b61919031b51d4247344abec",
+      "partido": "Podemos",
+      "texto": "Regular los protocolos de seguimiento de los tratamientos para que no se conviertan en obstáculos al acceso ni al mantenimiento de los tratamientos.",
+      "cita": "regulará los protocolos de seguimiento para que no se conviertan en obstáculos al acceso o mantenimiento de los tratamientos",
+      "accion": "Regular los protocolos de seguimiento para que no se conviertan en obstáculos al acceso o mantenimiento de los tratamientos",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_659",
+          "seccion": "300. Acabar con la privatización y recuperar la sanidad para lo público.",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "procedimientos y la participación de pacientes, profesionales sanitarios e investigadores, y regulará los protocolos de seguimiento para que no se conviertan en obstáculos al acceso o mantenimiento de los tratamientos. Asimismo, estableceremos criterios transparentes y verificables para fijar los precios de los medicamentos financiados por el Sistema Nacional de Salud, teniendo en cuenta los costes reales de investigación, desarrollo y producción, la inversión pública realizada y la"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Seguridad",
+        "total": 100
+      },
+      "id": "prop_864726f5ec5d10fd4c51e9fe",
+      "partido": "Podemos",
+      "texto": "Garantizar que el Plan Camino tenga continuidad y presupuesto suficiente para ofrecer alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, y a las mujeres en contextos de prostitución.",
+      "cita": "Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino para garantizar alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, así como a las mujeres en contextos de prostitución.",
+      "accion": "Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_361",
+          "seccion": "150. Paquete integral de avances en derechos LGTBIQA+ y protección contra la LGTBIfobia.",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "160. Presupuesto estable para el Plan Camino. Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino para garantizar alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, así como a las mujeres en contextos de prostitución. Se reforzarán los recursos destinados a su atención integral, acceso a vivienda, formación, inserción sociolaboral y autonomía económica, garantizando la financiación plurianual de las entidades especializadas que las"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "tema": "Vivienda",
+        "total": 106
+      },
+      "id": "prop_4c904591da132c5af97c151c",
+      "partido": "Podemos",
+      "texto": "Perseguir la discriminación en el acceso al alquiler por motivos como el origen, la nacionalidad, la situación administrativa, la religión o la orientación sexual, entre otros. Impedir que se rechace a personas por esas razones.",
+      "cita": "Perseguiremos especialmente la discriminación racista, capacitista, xenófoba y LGTBIfóbica en el acceso al alquiler, impidiendo que se rechace a personas por su origen, nacionalidad o situación administrativa, racialización, orientación ideológica, religión, orientación sexual, edad,",
+      "accion": "Perseguir la discriminación racista, capacitista, xenófoba y LGTBIfóbica en el acceso al alquiler, impidiendo que se rechace a personas por su origen, nacionalidad o situación administrativa, racialización, orientación ideológica, religión, orientación sexual, edad",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "programa-electoral-paz-casa-y-trabajo_64",
+          "seccion": "LAS CASAS SON PARA VIVIR.",
+          "source": "programa-electoral-paz-casa-y-trabajo.pdf",
+          "texto": "- Reforzaremos los derechos de las personas inquilinas y cerraremos las vías de fraude utilizadas por inmobiliarias y propietarios para imponer cobros encubiertos, garantías desproporcionadas y cláusulas abusivas. Perseguiremos especialmente la discriminación racista, capacitista, xenófoba y LGTBIfóbica en el acceso al alquiler, impidiendo que se rechace a personas por su origen, nacionalidad o situación administrativa, racialización, orientación ideológica, religión, orientación sexual, edad,"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Educación",
+        "total": 45
+      },
+      "id": "prop_01db7d8917e67eb9a0d66b7d",
+      "partido": "Sumar",
+      "texto": "Aprobar una ley básica que reduzca poco a poco el número máximo de alumnos por aula: 20 en Infantil y Primaria, y 25 en ESO y Bachillerato. Habrá límites específicos en Formación Profesional.",
+      "cita": "Aprobar una ley básica que reduzca progresivamente las ratios máximas a 20 estudiantes por aula en Infantil y Primaria y 25 en ESO y Bachillerato, con límites específicos en Formación Profesional.",
+      "accion": "Aprobar una ley básica que reduzca progresivamente las ratios máximas a 20 estudiantes por aula en Infantil y Primaria y 25 en ESO y Bachillerato, con límites específicos en Formación Profesional.",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_225",
+          "seccion": "Educación equitativa, inclusiva y de calidad",
+          "source": "Castellano.pdf",
+          "texto": "- 03 Reducir las ratios y reforzar la atención individualizada al alumnado. Aprobar una ley básica que reduzca progresivamente las ratios máximas a 20 estudiantes por aula en Infantil y Primaria y 25 en ESO y Bachillerato, con límites específicos en Formación Profesional. El alumnado con necesidades educativas especiales computará como dos plazas y se establecerán reducciones adicionales en centros de especial complejidad. Garantizar un profesional de orientación educativa por cada 250"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Empleo",
+        "total": 57
+      },
+      "id": "prop_979a6cf2fd64b6004d7715a7",
+      "partido": "Sumar",
+      "texto": "Impulsar un Plan Estatal de Empleo Sénior, es decir, un plan de alcance estatal para ayudar a las personas mayores de 50 años a encontrar y mantener trabajo. Incluiría incentivos (ayudas) para la contratación estable de estas personas, programas de formación y recualificación profesional (aprender nuevas habilidades para cambiar de trabajo o adaptarse), medidas contra el edadismo laboral (la discriminación por edad en el trabajo) y servicios especializados de orientación laboral.",
+      "cita": "Impulsar un Plan Estatal de Empleo Sénior que contemple incentivos a la contratación estable de personas mayores de 50 años, programas específicos de formación y recualificación profesional, medidas contra el edadismo laboral y servicios especializados de orientación laboral",
+      "accion": "Impulsar un Plan Estatal de Empleo Sénior con incentivos a la contratación estable, programas de formación y recualificación, medidas contra el edadismo laboral y servicios de orientación laboral",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_81",
+          "seccion": "Mayores",
+          "source": "Castellano.pdf",
+          "texto": "- 02 Impulsar un Plan Estatal de Empleo Sénior que contemple incentivos a la contratación estable de personas mayores de 50 años, programas específicos de formación y recualificación profesional, medidas contra el edadismo laboral y servicios especializados de orientación laboral. Asimismo, en las contrataciones públicas deberán introducirse criterios sociales que valoren la incorporación de trabajadores mayores de 50 años como elemento de responsabilidad social y cohesión intergeneracional."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Fiscalidad",
+        "total": 23
+      },
+      "id": "prop_96d8163473ad71e2752e976b",
+      "partido": "Sumar",
+      "texto": "Establecer que las grandes fortunas, las personas con más de 50 millones de euros en patrimonio neto, paguen al menos un 3 % de impuestos efectivos sobre ese patrimonio, para 2027. Se trata de una medida nueva.",
+      "cita": "Grandes patrimonios (> 50 M€ netos)             | Medida nueva                   | Tributación efectiva mínima del 3 %",
+      "accion": "Establecer una tributación efectiva mínima del 3 % para los grandes patrimonios",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_142",
+          "seccion": "Así podrás comprobar si cumplimos",
+          "source": "Castellano.pdf",
+          "texto": "| Presión fiscal                                  | 37,1 % del PIB Eurostat · 2024 | Converger con la media de la zona euro, con más progresividad |    2030 |\n| Recursos de inspección de la Agencia Tributaria | Medida nueva                   | +40 %                                                         |    2028 |\n| Grandes patrimonios (> 50 M€ netos)             | Medida nueva                   | Tributación efectiva mínima del 3 %                           |    2027 |"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Medio Ambiente",
+        "total": 68
+      },
+      "id": "prop_32994f00056fc4e467f98925",
+      "partido": "Sumar",
+      "texto": "Desarrollar la Ley de Restauración de la Naturaleza para recuperar los ecosistemas terrestres y marinos. Según el texto, esto tiene impacto en el bienestar de las personas.",
+      "cita": "Desarrollo de la Ley de Restauración de la Naturaleza para recuperar los ecosistemas terrestres y marinos",
+      "accion": "Desarrollar la Ley de Restauración de la Naturaleza",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_274",
+          "seccion": "Cuidado del planeta y la biodiversidad",
+          "source": "Castellano.pdf",
+          "texto": "2. Desarrollo de la Ley de Restauración de la Naturaleza para recuperar los ecosistemas terrestres y marinos que impacta en el bienestar de las personas. Crear una Red Estatal de Corredores Ecológicos que conecte los espacios de la Red Natura"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Otros",
+        "total": 208
+      },
+      "id": "prop_356fb7e7a00309bf6108e02d",
+      "partido": "Sumar",
+      "texto": "Que los consejos de juventud tengan que ser consultados antes de aprobar normas que les afecten. Es decir, deben ser consultados antes de que se aprueben normas que afecten a los jóvenes.",
+      "cita": "los consejos de juventud tengan que ser consultados antes de aprobar normas que les afecten",
+      "accion": "Consultar a los consejos de juventud antes de aprobar normas que afecten a la juventud",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_117",
+          "seccion": "Jóvenes",
+          "source": "Castellano.pdf",
+          "texto": "5. Leyes que miren a quienes las van a vivir. Que cada ley importante incluya un informe de su impacto en la juventud y que los consejos de juventud tengan que ser consultados antes de aprobar normas que les afecten."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Pensiones",
+        "total": 19
+      },
+      "id": "prop_db0c197fa9d56314158d62da",
+      "partido": "Sumar",
+      "texto": "Ampliar los periodos que se cuentan como cotizados para la jubilación en los casos de crianza de menores y de atención a familiares dependientes. Esto incluiría también los casos en que los cuidados hayan provocado interrupciones de la actividad laboral que hoy no cubren los mecanismos actuales.",
+      "cita": "ampliando los períodos computables como cotizados para la jubilación por crianza de menores y atención a familiares dependientes, incluso cuando los cuidados hayan provocado interrupciones de la actividad laboral no cubiertas por los mecanismos actuales",
+      "accion": "Ampliar los períodos computables como cotizados para la jubilación por crianza de menores y atención a familiares dependientes",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_153",
+          "seccion": "Trabajo digno",
+          "source": "Castellano.pdf",
+          "texto": "- 07 Reconocer el trabajo de cuidados como una contribución esencial a la sociedad, ampliando los períodos computables como cotizados para la jubilación por crianza de menores y atención a familiares dependientes, incluso cuando los cuidados hayan provocado interrupciones de la actividad laboral no cubiertas por los mecanismos actuales. Establecer garantías para que estas responsabilidades, asumidas mayoritariamente por mujeres, no se traduzcan en pensiones más bajas ni en situaciones de"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Sanidad",
+        "total": 60
+      },
+      "id": "prop_8cbb0b0ebf9a6ee82fed3e09",
+      "partido": "Sumar",
+      "texto": "Garantizar que la atención sanitaria universal reconocida en el Real Decreto-ley 7/2018 se aplique de forma efectiva, y avanzar en esa universalidad. La norma se desarrolla mediante el Real Decreto 180/2026.",
+      "cita": "Consolidar y avanzar en la universalidad de la atención sanitaria reconocida en el Real Decreto-ley 7/2018, de 27 de julio, y desarrollada mediante el Real Decreto 180/2026, de 11 de marzo, garantizando su aplicación efectiva",
+      "accion": "Consolidar y avanzar en la universalidad de la atención sanitaria reconocida en el Real Decreto-ley 7/2018, de 27 de julio, y desarrollada mediante el Real Decreto 180/2026, de 11 de marzo, garantizando su aplicación efectiva",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_183",
+          "seccion": "Sanidad pública, universal y de calidad",
+          "source": "Castellano.pdf",
+          "texto": "- 01 Fortalecer el sistema sanitario público para garantizar una atención universal, equitativa y de calidad. Incrementar la inversión sanitaria y reforzar la coordinación entre las comunidades autónomas a través del Consejo Interterritorial del Sistema Nacional de Salud. Consolidar y avanzar en la universalidad de la atención sanitaria reconocida en el Real Decreto-ley 7/2018, de 27 de julio, y desarrollada mediante el Real Decreto 180/2026, de 11 de marzo, garantizando su aplicación efectiva"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Seguridad",
+        "total": 19
+      },
+      "id": "prop_159292e994054163f4e5d1bd",
+      "partido": "Sumar",
+      "texto": "Garantizar que todo el personal, sin excepciones por razón de su categoría o cargo, esté sujeto a los mismos controles de seguridad en el acceso a los centros penitenciarios.",
+      "cita": "garantizar que todo el personal, sin excepciones por razón de su categoría o cargo, esté sujeto a los mismos controles de seguridad en el acceso a los centros penitenciarios",
+      "accion": "Garantizar que todo el personal esté sujeto a los mismos controles de seguridad en el acceso a los centros penitenciarios, sin excepciones por categoría o cargo",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_432",
+          "seccion": "Prisiones y reinserción social",
+          "source": "Castellano.pdf",
+          "texto": "6. Mejorar los procesos de selección del personal penitenciario, en todas sus categorías profesionales, incorporando, además de las pruebas de conocimientos, la evaluación de las aptitudes personales, la empatía y la capacidad para ofrecer un trato digno y respetuoso a las personas internas. Asimismo, garantizar que todo el personal, sin excepciones por razón de su categoría o cargo, esté sujeto a los mismos controles de seguridad en el acceso a los centros penitenciarios."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "tema": "Vivienda",
+        "total": 76
+      },
+      "id": "prop_2b8b3d1783be05823ba17dbf",
+      "partido": "Sumar",
+      "texto": "Crear un Fondo Estatal de Vivienda con presupuesto propio y reservas de vivienda pública, financiado en colaboración con las comunidades autónomas.",
+      "cita": "Estatal de Vivienda, con presupuesto propio y reservas de vivienda pública y financiación en colaboración con las comunidades autónomas",
+      "accion": "Crear un Fondo Estatal de Vivienda con presupuesto propio, reservas de vivienda pública y financiación en colaboración con las comunidades autónomas",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "Castellano_415",
+          "seccion": "5. Crear un programa específico de erradicación del sinhogarismo dentro del Plan",
+          "source": "Castellano.pdf",
+          "texto": "Estatal de Vivienda, con presupuesto propio y reservas de vivienda pública y financiación en colaboración con las comunidades autónomas. Ampliar los programas de titularidad pública basados en la vivienda, como Housing First y Housing Led, y otras soluciones habitacionales adaptadas a las necesidades de cada persona, financiando la adquisición y rehabilitación de inmuebles destinados a vivienda social y garantizando acompañamiento personalizado, reconociendo la vivienda como un derecho"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Educación",
+        "total": 26
+      },
+      "id": "prop_47896a38b3a699d07dda06b7",
+      "partido": "VOX",
+      "texto": "Derogar la LOMLOE, la ley de educación vigente, y recuperar una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal.",
+      "cita": "Derogación de la LOMLOE y recuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal",
+      "accion": "Derogar la LOMLOE y recuperar una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Educación"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_90",
+          "seccion": "EDUCACIÓN, CULTURA Y DEPORTE",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "69. Eliminación de contenidos ideológicos ajenos a las materias académicas. Derogación de la LOMLOE y recuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal. Potenciación de las matemáticas, la lectura, las humanidades y las ciencias. Respeto en las aulas. Fin de los móviles en clase, refuerzo de la autoridad del profesor y plan nacional contra el acoso escolar y el ciberacoso.  \n<!-- image -->"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Empleo",
+        "total": 18
+      },
+      "id": "prop_78b949ce54d33a6704afc93d",
+      "partido": "VOX",
+      "texto": "Aprobar un plan de inversiones para recuperar la prosperidad del Campo de Gibraltar.",
+      "cita": "Plan de inversiones para recuperar la prosperidad del Campo de Gibraltar.",
+      "accion": "Elaborar un plan de inversiones",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Empleo"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_114",
+          "seccion": "SEGURIDAD Y DEFENSA",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "<!-- image -->  \n93. Aplicación de toda la presión internacional necesaria para la recuperación de la soberanía española sobre el Peñón de Gibraltar. Desmantelamiento de las redes de piratería, narcotráfico, contrabando y blanqueo de capitales que se originan en la colonia y afectan a España. Recuperación del control de las aguas españolas. Plan de inversiones para recuperar la prosperidad del Campo de Gibraltar.  \nES SENTIDO COMÚN  \n49  \n<!-- image -->"
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Fiscalidad",
+        "total": 33
+      },
+      "id": "prop_8a2f92d911f3d4129552728b",
+      "partido": "VOX",
+      "texto": "Hacer una auditoría completa de todas las administraciones públicas. Reducir de forma profunda los gastos de la Administración Pública. Para compensar una gran bajada de impuestos, recortar todos los gastos innecesarios de la Administración hasta dejar solo lo mínimo imprescindible.",
+      "cita": "Auditoría integral de las administraciones y reducción radical de los gastos de la Administración Pública. Para compensar la bajada masiva de impuestos, se recortarán todos los gastos superfluos de la Administración hasta el mínimo imprescindible.",
+      "accion": "Realizar una auditoría integral de las administraciones y recortar todos los gastos superfluos de la Administración hasta el mínimo imprescindible",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Fiscalidad"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_56",
+          "seccion": "DESREGULACIÓN",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "<!-- image -->  \nun autónomo, un comerciante o un fabricante tenga que pedir diecisiete permisos distintos para vender lo mismo.  \n43. Auditoría integral de las administraciones y reducción radical de los gastos de la Administración Pública. Para compensar la bajada masiva de impuestos, se recortarán todos los gastos superfluos de la Administración hasta el mínimo imprescindible."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Medio Ambiente",
+        "total": 22
+      },
+      "id": "prop_6666ba4ba2f4892d9f33fd9a",
+      "partido": "VOX",
+      "texto": "Llevar a cabo los proyectos nucleares que sean viables lo antes posible.",
+      "cita": "Se llevarán a cabo aquellos proyectos que sean viables con la mayor brevedad posible.",
+      "accion": "Llevar a cabo los proyectos que sean viables con la mayor brevedad posible",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Medio Ambiente"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_22",
+          "seccion": "ECONOMÍA, INDUSTRIA Y ENERGÍA",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "- Recuperar urgentemente el plan nuclear nacional. Se garantizará la supervivencia de las centrales nucleares actuales, derogando el calendario de cierre. Se promoverán estudios urgentes para instalar centrales nucleares en los emplazamientos disponibles adyacentes a las actuales. Se llevarán a cabo aquellos proyectos que sean viables con la mayor brevedad posible."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Otros",
+        "total": 93
+      },
+      "id": "prop_5cfd98107e9de035e3f63b86",
+      "partido": "VOX",
+      "texto": "Modificar o derogar las normas que pudieran dificultar la aplicación plena y efectiva del principio de prioridad nacional.",
+      "cita": "Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.",
+      "accion": "Modificar o derogar normativas que dificulten la prioridad nacional",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Otros"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_33",
+          "seccion": "PRIORIDAD NACIONAL",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "## PRIORIDAD NACIONAL  \n18. En España, los españoles primero. Acceso preferente de los españoles a vivienda pública, plazas de guardería, bonos de comedor o transporte, ayudas, prestaciones y servicios sociales. Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.\n19. Suprimir toda ayuda y beneficio social a los inmigrantes ilegales."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Pensiones",
+        "total": 8
+      },
+      "id": "prop_15c987e2f0408b0d79aee2b5",
+      "partido": "VOX",
+      "texto": "Que el Estado financie la cotización a la Seguridad Social de los españoles que se dedican al cuidado de sus hijos.",
+      "cita": "Cotización a la Seguridad Social financiada por el Estado para los españoles dedicados al cuidado de sus hijos",
+      "accion": "Financiar con fondos del Estado la cotización a la Seguridad Social de los españoles dedicados al cuidado de sus hijos",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Pensiones"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_116",
+          "seccion": "FAMILIA Y VIDA",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "- Bonificaciones fiscales a empresas que fomenten la conciliación y hagan descuentos a las familias. Bonificación del 100% de la ayuda en el hogar. Impulso de los servicios de apoyo a las familias en los centros educativos.\n- Cotización a la Seguridad Social financiada por el Estado para los españoles dedicados al cuidado de sus hijos. Formar una familia y criar a los hijos es una contribución esencial al futuro de España y no puede ser motivo de penalización en la jubilación."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Sanidad",
+        "total": 28
+      },
+      "id": "prop_2563127f185773c5e99166fa",
+      "partido": "VOX",
+      "texto": "Poner en marcha un programa para que vuelvan a España los sanitarios españoles que trabajan en el extranjero.",
+      "cita": "un programa de retorno de sanitarios españoles que trabajan en el extranjero",
+      "accion": "Crear un programa de retorno de sanitarios españoles que trabajan en el extranjero",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Sanidad"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_82",
+          "seccion": "SANIDAD",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "<!-- image -->  \nde contratos estables y contratos puente tras la residencia, y un programa de retorno de sanitarios españoles que trabajan en el extranjero. Refuerzo de plantillas médicas, de enfermería y personal administrativo. Plan para promover el retorno de los profesionales sanitarios que se han marchado al extranjero en busca de las oportunidades que no han tenido en España. Fin del turismo sanitario."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Seguridad",
+        "total": 45
+      },
+      "id": "prop_548040373f351e6de9bec693",
+      "partido": "VOX",
+      "texto": "Bajar la edad a partir de la cual un menor responde penalmente por sus actos. Además, plantear quitar la inimputabilidad (que un menor no responda penalmente) en ciertos delitos violentos, como los homicidios o las agresiones sexuales.",
+      "cita": "Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.",
+      "accion": "Reducir la edad de responsabilidad penal del menor y plantear la eliminación de la inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Seguridad"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_101",
+          "seccion": "SEGURIDAD Y DEFENSA",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "80. Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.\n81. Ampliación de la prisión permanente revisable. Los que cometen los peores delitos deben tener las máximas condenas."
+        }
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "tema": "Vivienda",
+        "total": 23
+      },
+      "id": "prop_7e402200be15156462b32094",
+      "partido": "VOX",
+      "texto": "Reforzar el servicio de inspección de pisos turísticos ilegales.",
+      "cita": "refuerzo del servicio de inspección de pisos turísticos ilegales",
+      "accion": "Reforzar el servicio de inspección de pisos turísticos ilegales",
+      "modelo": "claude-haiku-5-5",
+      "temas": [
+        "Vivienda"
+      ],
+      "fuentes": [
+        {
+          "id": "Programa-completo-A5-1_42",
+          "seccion": "VIVIENDA",
+          "source": "Programa-completo-A5-1.pdf",
+          "texto": "30. Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda. Incentivos fiscales al alquiler de larga  \n<!-- image -->  \nduración y deducciones para inquilinos españoles. Regulación de la proliferación masiva de VUT y refuerzo del servicio de inspección de pisos turísticos ilegales."
+        }
+      ]
+    }
+  ],
+  "duplicados_cita_grupos": 28,
+  "duplicados_cita_nodos": 62,
+  "duplicados_cita_excedentes": 34,
+  "sin_cita": 0,
+  "modelo": {
+    "claude-haiku-5-5": 5827,
+    "no_registrado": 489
+  },
+  "candidatos_duplicados": {
+    "('Sumar', 'mejorar las condiciones laborales, el reconocimiento profesional y la formación continua y especializada de quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad.')": [
+      "prop_08c62e30d0002610a94abc6e",
+      "prop_4b49a30c78dda47fafff7631",
+      "prop_581ce377a299553e623ee85a"
+    ],
+    "('PP', 'priorizaremos la seguridad de las presas, los barrancos y las actuaciones en carreteras, ferrocarriles, puertos y aeropuertos.')": [
+      "prop_091629c1894fcc6c2c7d3b2d",
+      "prop_9f534564c58a57a46db3c481"
+    ],
+    "('Sumar', 'apostamos por la mediación, la educación para la paz y la justicia restaurativa')": [
+      "prop_0df15d8226f355e6bfdb7385",
+      "prop_1304e833063c44b234924661",
+      "prop_372aac510c296bb64d9881c2"
+    ],
+    "('Frente Amplio', 'subiremos las pensiones contributivas más bajas y las no contributivas por encima de la media, para evitar que la pobreza en la vejez tenga rostro de mujer')": [
+      "prop_10c3d2163e853717704c2461",
+      "prop_b6fc88706da526d8d4393354"
+    ],
+    "('Frente Amplio', 'reconocimiento, protección y difusión del patrimonio cultural del pueblo gitano')": [
+      "prop_184575462395475cb6ad9729",
+      "prop_97519bf6d84a59be6fd9c8b0",
+      "prop_c5cc4a47e734a91b2b2ea837"
+    ],
+    "('PSOE', 'construyendo, rehabilitando, movilizando la vivienda vacía')": [
+      "prop_1914b2f0f5e812feab1027cd",
+      "prop_854aa6a155d8e4f87ada271a"
+    ],
+    "('Podemos', 'impulsaremos la renaturalización de los espacios públicos, la recuperación de suelos naturales y la protección del arbolado urbano.')": [
+      "prop_1c27e5b88bf20595a46d5b8f",
+      "prop_3c82f3fb551ee15b910b441e",
+      "prop_c4ff7d969124e9c0e7a2efe0"
+    ],
+    "('Podemos', 'este plan permitirá los anticipos a cuenta y simplificará la justificación de los gastos.')": [
+      "prop_2190cc98a3084edec6595d88",
+      "prop_803d137294615bf95374a60c"
+    ],
+    "('PP', 'aseguraremos que mantengan su poder adquisitivo y suban cada año con el ipc.')": [
+      "prop_2252c9b7d9a9d45f5ea32ca1",
+      "prop_27540f458c030825862d8453"
+    ],
+    "('PP', 'facilitaremos horarios flexibles de entrada y salida y el teletrabajo cuando la naturaleza del puesto lo permita.')": [
+      "prop_27520ad8f2751ff395a84508",
+      "prop_b2ea8d3285863a4360e765e4"
+    ],
+    "('Frente Amplio', 'incorporaremos nuevos ámbitos como el cambio climático o la digitalización')": [
+      "prop_2baaf99fa095708edebc2337",
+      "prop_6b61c3eed0fb2034efcce2cd"
+    ],
+    "('Podemos', 'reducción drástica de la burocracia')": [
+      "prop_2da5e9b37a70493b0b515afd",
+      "prop_45ba64b1cb7cbbd41c492c13"
+    ],
+    "('PSOE', 'culminaremos los corredores mediterráneo y atlántico')": [
+      "prop_32c47fc057ebb7827f4496f9",
+      "prop_837a7bcc535234c2fab68bdd"
+    ],
+    "('Sumar', 'esto se traduce en promover la participación, protección y financiación de organizaciones sociales, feministas y defensoras de derechos y del planeta')": [
+      "prop_33489ed0de47c73fa4e3a5d2",
+      "prop_73981f00d1cce6559ca2a1ac",
+      "prop_bf0512072b8cab6f76b704b5"
+    ],
+    "('Sumar', 'reforzar la estrategia nacional con más medidas sociales, de eficiencia energética y de intervención del mercado')": [
+      "prop_36f61ed563f31a82f622dbab",
+      "prop_3877259d03cff0df4da556af"
+    ],
+    "('PSOE', 'blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al ipc, garantizando el derecho de las personas mayores a una pensión digna, suficiente y actualizada.')": [
+      "prop_37f3a1ec0a2895147e77099e",
+      "prop_e6cab668e7d3e3a5eb9f7c71"
+    ],
+    "('Podemos', 'aumentaremos la financiación y las plantillas de la administración de justicia')": [
+      "prop_42fbf441e7a4ad90bf6f1fa7",
+      "prop_c4cd760b4d09a4be3f2aec9e"
+    ],
+    "('VOX', 'modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.')": [
+      "prop_4947438897841dbd64069d28",
+      "prop_5cfd98107e9de035e3f63b86"
+    ],
+    "('Podemos', 'hacen falta prevención durante todo el año, gestión forestal, bomberos y servicios públicos suficientemente dotados')": [
+      "prop_5cf7f65da7244aa1c38d5322",
+      "prop_660992058115eca7d0ad94e1",
+      "prop_deeded71de63dd4bcec94b14"
+    ],
+    "('VOX', 'no se ha de permitir por más tiempo que se conviertan en saunas de corrupción, se cedan gratuitamente para la ubicación de inmigrantes ilegales o se mantengan en estado de ruina.')": [
+      "prop_645f3040f84fba3adaa8d820",
+      "prop_7b3608d543ea893aaeb35e34"
+    ],
+    "('Sumar', 'reforzar la formación del profesorado y los protocolos de prevención y actuación frente al acoso escolar por lgtbifobia.')": [
+      "prop_6bf03dd265fd43bb1224550e",
+      "prop_d1297aadc574cc8a3e5a7d27"
+    ],
+    "('Frente Amplio', 'viviendas para vivir, no para especular')": [
+      "prop_6c28dd0dd1c25e59a7ead36c",
+      "prop_77c2b6139a38e35bfdabd378"
+    ],
+    "('Frente Amplio', 'que las grandes empresas paguen lo que les corresponde')": [
+      "prop_757608f006aecf4e548c9945",
+      "prop_bbf431447ae35ffe221d2e95"
+    ],
+    "('Frente Amplio', 'transparencia salarial y erradicación de la brecha de género')": [
+      "prop_7e7634bf8f200ff992763f07",
+      "prop_c0170276859794d27bd39872"
+    ],
+    "('Frente Amplio', 'bajar el precio de alquileres e hipotecas')": [
+      "prop_a1eff671ac59a264cd1919c2",
+      "prop_f8e0444037a68efc4a338a1b"
+    ],
+    "('PSOE', 'crear la figura del defensor de las generaciones futuras, vinculada al consejo de la juventud de españa para garantizar que las decisiones públicas incorporen una visión de largo plazo y de justicia intergeneracional.')": [
+      "prop_bebb8359dd6d2c307ee37795",
+      "prop_c507ed42debc86c6442402a7"
+    ],
+    "('PSOE', 'vamos a seguir ampliando derechos y poniendo en marcha políticas de bienestar para los residentes en el exterior')": [
+      "prop_caa7787c25fe8016fd4ae7b6",
+      "prop_f8c26edb2abdfa337b10f7a9"
+    ],
+    "('Podemos', 'la ley establecerá una prestación económica vitalicia, equivalente a la pensión mínima de jubilación para mayores')": [
+      "prop_f7a9855bfbfb21712897fd34",
+      "prop_ffb6e571ae054628b71ace31"
+    ]
+  },
+  "texto_identico_grupos": 1,
+  "texto_identico_excedentes": 1,
+  "cita_accion_igual_grupos": 3,
+  "cita_accion_igual_excedentes": 3,
+  "candidatos_texto_igual": {
+    "('Frente Amplio', 'aprobar una ley que regule por primera vez el derecho a la objeción de conciencia. la ley fijará sus ámbitos y un procedimiento sencillo y con garantías. quien la ejerza no debe sufrir represalias en el trabajo. la objeción de conciencia nunca podrá impedir que la ciudadanía acceda al ejercicio de sus derechos.')": [
+      "prop_7ce83be09a8f3cf99bd66b41",
+      "prop_ebdc106d761b0928ac849c1e"
+    ]
+  },
+  "candidatos_cita_accion_igual": {
+    "('PSOE', 'culminaremos los corredores mediterráneo y atlántico', 'culminar los corredores mediterráneo y atlántico')": [
+      "prop_32c47fc057ebb7827f4496f9",
+      "prop_837a7bcc535234c2fab68bdd"
+    ],
+    "('VOX', 'modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.', 'modificar o derogar normativas que dificulten la prioridad nacional')": [
+      "prop_4947438897841dbd64069d28",
+      "prop_5cfd98107e9de035e3f63b86"
+    ],
+    "('Frente Amplio', 'bajar el precio de alquileres e hipotecas', 'bajar el precio de alquileres e hipotecas')": [
+      "prop_a1eff671ac59a264cd1919c2",
+      "prop_f8e0444037a68efc4a338a1b"
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "segundos": 4.41,
+    "uso": {
+      "input_tokens": 2864,
+      "output_tokens": 992,
+      "total_tokens": 3856,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    },
+    "revisiones": [
+      {
+        "id": "prop_7721711660abb0c250530779",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "El texto dice 'Promoveremos... la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas', una acción futura concreta. La explicación la resume con fidelidad."
+      },
+      {
+        "id": "prop_9cf656e67f42a0c640c4076c",
+        "tipo": "compromiso",
+        "fidelidad": "incompleta",
+        "motivo": "La cita dice 'revertiremos los recortes para convertirlo en un auténtico sistema público de apoyo a los cuidados'. La explicación dice 'ayude a cuidar a los niños y a otras personas', lo que no aparece literalmente; el fragmento no especifica qué recortes ni a qué programa se refiere con claridad, por lo que la explicación queda incompleta."
+      },
+      {
+        "id": "prop_6aa6ced8fc0f74508a60b25c",
+        "tipo": "compromiso",
+        "fidelidad": "incompleta",
+        "motivo": "El texto dice que el Impuesto de Sucesiones y Donaciones se calculará 'por un valor normativo actualizado', lo que la explicación recoge. Sin embargo, omite que el texto es parte de una propuesta de fijar un mínimo común de tributación y que el impuesto se aplica a todo el territorio; además, la explicación añade la descripción general del impuesto ('se paga al heredar o recibir donaciones') que no está en el fragmento."
+      },
+      {
+        "id": "prop_b238432e60618ee78c72990e",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "El texto propone reforzar la protección constitucional mediante reforma por el procedimiento del artículo 167 CE, ubicando la pensión pública y que ninguna sea inferior al SMI. La explicación refleja esa propuesta de reforma constitucional."
+      },
+      {
+        "id": "prop_9b1a80b255302907a30511b3",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "El texto indica que 'Los conciertos durarán al menos seis años en todas las etapas', lo que coincide con la explicación. La explicación dice 'firmar', término no literal, pero la duración mínima de los conciertos es lo que establece la cita."
+      },
+      {
+        "id": "prop_91159fb794fdf2c9bd77baf7",
+        "tipo": "aspiracion",
+        "fidelidad": "sustentada",
+        "motivo": "El texto dice 'Aspiramos a consolidar un Estado de bienestar' y menciona 'una educación pública y gratuita de los 0 a los 18 años' como parte de esa visión, sin una medida concreta ni plazos. La explicación lo califica correctamente como aspiración."
+      }
+    ],
+    "entradas": [
+      {
+        "id": "prop_7721711660abb0c250530779",
+        "partido": "Frente Amplio",
+        "explicacion": "Impulsar la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico.",
+        "cita": "la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico",
+        "fragmentos": [
+          "- Educación y transmisión intergeneracional de la memoria: Desarrollaremos programas educativos y culturales que conecten a las nuevas generaciones con los testimonios de quienes vivieron la Guerra Civil, la dictadura y la Transición. Promoveremos proyectos intergeneracionales, recursos didácticos sobre la historia contemporánea, visitas a lugares de memoria y la colaboración entre centros educativos, universidades, archivos y asociaciones memorialistas para fomentar el conocimiento histórico y"
+        ]
+      },
+      {
+        "id": "prop_9cf656e67f42a0c640c4076c",
+        "partido": "Frente Amplio",
+        "explicacion": "Eliminar los recortes y transformar el programa en un sistema público que ayude a cuidar a los niños y a otras personas que necesitan atención.",
+        "cita": "revertiremos los recortes para convertirlo en un auténtico sistema público de apoyo a los cuidados",
+        "fragmentos": [
+          "- 6 niños y niñas entre 1 y 2 años\n- 8 niños y niñas entre 2 y 3 años\n- Garantizaremos el acceso gratuito y universal a servicios de conciliación para todas las familias con hijos e hijas menores de edad. Para ello aumentaremos un 20 % la financiación del Plan Corresponsables, extraescolares, campamentos y demás servicios de conciliación, y revertiremos los recortes para convertirlo en un auténtico sistema público de apoyo a los cuidados."
+        ]
+      },
+      {
+        "id": "prop_6aa6ced8fc0f74508a60b25c",
+        "partido": "Frente Amplio",
+        "explicacion": "Calcular el Impuesto de Sucesiones y Donaciones con un valor de referencia actualizado para los bienes. Este impuesto se paga al heredar o recibir donaciones.",
+        "cita": "el de Sucesiones y Donaciones por un valor normativo actualizado",
+        "fragmentos": [
+          "- Las rebajas fiscales autonómicas no las pagará el resto del país. El Impuesto sobre el Patrimonio se computará en el sistema por lo que se recaudaría sin las bonificaciones de cada comunidad, y el de Sucesiones y Donaciones por un valor normativo actualizado. Además, fijaremos por ley un mínimo común de tributación en ambos impuestos en todo el territorio. Las deducciones autonómicas del IRPF dejarán de poder aplicarse para beneficiar a los que más tienen. Quien regale impuestos a los más"
+        ]
+      },
+      {
+        "id": "prop_b238432e60618ee78c72990e",
+        "partido": "Frente Amplio",
+        "explicacion": "Incluir en la Constitución que ninguna pensión pueda ser inferior al SMI (salario mínimo interprofesional).",
+        "cita": "que ninguna sea inferior al SMI",
+        "fragmentos": [
+          "## Blindaje constitucional del carácter público de las pensiones, de su revalorización y pensión mínima igual al SMI  \n- Reforzaremos el nivel de protección constitucional por la vía del procedimiento ordinario de reforma constitucional (artículo 167 CE). Para ello, ubicaremos el derecho a la pensión pública y su revalorización automática con arreglo al IPC, que ninguna sea inferior al SMI y que no se privatice la gestión de las pensiones pú-"
+        ]
+      },
+      {
+        "id": "prop_9b1a80b255302907a30511b3",
+        "partido": "PP",
+        "explicacion": "Firmar los conciertos educativos por un mínimo de seis años en todas las etapas educativas.",
+        "cita": "Los conciertos durarán al menos seis años en todas las etapas",
+        "fragmentos": [
+          "212 LOS PADRES ELEGIRÁN COLEGIO, Y NINGÚN CONCIERTO EDUCATIVO SE ELIMINARÁ DONDE HAYA DEMANDA SUFICIENTE. La demanda de las familias volverá a contar para programar las plazas, y se podrá elegir centro en todo el municipio de residencia, con criterios públicos. Los conciertos durarán al menos seis años en todas las etapas, con módulos que cubran el coste real, para que la plaza concertada sea gratuita de verdad."
+        ]
+      },
+      {
+        "id": "prop_91159fb794fdf2c9bd77baf7",
+        "partido": "PSOE",
+        "explicacion": "Garantizar una educación pública y gratuita desde los 0 a los 18 años. Es una aspiración del partido que aparece en el texto como parte de su visión de país.",
+        "cita": "una educación pública y gratuita de los 0 a los 18 años",
+        "fragmentos": [
+          "Aspiramos a consolidar un Estado de bienestar que acompañe a cada persona en todas las etapas de su vida. Un país donde la igualdad de oportunidades esté garantizada y donde ni la cuna, ni el patrimonio familiar, ni el código postal determinen el futuro de nadie: con una sanidad pública que llegue a tiempo, una educación pública y gratuita de los 0 a los 18 años, y un sistema comunitario de cuidados que no deje solas a las familias ni a las personas mayores. Todo ello es posible gracias a una"
+        ]
+      }
+    ]
+  },
+  {
+    "segundos": 4.94,
+    "uso": {
+      "input_tokens": 2920,
+      "output_tokens": 1194,
+      "total_tokens": 4114,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    },
+    "revisiones": [
+      {
+        "id": "prop_f8e2f528765fbdb02e41e279",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "La cita expresa que los ultrarricos y las grandes empresas deben contribuir con los impuestos que les corresponden; la explicación lo resume con fidelidad. La formulación es un deseo general (\"queremos que\") sin mecanismo concreto, por lo que podría leerse como aspiración, pero la explicación es fiel al texto."
+      },
+      {
+        "id": "prop_6ed4010cef83f075a2d13054",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "La cita indica poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria. La explicación coincide y aclara el concepto de previsión complementaria, definición que aparece como aclaración del explicador y no del texto fuente."
+      },
+      {
+        "id": "prop_a9a23e2fdf044f9b1254786c",
+        "tipo": "hecho_realizado",
+        "fidelidad": "contradice",
+        "motivo": "El fragmento describe un cambio ya introducido (\"hemos introducido un cambio sustancial\") y la cita habla de que las viviendas construidas con recursos estatales nunca puedan servir a la especulación. La explicación añade que deben seguir siendo públicas para siempre, lo que el texto sí sugiere con \"Vivienda pública para siempre\", pero la explicación presenta como objetivo futuro algo que el fragmento presenta como medida ya adoptada. Hay una discrepancia de temporalidad: la explicación lo convierte en propuesta futura."
+      },
+      {
+        "id": "prop_b61919031b51d4247344abec",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "La cita indica que se regulará (acción futura) los protocolos de seguimiento para que no sean obstáculos al acceso o mantenimiento de tratamientos; la explicación lo recoge fielmente. El fragmento está cortado y no se ve el resto de la frase, pero la cita es suficiente."
+      },
+      {
+        "id": "prop_2b8b3d1783be05823ba17dbf",
+        "tipo": "compromiso",
+        "fidelidad": "sustentada",
+        "motivo": "La cita menciona la creación de un Fondo Estatal de Vivienda con presupuesto propio, reservas de vivienda pública y financiación en colaboración con las comunidades autónomas. La explicación coincide. La frase de origen es una enumeración de propuestas y su verbo de creación se infiere de la cita parcial; el contexto completo no está disponible, pero el contenido es coherente."
+      },
+      {
+        "id": "prop_548040373f351e6de9bec693",
+        "tipo": "compromiso",
+        "fidelidad": "incompleta",
+        "motivo": "La cita distingue entre reducir la edad de responsabilidad penal (compromiso concreto) y plantear la eliminación de la inimputabilidad (\"plantear\", acción más tentativa). La explicación dice \"plantear quitar\", lo que recoge la diferencia, pero omite que la propuesta de reducir la edad es la parte concreta, y el fragmento no precisa la edad ni el alcance. Se valora como incompleta porque no detalla la edad objetivo ni el alcance de los delitos afectados más allá de los ejemplos."
+      }
+    ],
+    "entradas": [
+      {
+        "id": "prop_f8e2f528765fbdb02e41e279",
+        "partido": "PSOE",
+        "explicacion": "Hacer que los ultrarricos y las grandes empresas paguen los impuestos que les corresponden.",
+        "cita": "Y que los ultrarricos y las grandes empresas contribuyan con los impuestos que les corresponden",
+        "fragmentos": [
+          "Y queremos que la prosperidad se reparta de forma más justa. Que quienes trabajan puedan vivir dignamente de su salario. Que nuestros mayores mantengan su poder adquisitivo. Que los jóvenes puedan acceder a una vivienda. Que las familias tengan más seguridad y más oportunidades. Y que los ultrarricos y las grandes empresas contribuyan con los impuestos que les corresponden. Porque una economía fuerte no es aquella en la que unos pocos acumulan cada vez más, sino aquella en la que la mayoría"
+        ]
+      },
+      {
+        "id": "prop_6ed4010cef83f075a2d13054",
+        "partido": "PSOE",
+        "explicacion": "Acabar poco a poco con la alternatividad de las mutualidades, de modo que queden solo para la previsión social complementaria (ahorro privado para la jubilación que va más allá de la pensión pública).",
+        "cita": "poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria.",
+        "fragmentos": [
+          "116. Garantizar la protección social de los profesionales autónomos. Desarrollar reglamentariamente la pasarela al RETA prevista en la Ley 2/2026, garantizando el reconocimiento de los recursos acumulados en las mutualidades alternativas para acceder a pensiones suficientes y mejorar las prestaciones futuras. Asimismo, poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria."
+        ]
+      },
+      {
+        "id": "prop_a9a23e2fdf044f9b1254786c",
+        "partido": "PSOE",
+        "explicacion": "Hacer que las viviendas construidas con dinero de la Administración General del Estado nunca puedan usarse para la especulación, y que sigan siendo públicas para siempre.",
+        "cita": "que las viviendas que se construyan con recursos de la Administración General del Estado nunca puedan servir a la especulación",
+        "fragmentos": [
+          "Y lo hemos hecho priorizando la vivienda pública y protegida, y a precios asequibles. El ritmo de construcción de vivienda protegida ha aumentado un 125% en términos anualizados desde 2018. Esas son las viviendas que van a dar respuesta a la clase media y trabajadora, no los áticos de lujo. Además, hemos introducido un cambio sustancial: que las viviendas que se construyan con recursos de la Administración General del Estado nunca puedan servir a la especulación. Vivienda pública para siempre."
+        ]
+      },
+      {
+        "id": "prop_b61919031b51d4247344abec",
+        "partido": "Podemos",
+        "explicacion": "Regular los protocolos de seguimiento de los tratamientos para que no se conviertan en obstáculos al acceso ni al mantenimiento de los tratamientos.",
+        "cita": "regulará los protocolos de seguimiento para que no se conviertan en obstáculos al acceso o mantenimiento de los tratamientos",
+        "fragmentos": [
+          "procedimientos y la participación de pacientes, profesionales sanitarios e investigadores, y regulará los protocolos de seguimiento para que no se conviertan en obstáculos al acceso o mantenimiento de los tratamientos. Asimismo, estableceremos criterios transparentes y verificables para fijar los precios de los medicamentos financiados por el Sistema Nacional de Salud, teniendo en cuenta los costes reales de investigación, desarrollo y producción, la inversión pública realizada y la"
+        ]
+      },
+      {
+        "id": "prop_2b8b3d1783be05823ba17dbf",
+        "partido": "Sumar",
+        "explicacion": "Crear un Fondo Estatal de Vivienda con presupuesto propio y reservas de vivienda pública, financiado en colaboración con las comunidades autónomas.",
+        "cita": "Estatal de Vivienda, con presupuesto propio y reservas de vivienda pública y financiación en colaboración con las comunidades autónomas",
+        "fragmentos": [
+          "Estatal de Vivienda, con presupuesto propio y reservas de vivienda pública y financiación en colaboración con las comunidades autónomas. Ampliar los programas de titularidad pública basados en la vivienda, como Housing First y Housing Led, y otras soluciones habitacionales adaptadas a las necesidades de cada persona, financiando la adquisición y rehabilitación de inmuebles destinados a vivienda social y garantizando acompañamiento personalizado, reconociendo la vivienda como un derecho"
+        ]
+      },
+      {
+        "id": "prop_548040373f351e6de9bec693",
+        "partido": "VOX",
+        "explicacion": "Bajar la edad a partir de la cual un menor responde penalmente por sus actos. Además, plantear quitar la inimputabilidad (que un menor no responda penalmente) en ciertos delitos violentos, como los homicidios o las agresiones sexuales.",
+        "cita": "Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.",
+        "fragmentos": [
+          "80. Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.\n81. Ampliación de la prisión permanente revisable. Los que cometen los peores delitos deben tener las máximas condenas."
+        ]
+      }
+    ]
+  }
+]

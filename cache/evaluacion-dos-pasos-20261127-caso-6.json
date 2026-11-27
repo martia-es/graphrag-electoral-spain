@@ -1,0 +1,135 @@
+[
+  {
+    "caso": 6,
+    "id": "ProgramaFrenteAmplio_695",
+    "expectativa": "Debe recuperar umbrales de ofertas anormalmente bajas y penalización de bajas temerarias.",
+    "resultado_anterior": [],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "1",
+          "descripcion": "Fragmento principal: \"moderadas, revisión de umbrales de ofertas anormalmente bajas y penalizaciones estrictas a las bajas temerarias.\" Medida 1 (continuación del contexto anterior): diseño de fórmulas que despenalicen bajadas moderadas en las ofertas de contratos públicos. Tipo: compromiso (acción futura concreta: diseñar fórmulas). Cita del fragmento principal: \"moderadas, revisión de umbrales de ofertas\". Requiere cita de contexto anterior para completar la frase: \"diseño de fórmulas que despenalicen bajadas moderadas\"."
+        },
+        {
+          "id": "2",
+          "descripcion": "Fragmento principal: \"revisión de umbrales de ofertas anormalmente bajas\". Medida: revisar los límites a partir de los cuales una oferta se considera anormalmente baja en contratos públicos. Tipo: compromiso (acción futura concreta: revisar umbrales). Cita del fragmento principal: \"revisión de umbrales de ofertas anormalmente bajas\"."
+        },
+        {
+          "id": "3",
+          "descripcion": "Fragmento principal: \"penalizaciones estrictas a las bajas temerarias.\" Medida: aplicar penalizaciones estrictas a las bajas temerarias en contratos públicos. Tipo: compromiso (acción futura concreta: penalizar). Cita del fragmento principal: \"penalizaciones estrictas a las bajas temerarias\"."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "1",
+          "afirmacion": {
+            "texto": "Diseñar fórmulas para que las bajadas moderadas en las ofertas de contratos públicos no sean penalizadas. Esta propuesta forma parte de la reforma de la Ley de Contratos del Sector Público, que busca que los criterios sociales y ambientales pesen al menos el 51 % de la valoración.",
+            "tema": "Fiscalidad",
+            "entidades": [
+              "Contratos del Sector Público",
+              "Bajas moderadas",
+              "Ofertas anormalmente bajas"
+            ],
+            "cita": "moderadas, revisión de umbrales de ofertas",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "diseño de fórmulas que despenalicen bajadas moderadas"
+              }
+            ],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Diseñar fórmulas que despenalicen las bajadas moderadas en las ofertas de contratos públicos",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "Reforma de la Ley de Contratos del Sector Público",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "2",
+          "afirmacion": {
+            "texto": "Revisar los límites a partir de los cuales una oferta en contratos públicos se considera anormalmente baja.",
+            "tema": "Fiscalidad",
+            "entidades": [
+              "Contratos del Sector Público",
+              "Ofertas anormalmente bajas",
+              "Umbrales de ofertas"
+            ],
+            "cita": "revisión de umbrales de ofertas anormalmente bajas",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Revisar los umbrales de ofertas anormalmente bajas",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "3",
+          "afirmacion": {
+            "texto": "Aplicar penalizaciones estrictas a las bajas temerarias, es decir, a las ofertas de precio muy bajo que se consideran de riesgo, en contratos públicos.",
+            "tema": "Fiscalidad",
+            "entidades": [
+              "Contratos del Sector Público",
+              "Bajas temerarias",
+              "Penalizaciones"
+            ],
+            "cita": "penalizaciones estrictas a las bajas temerarias",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Aplicar penalizaciones estrictas a las bajas temerarias",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 0,
+      "reintentos_estructura": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2338,
+        "output_tokens": 568,
+        "total_tokens": 2906,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3795,
+        "output_tokens": 952,
+        "total_tokens": 4747,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  }
+]

@@ -135,7 +135,7 @@ function explorar() {
         <div class="plist">${listProps.map((q) => `<a href="#/propuesta/${encodeURIComponent(q.id)}"><span class="m">${dot(q.partido)}${esc(q.partido)}</span><span class="x">${esc(q.texto)}</span></a>`).join('')}</div>
       </div>
     </div>
-    <div class="legend"><span><i style="border-top:2px solid #15803D"></i>Coincide con</span><span><i style="border-top:2px dashed #BE123C"></i>Opuesta a</span><span>Se muestran hasta 3 propuestas por partido; pulsa una para ver el detalle</span></div>
+    <div class="legend"><span><i style="border-top:2px solid #15803D"></i>Posible coincidencia</span><span><i style="border-top:2px dashed #BE123C"></i>Posible oposición</span><span>Relaciones generadas automáticamente, pendientes de revisión. Se muestran hasta 3 propuestas por partido.</span></div>
   </section>
   <section class="card" aria-label="Conceptos">
     <div class="card-head"><h2>Conceptos más repetidos en ${esc(t)}</h2><a class="btn" href="#/comparar">Comparar partidos</a></div>
@@ -157,7 +157,7 @@ function comparar() {
   const col = (p, props) => `<section class="card pcard" aria-label="${esc(p)}"><h2>${dot(p)}${esc(p)} <span class="muted" style="font-weight:400">· ${props.length} propuestas</span></h2>${props.length ? props.map((q) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(q.id)}"><span class="x">${esc(q.texto)}</span><span class="tags">${q.entidades.map((e) => `<span class="chip">${esc(e)}</span>`).join('')}</span></a>`).join('') : '<p class="muted" style="padding:14px 0">Sin propuestas en este tema.</p>'}</section>`;
   const relHtml = rels.length ? rels.map((x) => {
     const s = state.byId[x.source], g = state.byId[x.target], co = x.tipo === 'COINCIDE_CON';
-    return `<div class="rel"><span class="badge ${co ? 'co' : 'op'}">${co ? 'Coinciden' : 'Chocan'}</span><div class="pair"><div><small>${dot(s.partido)}${esc(s.partido)}</small>${esc(s.texto)}</div><div><small>${dot(g.partido)}${esc(g.partido)}</small>${esc(g.texto)}</div></div>${x.motivo ? `<p class="why">${esc(x.motivo)}</p>` : ''}</div>`;
+    return `<div class="rel"><span class="badge ${co ? 'co' : 'op'}">${x.revision_asistente === 'coincidencia_parcial' ? 'Coincidencia parcial' : co ? 'Posible coincidencia' : 'Posible oposición'}</span>${x.estado === 'pendiente_revision' ? '<small> · Pendiente de revisión humana</small>' : ''}<div class="pair"><div><small>${dot(s.partido)}${esc(s.partido)}</small>${esc(s.texto)}</div><div><small>${dot(g.partido)}${esc(g.partido)}</small>${esc(g.texto)}</div></div>${x.motivo_revision ? `<p class="why">${esc(x.motivo_revision)}</p>` : x.motivo ? `<p class="why">${esc(x.motivo)}</p>` : ''}</div>`;
   }).join('') : '<div class="rel"><p class="muted">El análisis del grafo no ha detectado choques ni coincidencias entre estos dos partidos en este tema.</p></div>';
   return `
   <div class="topbar">${crumb('Comparar')}<div class="row"><a class="btn" href="#/explorar">Ver grafo</a><a class="btn pri" href="#/preguntar">Preguntar</a></div></div>
@@ -248,7 +248,9 @@ async function propuesta(id) {
     d = await r.json();
   } catch (e) { $('#view').innerHTML = '<div class="err">Propuesta no encontrada.</div>'; return; }
   if (route().r !== 'propuesta') return;
-  const rel = d.relaciones.map((x) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(x.id)}"><span class="badge ${x.tipo === 'COINCIDE_CON' ? 'co' : 'op'}">${x.tipo === 'COINCIDE_CON' ? 'Coincide' : 'Opuesta'}</span><span class="m" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)">${dot(x.partido)}${esc(x.partido)}</span><span class="x">${esc(x.texto)}</span>${x.motivo ? `<span class="muted" style="font-size:13px">${esc(x.motivo)}</span>` : ''}</a>`).join('');
+  let evidencias = [];
+  try { evidencias = JSON.parse(d.evidencias_json || '[]'); } catch (_) { evidencias = []; }
+  const rel = d.relaciones.map((x) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(x.id)}"><span class="badge ${x.tipo === 'COINCIDE_CON' ? 'co' : 'op'}">${x.revision_asistente === 'coincidencia_parcial' ? 'Coincidencia parcial' : x.tipo === 'COINCIDE_CON' ? 'Posible coincidencia' : 'Posible oposición'}</span>${x.estado === 'pendiente_revision' ? '<span class="muted">Pendiente de revisión humana</span>' : ''}<span class="m" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)">${dot(x.partido)}${esc(x.partido)}</span><span class="x">${esc(x.texto)}</span>${x.motivo_revision || x.motivo ? `<span class="muted" style="font-size:13px">${esc(x.motivo_revision || x.motivo)}</span>` : ''}</a>`).join('');
   const af = d.afines.map((x) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(x.id)}"><span class="m" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)">${dot(x.partido)}${esc(x.partido)}</span><span class="x">${esc(x.texto)}</span></a>`).join('');
   $('#view').innerHTML = `
   <div class="topbar">${crumb('<a href="#/partidos">Partidos</a>', 'Propuesta')}<a class="btn pri" href="#/comparar">Comparar en detalle</a></div>
@@ -261,6 +263,7 @@ async function propuesta(id) {
   <div class="split">
     <section class="card" style="flex:2 1 420px" aria-label="Texto fuente"><h2 style="font-size:16px;font-weight:600">Texto original${d.titulo || d.seccion ? ' · ' + esc([d.titulo, d.seccion].filter(Boolean).join(' › ')) : ''}</h2>
       ${d.cita ? `<p><strong>Fragmento que apoya la explicación:</strong> «${esc(d.cita)}»</p>` : ''}
+      ${evidencias.filter((e) => e.fragmento !== 'principal').map((e) => `<p><strong>Cita del fragmento ${e.fragmento === 'anterior' ? 'anterior' : 'siguiente'}:</strong> «${esc(e.cita)}»</p>`).join('')}
       <div class="srcbox">${d.anterior ? `<p>${esc(d.anterior)}</p>` : ''}${d.chunk ? `<p class="hl">${esc(d.chunk)}</p>` : '<p>Sin fragmento enlazado.</p>'}${d.siguiente ? `<p>${esc(d.siguiente)}</p>` : ''}</div></section>
     <aside style="flex:1 1 300px;display:flex;flex-direction:column;gap:16px;min-width:0">
       ${rel ? `<section class="card" style="padding:20px"><h2 style="font-size:16px;font-weight:600;margin-bottom:4px">Choques y coincidencias</h2>${rel}</section>` : ''}

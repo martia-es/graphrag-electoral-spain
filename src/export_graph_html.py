@@ -69,10 +69,14 @@ def extraer_datos_grafo(uri="bolt://localhost:7687", auth=("", "")):
         # 4. Debates (OPUESTA_A y COINCIDE_CON)
         query_debates = """
         MATCH (a:Propuesta)-[r:OPUESTA_A|COINCIDE_CON]->(b:Propuesta)
+        WHERE coalesce(r.revision_asistente, '') <> 'no_sustentada'
         RETURN a.id AS source,
                b.id AS target,
                type(r) AS tipo,
                r.motivo AS motivo,
+               r.estado AS estado,
+               r.revision_asistente AS revision_asistente,
+               r.motivo_revision AS motivo_revision,
                a.partido AS partido_a,
                b.partido AS partido_b;
         """
@@ -82,6 +86,9 @@ def extraer_datos_grafo(uri="bolt://localhost:7687", auth=("", "")):
                 "target": r["target"],
                 "tipo": r["tipo"],
                 "motivo": r["motivo"] or "",
+                "estado": r["estado"] or "",
+                "revision_asistente": r["revision_asistente"] or "",
+                "motivo_revision": r["motivo_revision"] or "",
                 "partido_a": r["partido_a"],
                 "partido_b": r["partido_b"],
             })

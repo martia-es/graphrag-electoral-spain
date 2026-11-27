@@ -12,7 +12,7 @@ Uso:
 import sys
 from dotenv import load_dotenv
 from neo4j import GraphDatabase
-from langchain_groq import ChatGroq
+from langchain_anthropic import ChatAnthropic
 from prompts import PROMPT_SISTEMA_GRAPHRAG
 
 load_dotenv()
@@ -21,7 +21,7 @@ load_dotenv()
 class GraphRAGQueryEngine:
     def __init__(self, uri="bolt://localhost:7687", auth=("", "")):
         self.driver = GraphDatabase.driver(uri, auth=auth)
-        self.llm = ChatGroq(model_name="openai/gpt-oss-120b", temperature=0.1)
+        self.llm = ChatAnthropic(model="claude-haiku-5-5", max_tokens=4096)
 
     def close(self):
         self.driver.close()
@@ -58,7 +58,7 @@ class GraphRAGQueryEngine:
                 query_rels = """
                 MATCH (a:Propuesta)-[r:OPUESTA_A|COINCIDE_CON]->(b:Propuesta)
                 MATCH (a)-[:SOBRE_TEMA]->(t:Tema)
-                WHERE t.nombre IN $temas
+                WHERE t.nombre IN $temas AND coalesce(r.revision_asistente, '') <> 'no_sustentada'
                 RETURN a.partido AS partido_a,
                        a.texto AS texto_a,
                        type(r) AS relacion,

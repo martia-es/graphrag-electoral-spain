@@ -1,0 +1,775 @@
+[
+  {
+    "caso": 3,
+    "id": "ProgramaFrenteAmplio_614",
+    "expectativa": "Deben aparecer ciencia abierta, consejo ciudadano y sociedad civil científica.",
+    "resultado_anterior": [
+      {
+        "cita": "Crearemos el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas",
+        "id": "prop_1c47a3c76fadf259392098fe",
+        "texto": "Crear un Consejo Ciudadano de Ciencia, ligado al Congreso de los Diputados, para impulsar propuestas de la ciudadanía en iniciativas legislativas."
+      },
+      {
+        "cita": "potenciaremos la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos",
+        "id": "prop_3b05a9e88f083ea508cc1292",
+        "texto": "Potenciar a la sociedad civil científica, como sociedades científicas, reales academias y asambleas, para que actúe como contrapeso a los grupos de presión corporativos."
+      }
+    ],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "A1",
+          "descripcion": "Tipo: compromiso. Impulsar modelos de ciencia abierta y ciudadana. Cita: «Impulsaremos modelos de ciencia abierta y ciudadana»."
+        },
+        {
+          "id": "A2",
+          "descripcion": "Tipo: compromiso. Profundizar en la responsabilidad social del personal investigador. Cita: «profundizando en la responsabilidad social del personal investigador»."
+        },
+        {
+          "id": "A3",
+          "descripcion": "Tipo: compromiso. Crear el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas. Cita: «Crearemos el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas»."
+        },
+        {
+          "id": "A4",
+          "descripcion": "Tipo: compromiso. Potenciar la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos. Cita: «potenciaremos la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos»."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "A1",
+          "afirmacion": {
+            "texto": "Impulsar modelos de ciencia abierta y ciudadana, en los que la ciudadanía participe y el conocimiento científico sea accesible para todos.",
+            "tema": "Educación",
+            "entidades": [
+              "ciencia abierta",
+              "ciencia ciudadana"
+            ],
+            "cita": "Impulsaremos modelos de ciencia abierta y ciudadana",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Impulsar modelos de ciencia abierta y ciudadana",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A2",
+          "afirmacion": {
+            "texto": "Seguir avanzando en que las personas que investigan asuman una mayor responsabilidad hacia la sociedad.",
+            "tema": "Educación",
+            "entidades": [
+              "responsabilidad social",
+              "personal investigador"
+            ],
+            "cita": "profundizando en la responsabilidad social del personal investigador",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "Consolidaremos el Estatuto del Personal de Investigación"
+              }
+            ],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Profundizar en la responsabilidad social del personal investigador",
+            "objetivo": "",
+            "destinatarios": "personal investigador",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A3",
+          "afirmacion": {
+            "texto": "Crear un Consejo Ciudadano de Ciencia que dependa del Congreso de los Diputados, para impulsar propuestas de la ciudadanía que puedan convertirse en leyes.",
+            "tema": "Educación",
+            "entidades": [
+              "Consejo Ciudadano de Ciencia",
+              "Congreso de los Diputados",
+              "iniciativas legislativas"
+            ],
+            "cita": "Crearemos el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Crear el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados",
+            "objetivo": "Dinamizar propuestas ciudadanas en iniciativas legislativas",
+            "destinatarios": "ciudadanía",
+            "instrumento": "Consejo Ciudadano de Ciencia",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A4",
+          "afirmacion": {
+            "texto": "Reforzar a la sociedad civil científica, formada por sociedades científicas, reales academias y asambleas, para que sirva de contrapeso a los grupos de presión de empresas y corporaciones.",
+            "tema": "Educación",
+            "entidades": [
+              "sociedad civil científica",
+              "reales academias",
+              "grupos de presión corporativos"
+            ],
+            "cita": "potenciaremos la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Potenciar la sociedad civil científica (sociedades, reales academias y asambleas)",
+            "objetivo": "Actuar como contrapeso a los grupos de presión corporativos",
+            "destinatarios": "sociedades científicas, reales academias y asambleas",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2452,
+        "output_tokens": 482,
+        "total_tokens": 2934,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3823,
+        "output_tokens": 1306,
+        "total_tokens": 5129,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  },
+  {
+    "caso": 6,
+    "id": "ProgramaFrenteAmplio_695",
+    "expectativa": "Debe recuperar umbrales de ofertas anormalmente bajas y penalización de bajas temerarias.",
+    "resultado_anterior": [],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "1",
+          "descripcion": "Fragmento principal: 'moderadas, revisión de umbrales de ofertas anormalmente bajas y penalizaciones estrictas a las bajas temerarias.' Continuación de la frase iniciada en el contexto anterior ('diseño de fórmulas que despenalicen bajadas moderadas, revisión de umbrales de ofertas'). Medidas identificadas en el fragmento principal: (a) 'revisión de umbrales de ofertas anormalmente bajas' (acción futura: revisar los umbrales de ofertas anormalmente bajas); (b) 'penalizaciones estrictas a las bajas temerarias' (acción futura: aplicar penalizaciones estrictas a las bajas temerarias). Tipo provisional: compromiso para ambas. Sujeto de la continuación: reforma de la Ley de Contratos del Sector Público (contexto anterior)."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "1",
+          "afirmacion": {
+            "texto": "Revisar los límites a partir de los cuales una oferta de precio en un contrato público se considera anormalmente baja. Forma parte de la reforma de la Ley de Contratos del Sector Público.",
+            "tema": "Otros",
+            "entidades": [
+              "Ley de Contratos del Sector Público",
+              "Ofertas anormalmente bajas",
+              "Bajas temerarias"
+            ],
+            "cita": "revisión de umbrales de ofertas anormalmente bajas y penalizaciones estrictas a las bajas temerarias.",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "Reforma de la Ley de Contratos del Sector Público y criterios sociales/ambientales"
+              },
+              {
+                "fragmento": "anterior",
+                "texto": "diseño de fórmulas que despenalicen bajadas moderadas, revisión de umbrales de ofertas"
+              }
+            ],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Revisar los umbrales de ofertas anormalmente bajas",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "Reforma de la Ley de Contratos del Sector Público",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "1",
+          "afirmacion": {
+            "texto": "Aplicar sanciones severas a las empresas que presenten ofertas de precio muy bajas e injustificadas en contratos públicos. Forma parte de la reforma de la Ley de Contratos del Sector Público.",
+            "tema": "Otros",
+            "entidades": [
+              "Bajas temerarias",
+              "Penalizaciones",
+              "Ley de Contratos del Sector Público"
+            ],
+            "cita": "penalizaciones estrictas a las bajas temerarias.",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "Reforma de la Ley de Contratos del Sector Público y criterios sociales/ambientales"
+              }
+            ],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Aplicar penalizaciones estrictas a las bajas temerarias",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "Reforma de la Ley de Contratos del Sector Público",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [
+        "identificadores repetidos en el resultado"
+      ],
+      "reintentos": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2338,
+        "output_tokens": 354,
+        "total_tokens": 2692,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3581,
+        "output_tokens": 827,
+        "total_tokens": 4408,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  },
+  {
+    "caso": 10,
+    "id": "ProgramaFrenteAmplio_98",
+    "expectativa": "Debe identificar declaración automática de zonas tensionadas y actuación subsidiaria estatal.",
+    "resultado_anterior": [],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "A1",
+          "descripcion": "La declaración de Zona de Mercado Residencial Tensionado (ZMRT) será obligatoria y automática en el momento en que una demarcación cumpla con los parámetros objetivos legalmente establecidos en la Ley de Vivienda (carga de vivienda >30 % de la renta media o incremento acumulado superior al IPC + 3 puntos)."
+        },
+        {
+          "id": "A2",
+          "descripcion": "Si la comunidad autónoma correspondiente se negase a tramitar la declaración, el Ministerio de Vivienda actuará de forma subsidiaria activando la ZMRT de oficio o a solicitud expresa del Ayuntamiento afectado (la continuación de la frase está en el fragmento posterior)."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "A1",
+          "afirmacion": {
+            "texto": "Cuando una zona cumpla los requisitos objetivos que fija la Ley de Vivienda, la declaración de zona de mercado residencial tensionado será obligatoria y automática. Los requisitos son que la carga de vivienda supere el 30 % de la renta media, o que el aumento acumulado supere el IPC en más de 3 puntos. Zona tensionada significa que el mercado de alquiler está muy presionado por los precios.",
+            "tema": "Vivienda",
+            "entidades": [
+              "Zona de Mercado Residencial Tensionado (ZMRT)",
+              "Ley de Vivienda",
+              "Carga de vivienda",
+              "IPC"
+            ],
+            "cita": "La declaración de Zona de Mercado Residencial Tensionado (ZMRT) será obligatoria y automática en el momento en que una demarcación cumpla con los parámetros objetivos legalmente establecidos en la Ley de Vivienda (carga de vivienda &gt;30 % de la renta media o incremento acumulado superior al IPC + 3 puntos)",
+            "citas_contexto": [],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Declarar obligatoria y automáticamente una Zona de Mercado Residencial Tensionado cuando una demarcación cumpla los parámetros objetivos de la Ley de Vivienda",
+            "objetivo": "",
+            "destinatarios": "Demarcaciones que cumplan los parámetros de la Ley de Vivienda",
+            "instrumento": "Declaración de Zona de Mercado Residencial Tensionado",
+            "ambito_territorial": "Demarcación que cumpla los parámetros objetivos legalmente establecidos",
+            "plazo": "En el momento en que se cumplan los parámetros",
+            "cuantia": "Carga de vivienda superior al 30 % de la renta media, o incremento acumulado superior al IPC + 3 puntos"
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A2",
+          "afirmacion": {
+            "texto": "Si una comunidad autónoma no quiere tramitar la declaración de zona tensionada, el Ministerio de Vivienda actuará en su lugar. Podrá declarar la zona de oficio, es decir, por iniciativa propia, o a petición expresa del ayuntamiento afectado.",
+            "tema": "Vivienda",
+            "entidades": [
+              "Zona de Mercado Residencial Tensionado (ZMRT)",
+              "Ministerio de Vivienda",
+              "Comunidad autónoma",
+              "Ayuntamiento"
+            ],
+            "cita": "Si la comunidad autónoma correspondiente se negase a tramitar la declaración, el Ministerio de Vivienda actuará de forma subsidiaria activando la ZMRT de oficio o a solicitud expresa del",
+            "citas_contexto": [
+              {
+                "fragmento": "siguiente",
+                "texto": "la ZMRT de oficio o a solicitud expresa del Ayuntamiento afectado."
+              }
+            ],
+            "tipo_afirmacion": "compromiso",
+            "accion": "Si una comunidad autónoma se niega a tramitar la declaración, el Ministerio de Vivienda activa de forma subsidiaria la Zona de Mercado Residencial Tensionado, de oficio o a solicitud expresa del Ayuntamiento afectado",
+            "objetivo": "",
+            "destinatarios": "Ayuntamientos afectados",
+            "instrumento": "Actuación subsidiaria del Ministerio de Vivienda",
+            "ambito_territorial": "Territorio de la comunidad autónoma que se niegue a tramitar la declaración",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2194,
+        "output_tokens": 299,
+        "total_tokens": 2493,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3382,
+        "output_tokens": 1283,
+        "total_tokens": 4665,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  },
+  {
+    "caso": 21,
+    "id": "PROGRAMAPSOE29N26_240",
+    "expectativa": "El cambio impulsado por el ministerio se describe en pasado, no como compromiso futuro.",
+    "resultado_anterior": [
+      {
+        "cita": "la ampliación de un parque público de vivienda asequible",
+        "id": "prop_011be424fb2bb64858a362a5",
+        "texto": "Ampliar el parque público de vivienda asequible, es decir, las casas con precio accesible que gestiona la administración pública."
+      }
+    ],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "A1",
+          "descripcion": "Desde el Ministerio se ha impulsado un cambio de paradigma sustentado en dos ejes: la ampliación de un parque público de vivienda asequible y la defensa de la función social de la vivienda. Tipo: hecho_realizado (\"hemos impulsado\"). Cita del fragmento principal: \"Desde el Ministerio hemos impulsado un cambio de paradigma que se sustenta en dos ejes\"."
+        },
+        {
+          "id": "A2",
+          "descripcion": "Eje 1: ampliación de un parque público de vivienda asequible. Tipo: aspiracion (objetivo general sin acción concreta). Cita: \"la ampliación de un parque público de vivienda asequible\"."
+        },
+        {
+          "id": "A3",
+          "descripcion": "Eje 2: defensa de la función social de la vivienda. Tipo: aspiracion (objetivo general sin acción concreta). Cita: \"la defensa de la función social de la vivienda\"."
+        },
+        {
+          "id": "A4",
+          "descripcion": "No existe una dicotomía entre construir y regular; ambas son líneas de trabajo complementarias e imprescindibles. Tipo: diagnostico (descripción de la postura sobre la situación). Cita: \"No existe una dicotomía entre construir y regular; ambas son líneas de trabajo complementarias e imprescindibles\"."
+        },
+        {
+          "id": "A5",
+          "descripcion": "Afirmación de que el partido ha demostrado lo anterior. Tipo: hecho_realizado (\"Lo hemos demostrado\"). Cita: \"Lo hemos demostrado.\""
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "A1",
+          "afirmacion": {
+            "texto": "Desde el Ministerio de Vivienda y Agenda Urbana se ha puesto en marcha un nuevo enfoque en la política de vivienda. Se apoya en dos ideas: aumentar el parque público de vivienda asequible (viviendas de alquiler o compra a precios accesibles que son propiedad pública) y defender que la vivienda cumpla una función social.",
+            "tema": "Vivienda",
+            "entidades": [
+              "Ministerio de Vivienda y Agenda Urbana",
+              "parque público de vivienda asequible",
+              "función social de la vivienda"
+            ],
+            "cita": "Desde el Ministerio hemos impulsado un cambio de paradigma que se sustenta en dos ejes",
+            "citas_contexto": [],
+            "tipo_afirmacion": "hecho_realizado",
+            "accion": "Impulsar un cambio de enfoque en la política de vivienda basado en ampliar el parque público de vivienda asequible y defender la función social de la vivienda",
+            "objetivo": "Ampliar el parque público de vivienda asequible y defender la función social de la vivienda",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A2",
+          "afirmacion": {
+            "texto": "Ampliar el parque público de vivienda asequible.",
+            "tema": "Vivienda",
+            "entidades": [
+              "parque público de vivienda asequible"
+            ],
+            "cita": "la ampliación de un parque público de vivienda asequible",
+            "citas_contexto": [],
+            "tipo_afirmacion": "aspiracion",
+            "accion": "Ampliar el parque público de vivienda asequible",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A3",
+          "afirmacion": {
+            "texto": "Defender la función social de la vivienda, es decir, que la vivienda sirva al interés general y no solo como bien de inversión.",
+            "tema": "Vivienda",
+            "entidades": [
+              "función social de la vivienda"
+            ],
+            "cita": "la defensa de la función social de la vivienda",
+            "citas_contexto": [],
+            "tipo_afirmacion": "aspiracion",
+            "accion": "Defender la función social de la vivienda",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A4",
+          "afirmacion": {
+            "texto": "No hay que elegir entre construir vivienda y regularla: ambas cosas son líneas de trabajo que se complementan y son necesarias.",
+            "tema": "Vivienda",
+            "entidades": [
+              "construcción de vivienda",
+              "regulación de la vivienda"
+            ],
+            "cita": "No existe una dicotomía entre construir y regular; ambas son líneas de trabajo complementarias e imprescindibles",
+            "citas_contexto": [],
+            "tipo_afirmacion": "diagnostico",
+            "accion": "",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "A5",
+          "afirmacion": {
+            "texto": "El partido afirma que ha demostrado que construir y regular son líneas de trabajo compatibles.",
+            "tema": "Vivienda",
+            "entidades": [
+              "construcción de vivienda",
+              "regulación de la vivienda"
+            ],
+            "cita": "No existe una dicotomía entre construir y regular; ambas son líneas de trabajo complementarias e imprescindibles. Lo hemos demostrado.",
+            "citas_contexto": [],
+            "tipo_afirmacion": "hecho_realizado",
+            "accion": "",
+            "objetivo": "",
+            "destinatarios": "",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 1
+    },
+    "usos": [
+      {
+        "input_tokens": 2358,
+        "output_tokens": 591,
+        "total_tokens": 2949,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3842,
+        "output_tokens": 1369,
+        "total_tokens": 5211,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3384,
+        "output_tokens": 317,
+        "total_tokens": 3701,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  },
+  {
+    "caso": 25,
+    "id": "PROGRAMAPSOE29N26_614",
+    "expectativa": "Centros de atención y protección de huérfanos aparecen como hechos ya realizados.",
+    "resultado_anterior": [
+      {
+        "cita": "crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61",
+        "id": "prop_d3e536e0fb19d676695357b2",
+        "texto": "Crear centros de atención a víctimas de violencia sexual. El compromiso citado habla de 52 centros, y el texto indica que se alcanzaron 61. Es un logro ya realizado que se presenta como cumplimiento de un acuerdo con la Unión Europea, no una propuesta futura."
+      },
+      {
+        "cita": "hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género",
+        "id": "prop_23c38858bdc5d995e6d01fb8",
+        "texto": "Mejorar la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género. Ya se ha hecho, según el texto."
+      }
+    ],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "H1",
+          "descripcion": "Tipo: hecho_realizado. Texto: Hemos superado el compromiso adquirido con la Unión Europea de crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61. Cita: \"adquirido con la Unión Europea de crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61\". Acción: crear centros de atención a víctimas de violencia sexual. Cifras: 52 (compromiso con la Unión Europea), 61 (centros alcanzados). Tema: Violencia de género. Entidades: centros de atención a víctimas de violencia sexual; Unión Europea. Citas de contexto: anterior, porque la frase comienza en el contexto anterior: \"Hemos superado el compromiso adquirido con la Unión Europea de crear 52\"."
+        },
+        {
+          "id": "H2",
+          "descripcion": "Tipo: hecho_realizado. Texto: Hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género. Cita: \"Y hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género\". Acción: mejorar la protección económica e indemnizaciones. Destinatarios: huérfanos y huérfanas de la violencia de género. Tema: Violencia de género. Entidades: protección económica de huérfanos de la violencia de género; indemnizaciones a huérfanos de la violencia de género."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "H1",
+          "afirmacion": {
+            "texto": "Se han creado 61 centros de atención a víctimas de violencia sexual, por encima de los 52 que se había comprometido a crear la Unión Europea. Es decir, se ha superado el compromiso previsto con la Unión Europea.",
+            "tema": "Seguridad",
+            "entidades": [
+              "centros de atención a víctimas de violencia sexual",
+              "Unión Europea"
+            ],
+            "cita": "adquirido con la Unión Europea de crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "Hemos superado el compromiso adquirido con la Unión Europea de crear 52"
+              }
+            ],
+            "tipo_afirmacion": "hecho_realizado",
+            "accion": "Crear centros de atención a víctimas de violencia sexual",
+            "objetivo": "Cumplir el compromiso adquirido con la Unión Europea de crear 52 centros de atención a víctimas de violencia sexual",
+            "destinatarios": "víctimas de violencia sexual",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": "52 centros comprometidos con la Unión Europea; 61 centros alcanzados"
+          },
+          "evidencia_valida": true
+        },
+        {
+          "id_hallazgo": "H2",
+          "afirmacion": {
+            "texto": "Se ha mejorado la ayuda económica y las indemnizaciones que reciben los huérfanos y huérfanas de la violencia de género, es decir, los hijos e hijas de mujeres asesinadas por violencia machista.",
+            "tema": "Seguridad",
+            "entidades": [
+              "protección económica de huérfanos de la violencia de género",
+              "indemnizaciones a huérfanos de la violencia de género"
+            ],
+            "cita": "Y hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género",
+            "citas_contexto": [],
+            "tipo_afirmacion": "hecho_realizado",
+            "accion": "Mejorar la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género",
+            "objetivo": "",
+            "destinatarios": "huérfanos y huérfanas de la violencia de género",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2391,
+        "output_tokens": 570,
+        "total_tokens": 2961,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3850,
+        "output_tokens": 836,
+        "total_tokens": 4686,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  },
+  {
+    "caso": 57,
+    "id": "Programa-completo-A5-1_125",
+    "expectativa": "El fiscal general es el sujeto de la garantía cuyo verbo está en el fragmento anterior.",
+    "resultado_anterior": [],
+    "resultado_nuevo": {
+      "inventario": [
+        {
+          "id": "H1",
+          "descripcion": "Fragmento principal: \"competencia profesional e independencia del Fiscal General del Estado.\" Es la continuación de la medida 100 (contexto anterior): garantizar la idoneidad, imparcialidad, competencia profesional e independencia del Fiscal General del Estado. Acción: garantizar (aspiración, sin mecanismo concreto en el fragmento principal). Sujeto de la acción: los cargos judiciales y el Fiscal General del Estado, según la continuación anterior. No se mencionan instrumento ni plazo en el fragmento principal."
+        }
+      ],
+      "registros": [
+        {
+          "id_hallazgo": "H1",
+          "afirmacion": {
+            "texto": "Garantizar la idoneidad, imparcialidad, competencia profesional e independencia del Fiscal General del Estado. El fragmento no concreta ningún mecanismo ni plazo para lograrlo.",
+            "tema": "Seguridad",
+            "entidades": [
+              "Fiscal General del Estado",
+              "independencia judicial"
+            ],
+            "cita": "competencia profesional e independencia del Fiscal General del Estado.",
+            "citas_contexto": [
+              {
+                "fragmento": "anterior",
+                "texto": "Garantizar la idoneidad, imparcialidad, competencia profesional e independencia del"
+              }
+            ],
+            "tipo_afirmacion": "aspiracion",
+            "accion": "Garantizar la idoneidad, imparcialidad, competencia profesional e independencia del Fiscal General del Estado",
+            "objetivo": "Independencia y despolitización de la Justicia",
+            "destinatarios": "Fiscal General del Estado",
+            "instrumento": "",
+            "ambito_territorial": "",
+            "plazo": "",
+            "cuantia": ""
+          },
+          "evidencia_valida": true
+        }
+      ],
+      "omitidos": [],
+      "desconocidos": [],
+      "errores": [],
+      "reintentos": 0
+    },
+    "usos": [
+      {
+        "input_tokens": 2247,
+        "output_tokens": 245,
+        "total_tokens": 2492,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      },
+      {
+        "input_tokens": 3381,
+        "output_tokens": 399,
+        "total_tokens": 3780,
+        "input_token_details": {
+          "cache_read": 0,
+          "cache_creation": 0,
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_token_details": {
+          "reasoning": 0
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,893 @@
+[
+  [
+    "misma_cita_y_accion",
+    [
+      {
+        "id": "prop_a1eff671ac59a264cd1919c2",
+        "partido": "Frente Amplio",
+        "texto": "Quieren reducir los precios que se pagan por los alquileres y las hipotecas.",
+        "accion": "Bajar el precio de alquileres e hipotecas",
+        "cita": "Bajar el precio de alquileres e hipotecas",
+        "tipo": null,
+        "fragmentos": [
+          "ProgramaFrenteAmplio_91"
+        ]
+      },
+      {
+        "id": "prop_f8e0444037a68efc4a338a1b",
+        "partido": "Frente Amplio",
+        "texto": "Disminuir los precios de los alquileres y de las hipotecas.",
+        "accion": "Bajar el precio de alquileres e hipotecas",
+        "cita": "Bajar el precio de alquileres e hipotecas",
+        "tipo": null,
+        "fragmentos": [
+          "ProgramaFrenteAmplio_3"
+        ]
+      }
+    ]
+  ],
+  [
+    "misma_cita_y_accion",
+    [
+      {
+        "id": "prop_2f9851f6ccf3a42d9eee07b4",
+        "partido": "PP",
+        "texto": "Construir un millón de viviendas más en España. El texto solo enuncia el objetivo; no concreta plazos, cuantías ni cómo se haría.",
+        "accion": "Construir un millón de viviendas más en España",
+        "cita": "SE CONSTRUIRÁ UN MILLÓN DE VIVIENDAS MÁS EN ESPAÑA",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_12"
+        ]
+      },
+      {
+        "id": "prop_63dfb43001fc6d82f5a3876b",
+        "partido": "PP",
+        "texto": "Construir un millón de viviendas más en España.",
+        "accion": "Construir un millón de viviendas más en España",
+        "cita": "SE CONSTRUIRÁ UN MILLÓN DE VIVIENDAS MÁS EN ESPAÑA",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_331"
+        ]
+      }
+    ]
+  ],
+  [
+    "misma_cita_y_accion",
+    [
+      {
+        "id": "prop_8cf4d1ab5dda7e0afafcb585",
+        "partido": "PSOE",
+        "texto": "Blindar en la Constitución el sistema público de pensiones y la forma de subirlas según el IPC (índice de precios al consumo, que mide la subida de precios). Así se garantizaría el derecho de las personas mayores a una pensión digna, suficiente y actualizada.",
+        "accion": "Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC",
+        "cita": "Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC, garantizando el derecho de las personas mayores a una pensión digna, suficiente y actualizada.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_351"
+        ]
+      },
+      {
+        "id": "prop_e6cab668e7d3e3a5eb9f7c71",
+        "partido": "PSOE",
+        "texto": "Incluir en la Constitución el sistema público de pensiones, de forma que quede protegido por la norma más alta del país. Las pensiones se subirían según el IPC (la subida de precios), y se garantiza el derecho de las personas mayores a una pensión digna, suficiente y actualizada.",
+        "accion": "Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC",
+        "cita": "Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC, garantizando el derecho de las personas mayores a una pensión digna, suficiente y actualizada.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_694"
+        ]
+      }
+    ]
+  ],
+  [
+    "misma_cita_y_accion",
+    [
+      {
+        "id": "prop_32c47fc057ebb7827f4496f9",
+        "partido": "PSOE",
+        "texto": "Completar los corredores de transporte Mediterráneo y Atlántico.",
+        "accion": "Culminar los corredores Mediterráneo y Atlántico",
+        "cita": "culminaremos los corredores Mediterráneo y Atlántico",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_155"
+        ]
+      },
+      {
+        "id": "prop_837a7bcc535234c2fab68bdd",
+        "partido": "PSOE",
+        "texto": "Completar los corredores ferroviarios Mediterráneo y Atlántico.",
+        "accion": "Culminar los corredores Mediterráneo y Atlántico",
+        "cita": "culminaremos los corredores Mediterráneo y Atlántico",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_215"
+        ]
+      }
+    ]
+  ],
+  [
+    "misma_cita_y_accion",
+    [
+      {
+        "id": "prop_4947438897841dbd64069d28",
+        "partido": "VOX",
+        "texto": "Cambiar o eliminar las normas que pudieran dificultar que la prioridad nacional se cumpla plena y eficazmente.",
+        "accion": "Modificar o derogar normativas que dificulten la prioridad nacional",
+        "cita": "Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "Programa-completo-A5-1_39"
+        ]
+      },
+      {
+        "id": "prop_5cfd98107e9de035e3f63b86",
+        "partido": "VOX",
+        "texto": "Modificar o derogar las normas que pudieran dificultar la aplicación plena y efectiva del principio de prioridad nacional.",
+        "accion": "Modificar o derogar normativas que dificulten la prioridad nacional",
+        "cita": "Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.",
+        "tipo": null,
+        "fragmentos": [
+          "Programa-completo-A5-1_33"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_99f9d5322e381f5d0f9f27e1",
+        "partido": "Frente Amplio",
+        "texto": "Garantizar que los investigadores puedan acceder a los datos internos de las plataformas digitales.",
+        "accion": "Garantizar el acceso de los investigadores a los datos internos de las plataformas",
+        "cita": "Garantizaremos el acceso de los investigadores a los datos internos de las plataformas.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_857"
+        ]
+      },
+      {
+        "id": "prop_e91b82a5733ca31c8eb36795",
+        "partido": "Frente Amplio",
+        "texto": "Garantizar que los investigadores puedan acceder a los datos internos de las plataformas digitales.",
+        "accion": "Garantizar el acceso de los investigadores a los datos internos de las plataformas",
+        "cita": "Garantizaremos el",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_856"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_35020fdc5f753fbfb9649a84",
+        "partido": "Frente Amplio",
+        "texto": "Prohibir por ley que se corte el suministro de agua por motivos económicos.",
+        "accion": "Establecer por ley la prohibición de cortes de suministro de agua por motivos económicos",
+        "cita": "la prohibición legal de cortes de suministro por motivos económicos",
+        "tipo": null,
+        "fragmentos": [
+          "ProgramaFrenteAmplio_564"
+        ]
+      },
+      {
+        "id": "prop_800427922769ae485ad8d81a",
+        "partido": "Frente Amplio",
+        "texto": "Prohibir por ley que se corte el suministro de agua por motivos económicos.",
+        "accion": "Prohibir por ley los cortes de suministro de agua por motivos económicos",
+        "cita": "prohibición legal de cortes de suministro por motivos económicos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_565"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_da84b7e0f2293d940ae05878",
+        "partido": "Frente Amplio",
+        "texto": "Promover la separación estructural de actividades a nivel europeo cuando sea necesario.",
+        "accion": "Promover la separación estructural de actividades a nivel europeo cuando sea necesario",
+        "cita": "promoviendo la separación estructural de actividades a nivel europeo cuando sea necesario",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_865"
+        ]
+      },
+      {
+        "id": "prop_f28f78b50b0beea28478fe88",
+        "partido": "Frente Amplio",
+        "texto": "Promover la separación estructural de actividades a nivel europeo cuando sea necesario.",
+        "accion": "Promover la separación estructural de actividades a nivel europeo",
+        "cita": "impondremos restricciones a la adquisi-",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_864"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_98474a0feffc28aa5cd89c6b",
+        "partido": "Frente Amplio",
+        "texto": "Reducir de tres a un millón de euros el patrimonio neto a partir del cual empieza a aplicarse el impuesto, sin perjuicio del mínimo exento de 700.000 euros.",
+        "accion": "Reducir de tres a un millón de euros el patrimonio neto a partir del cual comienza a operar",
+        "cita": "para reducir de tres a un millón de euros el patrimonio neto a partir del cual comienza a operar, sin perjuicio del mínimo exento de 700.000 euros",
+        "tipo": null,
+        "fragmentos": [
+          "ProgramaFrenteAmplio_344"
+        ]
+      },
+      {
+        "id": "prop_fb807891a726bca9765fbc4e",
+        "partido": "Frente Amplio",
+        "texto": "Reducir de tres a un millón de euros el patrimonio neto a partir del cual empieza a aplicarse el impuesto, sin perjuicio del mínimo exento de 700.000 euros.",
+        "accion": "Reducir el patrimonio neto a partir del cual se aplica el impuesto de tres a un millón de euros",
+        "cita": "reducir de tres a un millón de euros el",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "ProgramaFrenteAmplio_343"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_01bb01e978b855c283cb76c7",
+        "partido": "Podemos",
+        "texto": "Aprobar una Estrategia Estatal de Prevención del Abandono de animales, con financiación suficiente para que los municipios puedan recoger, atender, rehabilitar y acoger a los animales.",
+        "accion": "Aprobar una Estrategia Estatal de Prevención del Abandono y financiarla",
+        "cita": "suficiente para que los municipios garanticen la recogida, atención, rehabilitación y acogida de los animales",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_900"
+        ]
+      },
+      {
+        "id": "prop_639303547901abafa4fa5199",
+        "partido": "Podemos",
+        "texto": "Aprobar una Estrategia Estatal de Prevención del Abandono de animales, con financiación suficiente para que los municipios puedan recoger, atender, rehabilitar y acoger a los animales.",
+        "accion": "Aprobar una Estrategia Estatal de Prevención del Abandono con financiación suficiente",
+        "cita": "Aprobaremos una Estrategia Estatal de Prevención del Abandono, con financiación suficiente para que los municipios garanticen la",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_899"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_6789a0c12c8a467101e9742c",
+        "partido": "Podemos",
+        "texto": "Crear un Centro Estatal de Memoria Democrática.",
+        "accion": "Crear un Centro Estatal de Memoria Democrática",
+        "cita": "la creación de un Centro",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1028"
+        ]
+      },
+      {
+        "id": "prop_802fec948196564601398c96",
+        "partido": "Podemos",
+        "texto": "Crear un Centro Estatal de Memoria Democrática.",
+        "accion": "Crear un Centro Estatal de Memoria Democrática",
+        "cita": "la creación de un Centro Estatal de Memoria Democrática",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1029"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_6b78f1c8af332bf13234ea7c",
+        "partido": "Podemos",
+        "texto": "Crear un fondo de financiación para municipios que pague el 100% del coste de instalar placas solares en barrios vulnerables y/o para familias de ingresos bajos.",
+        "accion": "Crear un fondo de financiación para municipios",
+        "cita": "una medida tanto de ahorro energético como de política social es la creación de un fondo de financiación para municipios",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_716"
+        ]
+      },
+      {
+        "id": "prop_73253d75516f217f60a173df",
+        "partido": "Podemos",
+        "texto": "Crear un fondo de financiación para municipios que pague el 100% del coste de instalar placas solares en barrios vulnerables y/o para familias de ingresos bajos.",
+        "accion": "Crear un fondo de financiación para municipios para financiar el 100% del coste de instalación de placas solares",
+        "cita": "un fondo de financiación para municipios que permita la financiación al 100% del coste de instalación de placas en barrios vulnerables y/o para familias de ingresos bajos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_717"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_42c3b1d4236f3741856f44a2",
+        "partido": "Podemos",
+        "texto": "Crear un servicio específico de orientación y asistencia en el Registro Civil de Ceuta, en el que tendrán que participar los colectivos afectados.",
+        "accion": "Crear un servicio específico de orientación y asistencia en el Registro Civil de Ceuta",
+        "cita": "de Ceuta en el que tendrán que participar los colectivos afectados",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1032"
+        ]
+      },
+      {
+        "id": "prop_600b16cb163f520fc27b10bc",
+        "partido": "Podemos",
+        "texto": "Crear un servicio específico de orientación y asistencia en el Registro Civil de Ceuta, en el que tendrán que participar los colectivos afectados.",
+        "accion": "Crear un servicio específico de orientación y asistencia en el Registro Civil de Ceuta",
+        "cita": "se creará un servicio específico de orientación y asistencia en el Registro Civil de Ceuta en el que tendrán que participar los",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1031"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_0118c04912dfc4e129976df0",
+        "partido": "Podemos",
+        "texto": "Crear una red social pública, controlada democráticamente y al servicio del interés general.",
+        "accion": "Crear una red social pública bajo control democrático",
+        "cita": "Creación de una red social pública bajo control democrático y subordinada al interés general.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1041"
+        ]
+      },
+      {
+        "id": "prop_badff5e5d60828f01d277364",
+        "partido": "Podemos",
+        "texto": "Crear una red social pública, controlada democráticamente y al servicio del interés general.",
+        "accion": "Crear una red social pública",
+        "cita": "mediante la creación de una red social pública que ejercite la máxima transparencia en sus algoritmos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_1042"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_dec79a3f12c760676909b2de",
+        "partido": "Podemos",
+        "texto": "Dar una respuesta humanitaria a todas las personas migrantes en Ceuta, basada en el respeto a los derechos humanos.",
+        "accion": "Garantizar una respuesta humanitaria para todas las personas migrantes en Ceuta",
+        "cita": "Garantizaremos una respuesta humanitaria para todas las personas migrantes en Ceuta basada en el respeto a los derechos humanos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_226"
+        ]
+      },
+      {
+        "id": "prop_f204c22f792bb05900ab7e79",
+        "partido": "Podemos",
+        "texto": "Dar una respuesta humanitaria a todas las personas migrantes en Ceuta, basada en el respeto a los derechos humanos.",
+        "accion": "Garantizar una respuesta humanitaria para todas las personas migrantes en Ceuta",
+        "cita": "a los servicios públicos básicos y a las mayores garantías jurídicas y representación letrada para respetar sus derechos humanos, el derecho de asilo y el derecho internacional",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_227"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_54428d402482326dcdbfc355",
+        "partido": "Podemos",
+        "texto": "Denunciar las injerencias en los espacios políticos y democráticos de los países latinoamericanos, especialmente las realizadas por la administración estadounidense.",
+        "accion": "Denunciar las injerencias en los espacios políticos y democráticos de los países latinoamericanos, especialmente las realizadas por la administración estadounidense",
+        "cita": "denunciaremos las injerencias en los espacios políticos y democrático de los países Latinoamericanos, especialmente aquellas realizadas por la administración estadounidense.",
+        "tipo": null,
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_190"
+        ]
+      },
+      {
+        "id": "prop_9b4cd7567668398b800835f6",
+        "partido": "Podemos",
+        "texto": "Denunciar las injerencias en los espacios políticos y democráticos de los países latinoamericanos, especialmente las realizadas por la administración estadounidense.",
+        "accion": "Denunciar las injerencias en los espacios políticos y democráticos de los países latinoamericanos",
+        "cita": "denunciaremos las injerencias en los",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_189"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_98d8f379c9ba0c2ae0fd73fb",
+        "partido": "Podemos",
+        "texto": "Establecer un sistema de etiquetado claro y fiable que permita conocer las condiciones de bienestar animal en la producción de alimentos.",
+        "accion": "Establecer un sistema de etiquetado claro y fiable que permita conocer las condiciones de bienestar animal en la producción de alimentos",
+        "cita": "estableceremos un sistema de etiquetado claro y fiable",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_920"
+        ]
+      },
+      {
+        "id": "prop_ce92ca3b0a041c3b0fa1fda5",
+        "partido": "Podemos",
+        "texto": "Establecer un sistema de etiquetado claro y fiable que permita conocer las condiciones de bienestar animal en la producción de alimentos.",
+        "accion": "Establecer un sistema de etiquetado claro y fiable sobre las condiciones de bienestar animal en la producción de alimentos",
+        "cita": "un sistema de etiquetado claro y fiable que permita conocer las condiciones de bienestar animal en la producción de alimentos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_921"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_1f46cdbee80c46df6f2c0a03",
+        "partido": "Podemos",
+        "texto": "Garantizar la participación efectiva de las poblaciones afectadas por proyectos mineros.",
+        "accion": "Garantizar la participación efectiva de las poblaciones afectadas",
+        "cita": "participación efectiva de las poblaciones afectadas y facilitaremos la acción ciudadana frente a proyectos que puedan dañar el entorno.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_876"
+        ]
+      },
+      {
+        "id": "prop_4531f2f4b3ed521b92580fac",
+        "partido": "Podemos",
+        "texto": "Garantizar la participación efectiva de las poblaciones afectadas por proyectos mineros.",
+        "accion": "Garantizar la participación efectiva de las poblaciones afectadas",
+        "cita": "garantizaremos la  ",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_875"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_bca83cfd5e979627497dc25c",
+        "partido": "Podemos",
+        "texto": "Garantizar que los nombramientos discrecionales respeten los principios de mérito, capacidad, transparencia y paridad de género.",
+        "accion": "Garantizar que los nombramientos discrecionales respeten los principios de mérito, capacidad, transparencia y paridad de género",
+        "cita": "Garantizaremos también que los nombramientos discrecionales respeten los principios de mérito, capacidad, transparencia y",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_956"
+        ]
+      },
+      {
+        "id": "prop_ef38347f1eeb623db958aaa2",
+        "partido": "Podemos",
+        "texto": "Garantizar que los nombramientos discrecionales respeten los principios de mérito, capacidad, transparencia y paridad de género.",
+        "accion": "Garantizar que los nombramientos discrecionales respeten los principios de mérito, capacidad, transparencia y paridad de género",
+        "cita": "principios de mérito, capacidad, transparencia y paridad de género.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_957"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_28ea55866cd37f416202f355",
+        "partido": "Podemos",
+        "texto": "Garantizar que todos los municipios de más de 20.000 habitantes tengan una conexión ferroviaria adecuada antes de 2030, mediante servicios existentes o nuevas conexiones cuando sean necesarias.",
+        "accion": "Garantizar una conexión ferroviaria adecuada en todos los municipios de más de 20.000 habitantes",
+        "cita": "Garantizaremos que todos los municipios de más de 20.000 habitantes cuenten con una conexión ferroviaria adecuada antes de 2030,",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_754"
+        ]
+      },
+      {
+        "id": "prop_53aa0fdc70c97674cea26d8c",
+        "partido": "Podemos",
+        "texto": "Garantizar que todos los municipios de más de 20.000 habitantes tengan una conexión ferroviaria adecuada antes de 2030, mediante servicios existentes o nuevas conexiones cuando sean necesarias.",
+        "accion": "Garantizar conexión ferroviaria adecuada a los municipios de más de 20.000 habitantes",
+        "cita": "una conexión ferroviaria adecuada antes de 2030, mediante servicios existentes o nuevas conexiones cuando sean necesarias",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_755"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_99f5a4d7cee9651a3b100924",
+        "partido": "Podemos",
+        "texto": "Garantizar una asistencia jurídica gratuita digna y suficientemente financiada.",
+        "accion": "Garantizar una asistencia jurídica gratuita digna",
+        "cita": "Garantizaremos una asistencia jurídica gratuita digna",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_967"
+        ]
+      },
+      {
+        "id": "prop_e98499274d4d9f285b4f36b3",
+        "partido": "Podemos",
+        "texto": "Garantizar una asistencia jurídica gratuita digna y suficientemente financiada.",
+        "accion": "Garantizar una asistencia jurídica gratuita digna y suficientemente financiada",
+        "cita": "una asistencia jurídica gratuita digna y suficientemente financiada",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_968"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_7ce0b6e1216441baabc4c2d1",
+        "partido": "Podemos",
+        "texto": "Impulsar planes de participación democrática en los centros educativos mediante asambleas, presupuestos participativos y comisiones con representación.",
+        "accion": "Impulsar planes de participación democrática en los centros mediante asambleas, presupuestos participativos y comisiones con representación",
+        "cita": "en los centros mediante asambleas, presupuestos participativos y comisiones con representación",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_592"
+        ]
+      },
+      {
+        "id": "prop_93da7b1f44e6e4085ea1e303",
+        "partido": "Podemos",
+        "texto": "Impulsar planes de participación democrática en los centros educativos mediante asambleas, presupuestos participativos y comisiones con representación.",
+        "accion": "Impulsar planes de participación democrática en los centros",
+        "cita": "Impulsaremos planes de participación democrática en los centros mediante asambleas, presupuestos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_591"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_9408e682fc281b21df7032e5",
+        "partido": "Podemos",
+        "texto": "Reducir los alimentos ultraprocesados y el desperdicio de comida en la alimentación escolar.",
+        "accion": "Reducir los ultraprocesados y el desperdicio alimentario en la alimentación escolar",
+        "cita": "reduzca los ultraprocesados y el desperdicio alimentario",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_598"
+        ]
+      },
+      {
+        "id": "prop_fecc607c430d1ec693c219e6",
+        "partido": "Podemos",
+        "texto": "Reducir los alimentos ultraprocesados y el desperdicio de comida en la alimentación escolar.",
+        "accion": "Reducir los ultraprocesados y el desperdicio alimentario en la alimentación escolar",
+        "cita": "favorezca las compras públicas a cooperativas y pequeñas explotaciones",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_597"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_0370f0c632c42529fb06d56b",
+        "partido": "Podemos",
+        "texto": "Reforzar las alternativas basadas en la ganadería extensiva, el bienestar animal y el cuidado del territorio.",
+        "accion": "Reforzar las alternativas basadas en la ganadería extensiva, el bienestar animal y el cuidado del territorio",
+        "cita": "la ganadería extensiva, el bienestar animal y el cuidado del territorio.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_815"
+        ]
+      },
+      {
+        "id": "prop_812f330d41e72f7f3df9a920",
+        "partido": "Podemos",
+        "texto": "Reforzar las alternativas basadas en la ganadería extensiva, el bienestar animal y el cuidado del territorio.",
+        "accion": "Reforzar las alternativas basadas en la ganadería extensiva, el bienestar animal y el cuidado del territorio",
+        "cita": "reforzaremos las alternativas basadas en la ganadería extensiva, el bienestar animal y el",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "programa-electoral-paz-casa-y-trabajo_814"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_2b8f4cae29ba90e896aac691",
+        "partido": "PP",
+        "texto": "Aumentar la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia.",
+        "accion": "Aumentar la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia",
+        "cita": "aumentaremos la colaboración con las",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_142"
+        ]
+      },
+      {
+        "id": "prop_5c65ef19bf554b86d71d6c4f",
+        "partido": "PP",
+        "texto": "Aumentar la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia.",
+        "accion": "Aumentar la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia",
+        "cita": "aumentaremos la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia",
+        "tipo": null,
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_143"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_28ebb6baf4f9b63a89232b87",
+        "partido": "PP",
+        "texto": "Dar a la Audiencia Nacional, a la Policía Nacional y a la Guardia Civil los medios para revisar todos los casos de asesinatos aún sin resolver, uno por uno.",
+        "accion": "Dar medios a la Audiencia Nacional, la Policía Nacional y la Guardia Civil para revisar todos los casos",
+        "cita": "Daremos a la",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_303"
+        ]
+      },
+      {
+        "id": "prop_8be584a5a969e18206909613",
+        "partido": "PP",
+        "texto": "Dar a la Audiencia Nacional, a la Policía Nacional y a la Guardia Civil los medios para revisar todos los casos de asesinatos aún sin resolver, uno por uno.",
+        "accion": "Dar medios a la Audiencia Nacional, la Policía Nacional y la Guardia Civil para revisar todos los casos",
+        "cita": "Daremos a la Audiencia Nacional, a la Policía Nacional y a la Guardia Civil los medios para revisar todos los casos, uno por uno.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_304"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_8a7d3c8f8b42c563cdbd0d51",
+        "partido": "PP",
+        "texto": "Hacer efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural.",
+        "accion": "Hacer efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural",
+        "cita": "Haremos efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_422"
+        ]
+      },
+      {
+        "id": "prop_fa339c27772a294efd79d2f9",
+        "partido": "PP",
+        "texto": "Hacer efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural.",
+        "accion": "Hacer efectivo el Mecanismo Rural de Garantía",
+        "cita": "de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_423"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_9dd4004d914db742853edec6",
+        "partido": "PP",
+        "texto": "Restituir el Premio Nacional de Tauromaquia.",
+        "accion": "Restituir el Premio Nacional de Tauromaquia",
+        "cita": "empezando por la restitución del Premio Nacional de Tauromaquia",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_310"
+        ]
+      },
+      {
+        "id": "prop_bb779a784cf52cb2735feaa8",
+        "partido": "PP",
+        "texto": "Restituir el Premio Nacional de Tauromaquia.",
+        "accion": "Restituir el Premio Nacional de Tauromaquia",
+        "cita": "restitución del Premio Nacional de Tauromaquia",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_311"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_3a61c5a11897966eea863eb3",
+        "partido": "PSOE",
+        "texto": "Convocar nuevos concursos de acceso para garantizar el desarrollo de proyectos industriales estratégicos.",
+        "accion": "Convocar nuevos concursos de acceso",
+        "cita": "acceso para garantizar el desarrollo de proyectos industriales estratégicos.",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_166"
+        ]
+      },
+      {
+        "id": "prop_9287ae59ab52d21417f1f878",
+        "partido": "PSOE",
+        "texto": "Convocar nuevos concursos de acceso para garantizar el desarrollo de proyectos industriales estratégicos.",
+        "accion": "Convocar nuevos concursos de acceso",
+        "cita": "convocando nuevos concursos de acceso para garantizar el desarrollo de proyectos",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_165"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_7ba0c952796d62a6819ddbf8",
+        "partido": "PSOE",
+        "texto": "Garantizar que los creadores cobren por el uso de sus obras en la inteligencia artificial.",
+        "accion": "Garantizar que los creadores cobren por el uso de sus obras en la inteligencia artificial",
+        "cita": "que los creadores cobren por el uso de sus obras en la inteligencia artificial",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_801"
+        ]
+      },
+      {
+        "id": "prop_962e7a6b1a7ab50a45967e75",
+        "partido": "PSOE",
+        "texto": "Garantizar que los creadores cobren por el uso de sus obras en la inteligencia artificial.",
+        "accion": "Garantizar que los creadores cobren por el uso de sus obras en la inteligencia artificial",
+        "cita": "garantizaremos que los creadores cobren por el uso",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_800"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_61b762951ba9d330d5ca6ce1",
+        "partido": "PSOE",
+        "texto": "Llevar al Congreso una ley que suba a 16 años la edad mínima para usar redes sociales.",
+        "accion": "Llevar al Congreso la ley que eleva a 16 años la edad mínima para usar redes sociales",
+        "cita": "Llevamos al Congreso la ley que eleva a 16 años la edad mínima para usar redes sociales",
+        "tipo": null,
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_730"
+        ]
+      },
+      {
+        "id": "prop_c39f7605fc756d5619acceda",
+        "partido": "PSOE",
+        "texto": "Llevar al Congreso una ley que suba a 16 años la edad mínima para usar redes sociales.",
+        "accion": "Llevar al Congreso una ley que eleva a 16 años la edad mínima para usar redes sociales",
+        "cita": "Llevamos al Congreso la ley que eleva a 16",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "PROGRAMAPSOE29N26_729"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_98ea304490235bbdbfa50d92",
+        "partido": "Sumar",
+        "texto": "Aprobar una Estrategia Estatal de Educación para la Ciudadanía y la Justicia Global que promueva los derechos humanos, la igualdad, la democracia, la paz y la sostenibilidad, abordando las desigualdades y sus causas estructurales.",
+        "accion": "Aprobar una Estrategia Estatal de Educación para la Ciudadanía y la Justicia Global",
+        "cita": "Aprobar una Estrategia Estatal de Educación para la Ciudadanía y la Justicia Global que",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "Castellano_230"
+        ]
+      },
+      {
+        "id": "prop_e0ce7d70aadf666677d2ae9b",
+        "partido": "Sumar",
+        "texto": "Aprobar una Estrategia Estatal de Educación para la Ciudadanía y la Justicia Global que promueva los derechos humanos, la igualdad, la democracia, la paz y la sostenibilidad, abordando las desigualdades y sus causas estructurales.",
+        "accion": "Aprobar una Estrategia Estatal de Educación para la Ciudadanía y la Justicia Global",
+        "cita": "promueva los derechos humanos, la igualdad, la democracia, la paz y la sostenibilidad, abordando las desigualdades y sus causas estructurales",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "Castellano_231"
+        ]
+      }
+    ]
+  ],
+  [
+    "mismo_texto",
+    [
+      {
+        "id": "prop_61e52442313950f1a5364997",
+        "partido": "Sumar",
+        "texto": "Impulsar una reforma democrática del Consejo de Seguridad de la ONU para dar más voz a los países medianos y pequeños frente a los cinco miembros permanentes.",
+        "accion": "Impulsar una reforma democrática del Consejo de Seguridad de la ONU",
+        "cita": "Impulsar una reforma democrática del Consejo de Seguridad de la ONU que refuerce la voz de los países medianos y pequeños frente a los cinco miembros permanentes",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "Castellano_323"
+        ]
+      },
+      {
+        "id": "prop_c01aaa9b940be63db413963a",
+        "partido": "Sumar",
+        "texto": "Impulsar una reforma democrática del Consejo de Seguridad de la ONU para dar más voz a los países medianos y pequeños frente a los cinco miembros permanentes.",
+        "accion": "Impulsar una reforma democrática del Consejo de Seguridad de la ONU",
+        "cita": "reunirse y pronunciarse, reforzando el peso de la Asamblea",
+        "tipo": "compromiso",
+        "fragmentos": [
+          "Castellano_324"
+        ]
+      }
+    ]
+  ]
+]

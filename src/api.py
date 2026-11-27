@@ -77,7 +77,7 @@ def propuesta(prop_id: str):
                    pr.cita AS cita, pr.accion AS accion, pr.objetivo AS objetivo,
                    pr.destinatarios AS destinatarios, pr.instrumento AS instrumento,
                    pr.ambito_territorial AS ambito_territorial, pr.plazo AS plazo,
-                   pr.cuantia AS cuantia,
+                   pr.cuantia AS cuantia, pr.evidencias_json AS evidencias_json,
                    collect(DISTINCT e.nombre) AS entidades,
                    c.text AS chunk, c.titulo AS titulo, c.seccion AS seccion,
                    c.chunk_index AS chunk_index, c.source AS source,
@@ -99,7 +99,10 @@ def propuesta(prop_id: str):
         relaciones = s.run(
             """
             MATCH (pr:Propuesta {id: $id})-[r:OPUESTA_A|COINCIDE_CON]-(o:Propuesta)
-            RETURN type(r) AS tipo, r.motivo AS motivo, o.id AS id, o.texto AS texto, o.partido AS partido
+            WHERE coalesce(r.revision_asistente, '') <> 'no_sustentada'
+            RETURN type(r) AS tipo, r.motivo AS motivo, r.estado AS estado,
+                   r.revision_asistente AS revision_asistente, r.motivo_revision AS motivo_revision,
+                   o.id AS id, o.texto AS texto, o.partido AS partido
             """,
             id=prop_id,
         ).data()

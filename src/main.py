@@ -1,4 +1,5 @@
 import os
+import argparse
 from pathlib import Path
 from dotenv import load_dotenv
 from docling.document_converter import DocumentConverter
@@ -6,7 +7,15 @@ from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharac
 from langchain_huggingface import HuggingFaceEmbeddings
 
 from memgraph_store import MemgraphStore
-from extract_knowledge import ejecutar_pipeline_semantico, driver as semantic_driver
+from extract_knowledge import ejecutar_pipeline_semantico, mostrar_progreso, driver as semantic_driver
+
+parser = argparse.ArgumentParser(description="Indexa los PDF y genera el grafo semántico.")
+parser.add_argument("--estado", help="Archivo para reanudar la extracción semántica.")
+parser.add_argument("--relaciones", action="store_true", help="Analizar pares candidatos entre partidos.")
+parser.add_argument("--max-lotes", type=int, default=30, help="Máximo de pares por tema para relaciones.")
+args = parser.parse_args()
+if args.max_lotes < 0:
+    parser.error("--max-lotes debe ser mayor o igual que cero")
 
 load_dotenv()
 
@@ -75,8 +84,13 @@ print("=" * 60)
 
 all_chunks = []
 pdf_files = sorted(list(docs_path.glob("*.pdf")))
+if not pdf_files:
+    store.close()
+    semantic_driver.close()
+    raise SystemExit("No hay archivos PDF en docs/.")
+mostrar_progreso("Ingesta: documentos", 0, len(pdf_files))
 
-for pdf_file in pdf_files:
+for doc_num, pdf_file in enumerate(pdf_files, 1):
     partido = identificar_partido(pdf_file.name)
     cached_md = cache_md_path / f"{pdf_file.stem}.md"
 
@@ -105,16 +119,19 @@ for pdf_file in pdf_files:
     print(f"  -> Calculando embeddings e indexando en Memgraph...")
     store.add_documents(chunks_doc, batch_size=64)
     all_chunks.extend(chunks_doc)
+    mostrar_progreso("Ingesta: documentos", doc_num, len(pdf_files), pdf_file.name)
 
 print(f"\n✓ Fase 1 completada: {len(all_chunks)} chunks indexados con vectores en Memgraph.")
 
 # 5. El mismo extractor integral que el comando independiente.
 print("\n🧠 FASE 2: EXTRACCIÓN DE TODOS LOS FRAGMENTOS INDEXADOS")
 try:
-    resultado = ejecutar_pipeline_semantico()
+    resultado = ejecutar_pipeline_semantico(estado=args.estado, relaciones=args.relaciones, max_lotes=args.max_lotes)
 finally:
     semantic_driver.close()
     store.close()
 
 if resultado["fallidos"]:
     raise SystemExit("Extracción incompleta: revise los fragmentos fallidos y vuelva a ejecutar.")
+if resultado.get("relaciones", {}).get("errores"):
+    raise SystemExit("Análisis de relaciones incompleto: revise los errores y vuelva a ejecutar.")

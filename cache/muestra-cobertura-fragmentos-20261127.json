@@ -1,0 +1,1582 @@
+{
+  "total_fragmentos": 4148,
+  "fragmentos_no_vacios": 4148,
+  "distribucion": [
+    {
+      "partido": "Frente Amplio",
+      "estado": "con propuestas",
+      "total": 893
+    },
+    {
+      "partido": "Frente Amplio",
+      "estado": "sin propuestas",
+      "total": 188
+    },
+    {
+      "partido": "PP",
+      "estado": "con propuestas",
+      "total": 354
+    },
+    {
+      "partido": "PP",
+      "estado": "sin propuestas",
+      "total": 167
+    },
+    {
+      "partido": "PSOE",
+      "estado": "con propuestas",
+      "total": 502
+    },
+    {
+      "partido": "PSOE",
+      "estado": "sin propuestas",
+      "total": 382
+    },
+    {
+      "partido": "Podemos",
+      "estado": "con propuestas",
+      "total": 818
+    },
+    {
+      "partido": "Podemos",
+      "estado": "sin propuestas",
+      "total": 227
+    },
+    {
+      "partido": "Sumar",
+      "estado": "con propuestas",
+      "total": 296
+    },
+    {
+      "partido": "Sumar",
+      "estado": "sin propuestas",
+      "total": 175
+    },
+    {
+      "partido": "VOX",
+      "estado": "con propuestas",
+      "total": 119
+    },
+    {
+      "partido": "VOX",
+      "estado": "sin propuestas",
+      "total": 27
+    }
+  ],
+  "muestra": [
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "con propuestas",
+        "total": 893
+      },
+      "id": "ProgramaFrenteAmplio_173",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 173,
+      "texto": "- Análisis de la pertinencia de la introducción en el sistema de cuidados de larga duración español de las trabajadoras del hogar y cuidados directamente contratadas por las familias; mediante el establecimiento de prestaciones que cubran tanto el salario como las cotizaciones, y un mecanismo que garantice la formación de las profesionales.",
+      "propuestas": [
+        {
+          "cita": "establecimiento de prestaciones que cubran tanto el salario como las cotizaciones, y un mecanismo que garantice la formación de las profesionales",
+          "id": "prop_7bcef3d58de7a4b294a01645",
+          "texto": "Crear un beneficio que pague el sueldo y las cotizaciones de las empleadas del hogar contratadas por familias, y montar un sistema que asegure su capacitación."
+        }
+      ],
+      "anteriores": [
+        "- Dignificación de los profesionales y apoyo a cuidadoras no profesionales: Reforzaremos las plantillas, subiremos los salarios y mejoraremos la formación, la estabilidad y los tiempos asistenciales, además de dar mayor protección social y apoyo al descanso de cuidadoras no profesionales.  \n- Reforzaremos la protección social a las cuidadoras principales, con acceso adaptado o automático a prestaciones o subsidios cuando se produce el fallecimiento de la persona en situación de dependencia."
+      ],
+      "siguientes": [
+        "## Marco legislativo, marco de cuidados y sistema de rentas (IMV)"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "con propuestas",
+        "total": 893
+      },
+      "id": "ProgramaFrenteAmplio_1024",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 1024,
+      "texto": "- Haremos efectivo el mandato de que las personas penadas o privadas de libertad siguen formando parte de la sociedad, y sus derechos y libertades no deben verse limitados más allá de lo previsto constitucionalmente. Abandonaremos el concepto de relación de sujeción especial como herramienta para la limitación de derechos y asumiremos la doctrina del Tribunal Constitucional desde el año 2020.",
+      "propuestas": [
+        {
+          "cita": "Abandonaremos el concepto de relación de sujeción especial como herramienta para la limitación de derechos y asumiremos la doctrina del Tribunal Constitucional desde el año 2020.",
+          "id": "prop_4eb42b77211292f36b9e6bef",
+          "texto": "Hacer efectivo que las personas condenadas o presas sigan siendo parte de la sociedad, y que sus derechos y libertades no se limiten más allá de lo que prevé la Constitución. Dejar de usar el concepto de relación de sujeción especial para limitar derechos y aplicar la doctrina del Tribunal Constitucional desde 2020."
+        }
+      ],
+      "anteriores": [
+        "- Estableceremos un marco regulatorio sobre el uso de la fuerza, las armas policiales y otras herramientas de vigilancia. Es necesaria una regulación de rango legal y reglamentaria del uso de la fuerza que sea flexible pero vigilante respecto al uso de mecanismos menos lesivos, adecuando los protocolos a la jurisprudencia del Tribunal Europeo de Derechos Humanos y otras recomendaciones de organizaciones internacionales."
+      ],
+      "siguientes": [
+        "- Respeto a las directrices y recomendaciones de organismos internacionales en materia de privación de libertad -Comité Europeo para la Prevención de la Tortura, Comité de Derechos Humanos de Naciones Unidas y otros similares-.\n- Estableceremos un modelo de seguridad pública que proteja a las personas en situación de más vulnerabilidad, evitando el aumento de la desigualdad."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "con propuestas",
+        "total": 893
+      },
+      "id": "ProgramaFrenteAmplio_614",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 614,
+      "texto": "- Ciencia abierta, ciudadanía y democratización del sistema: Impulsaremos modelos de ciencia abierta y ciudadana, profundizando en la responsabilidad social del personal investigador. Crearemos el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas, y potenciaremos la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos.",
+      "propuestas": [
+        {
+          "cita": "Crearemos el Consejo Ciudadano de Ciencia adscrito al Congreso de los Diputados para dinamizar propuestas ciudadanas en iniciativas legislativas",
+          "id": "prop_1c47a3c76fadf259392098fe",
+          "texto": "Crear un Consejo Ciudadano de Ciencia, ligado al Congreso de los Diputados, para impulsar propuestas de la ciudadanía en iniciativas legislativas."
+        },
+        {
+          "cita": "potenciaremos la sociedad civil científica (sociedades, reales academias y asambleas) como contrapeso a los grupos de presión corporativos",
+          "id": "prop_3b05a9e88f083ea508cc1292",
+          "texto": "Potenciar a la sociedad civil científica, como sociedades científicas, reales academias y asambleas, para que actúe como contrapeso a los grupos de presión corporativos."
+        }
+      ],
+      "anteriores": [
+        "- Posicionamiento internacional y carrera científica: Alcanzaremos la posición de país «fuertemente innovador» (100-125 % del promedio europeo) a lo largo de la legislatura y la de líder en innovación (&gt;125 % del promedio europeo) en 2030. Consolidaremos el Estatuto del Personal de Investigación y las reformas de la carrera científica con empleo estable, mejores condiciones y programas de retorno del talento."
+      ],
+      "siguientes": [
+        "- Transferencia tecnológica y apoyo a pymes innovadoras: Superaremos modelos tradicionales de apoyo mediante el impulso decidido a los ecosistemas de pymes innovadoras y cooperativas. Crearemos redes de transferencia entre universidades, centros tecnológicos y empresas mediante asesoramiento, instalaciones compartidas y financiación para procesos eficientes, facilitando el acceso a empresas de menor tamaño y territorios con menor capacidad tecnológica."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "con propuestas",
+        "total": 893
+      },
+      "id": "ProgramaFrenteAmplio_970",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 970,
+      "texto": "- Impulsaremos el consumo responsable a través de la aprobación de la Ley de Consumo Sostenible y apoyando iniciativas económicamente viables de comercio justo y financiación alternativa, mejorando la información y sensibilización a los y las consumidoras mediante campañas de sensibilización y etiquetado social y poniendo en marcha programas de compra ética en toda la administración pública.",
+      "propuestas": [
+        {
+          "cita": "Impulsaremos el consumo responsable a través de la aprobación de la Ley de Consumo Sostenible",
+          "id": "prop_038015c72f87466cda89ccfd",
+          "texto": "Aprobar una Ley de Consumo Sostenible para impulsar el consumo responsable."
+        },
+        {
+          "cita": "apoyando iniciativas económicamente viables de comercio justo y financiación alternativa",
+          "id": "prop_eff62a8541fc2f3941c4907f",
+          "texto": "Apoyar iniciativas de comercio justo y de financiación alternativa que sean económicamente viables."
+        },
+        {
+          "cita": "mejorando la información y sensibilización a los y las consumidoras mediante campañas de sensibilización y etiquetado social",
+          "id": "prop_6cb738f7f7b5ac0c3f48daca",
+          "texto": "Mejorar la información y la sensibilización de las personas consumidoras mediante campañas de sensibilización y etiquetado social."
+        },
+        {
+          "cita": "poniendo en marcha programas de compra ética en toda la administración pública",
+          "id": "prop_5470fbc0b3876b0539f5dc07",
+          "texto": "Poner en marcha programas de compra ética en toda la administración pública."
+        }
+      ],
+      "anteriores": [
+        "- Aprobaremos una ley de protección de los derechos humanos, de la sostenibilidad y de la diligencia debida en las actividades empresariales transnacionales que permita adoptar medidas de identificación del riesgo real o potencial para los derechos humanos, de prevención, de mitigación, cesación y de reparación de los daños que causen estas corporaciones."
+      ],
+      "siguientes": [
+        "## 17.3. Hacia una Europa de los pueblos"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "con propuestas",
+        "total": 893
+      },
+      "id": "ProgramaFrenteAmplio_278",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 278,
+      "texto": "- Protección y promoción de la cultura gitana y la lengua romaní: Impulsaremos medidas para el reconocimiento, protección y difusión del patrimonio cultural del pueblo gitano y la revitalización de la lengua romaní, apoyando la creación cultural gitana y su presencia en las instituciones y políticas culturales públicas.",
+      "propuestas": [
+        {
+          "cita": "reconocimiento, protección y difusión del patrimonio cultural del pueblo gitano",
+          "id": "prop_184575462395475cb6ad9729",
+          "texto": "Reconocer oficialmente el patrimonio cultural del pueblo gitano."
+        },
+        {
+          "cita": "reconocimiento, protección y difusión del patrimonio cultural del pueblo gitano",
+          "id": "prop_c5cc4a47e734a91b2b2ea837",
+          "texto": "Proteger el patrimonio cultural del pueblo gitano."
+        },
+        {
+          "cita": "reconocimiento, protección y difusión del patrimonio cultural del pueblo gitano",
+          "id": "prop_97519bf6d84a59be6fd9c8b0",
+          "texto": "Difundir el patrimonio cultural del pueblo gitano."
+        },
+        {
+          "cita": "revitalización de la lengua romaní",
+          "id": "prop_2518f287e0ecac287bd6904c",
+          "texto": "Fomentar la recuperación y uso de la lengua romaní."
+        },
+        {
+          "cita": "apoyando la creación cultural gitana",
+          "id": "prop_fc1f4e390d0b8548465f3557",
+          "texto": "Apoyar la producción de obras y actividades culturales de la comunidad gitana."
+        },
+        {
+          "cita": "su presencia en las instituciones y políticas culturales públicas",
+          "id": "prop_cf8032a95be4332b848e80d7",
+          "texto": "Facilitar que la comunidad gitana participe en instituciones y políticas culturales del Estado."
+        }
+      ],
+      "anteriores": [
+        "## Promoción y creación de la diversidad lingüística en la cultura:  \n- Fomento de la creación digital en lenguas del Estado: Nueva línea de ayudas para la creación de contenido digital en lenguas cooficiales."
+      ],
+      "siguientes": [
+        "- Plan Nacional de Diversidad Cultural y Lingüística: Blindaremos el reconocimiento de la pluralidad cultural y lingüística como una política estructural del Ministerio de Cultura, que defina el marco de actuaciones de las políticas públicas a nivel nacional y en relación con las comunidades autónomas."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "sin propuestas",
+        "total": 188
+      },
+      "id": "ProgramaFrenteAmplio_695",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 695,
+      "texto": "moderadas, revisión de umbrales de ofertas anormalmente bajas y penalizaciones estrictas a las bajas temerarias.",
+      "propuestas": [],
+      "anteriores": [
+        "- Reforma de la Ley de Contratos del Sector Público y criterios sociales/ambientales: Reforma normativa para eliminar el precio como criterio preferente de adjudicación, garantizando que los criterios sociales y ambientales representen al menos el 51 % de la ponderación. Incluiremos cláusulas de Comercio Justo y finanzas éticas, adjudicación por fases para asegurar pagos justos en la cadena de suministro, diseño de fórmulas que despenalicen bajadas moderadas, revisión de umbrales de ofertas"
+      ],
+      "siguientes": [
+        "- Reservas de mercado y motor del mercado social: Fijaremos porcentajes de reserva de contratos públicos para Centros Especiales de Empleo de iniciativa social y Empresas de Inserción superiores al mínimo legal del 15 %. Estableceremos objetivos vinculantes de contratación de productos y servicios de la Economía Social en la Administración General del Estado y sus empresas públicas, reconociendo la Auditoría/Balance Social como criterio de valoración."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "sin propuestas",
+        "total": 188
+      },
+      "id": "ProgramaFrenteAmplio_776",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 776,
+      "texto": "## Cooperación interadministrativa y ejecución presupuestaria",
+      "propuestas": [],
+      "anteriores": [
+        "## Transporte ferroviario de mercancías y puertos  \n- Impulso al transporte de mercancías por ferrocarril: Aumentaremos la capacidad de la red para el transporte ferroviario de mercancías mediante la ampliación de apartaderos y la modernización de terminales intermodales para trasvasar cargas de larga distancia de la carretera al tren. Conexión ferroviaria directa y reforzada de los puertos de interés general con el Corredor Mediterráneo."
+      ],
+      "siguientes": [
+        "- Planes de inversión territorial concertada y encomiendas de gestión: Aprobaremos un plan de inversiones territoriales en infraestructuras atendiendo al peso poblacional y territorial de cada comunidad autónoma, incorporando mecanismos de control y seguimiento público para garantizar la ejecución de lo presupuestado. Firmaremos encomiendas de gestión y convenios con las comunidades autónomas con menores índices de ejecución estatal para asegurar la materialización de los proyectos."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "sin propuestas",
+        "total": 188
+      },
+      "id": "ProgramaFrenteAmplio_782",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 782,
+      "texto": "## Ayuntamientos con recursos y autonomía  \n<!-- image -->  \nAMPLIO",
+      "propuestas": [],
+      "anteriores": [
+        "- Agilización de ayudas directas, exención fiscal y ampliación territorial: Agilización en la concesión de ayudas directas a familias y negocios afectados declarándolas exentas de tributación. Incluiremos formalmente 28 municipios valencianos y 30 aragoneses entre los beneficiarios de los fondos de ayuda por la DANA según lo aprobado en el Congreso de los Diputados."
+      ],
+      "siguientes": [
+        "## 12.1. Un nuevo marco de financiación local"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "sin propuestas",
+        "total": 188
+      },
+      "id": "ProgramaFrenteAmplio_798",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 798,
+      "texto": "## 12.3. Una regla de gasto que no castigue a los ayuntamientos",
+      "propuestas": [],
+      "anteriores": [
+        "- Condonaremos a los municipios más endeudados las deudas de las liquidaciones negativas de 2008 y 2009. Podrán acogerse los ayuntamientos cuya deuda supere el 300 % de sus ingresos.\n- Si el Estado condona deuda a una comunidad autónoma, aplicará una quita proporcional a la deuda de sus municipios."
+      ],
+      "siguientes": [
+        "- Los ayuntamientos saneados no tendrán que aprobar planes económico-financieros por usar sus remanentes. Será así de forma permanente para quienes paguen a tiempo a sus proveedores, tengan la deuda dentro de los límites legales y no presenten riesgos para su sostenibilidad, con un régimen específico para los que no tienen deuda. El plan solo seguirá siendo obligatorio cuando haya déficit estructural, endeudamiento excesivo o problemas persistentes de liquidez."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Frente Amplio",
+        "estado": "sin propuestas",
+        "total": 188
+      },
+      "id": "ProgramaFrenteAmplio_98",
+      "partido": "Frente Amplio",
+      "fuente": "ProgramaFrenteAmplio.pdf",
+      "indice": 98,
+      "texto": "- La declaración de Zona de Mercado Residencial Tensionado (ZMRT) será obligatoria y automática en el momento en que una demarcación cumpla con los parámetros objetivos legalmente establecidos en la Ley de Vivienda (carga de vivienda &gt;30 % de la renta media o incremento acumulado superior al IPC + 3 puntos). Si la comunidad autónoma correspondiente se negase a tramitar la declaración, el Ministerio de Vivienda actuará de forma subsidiaria activando la ZMRT de oficio o a solicitud expresa del",
+      "propuestas": [],
+      "anteriores": [
+        "## Declaración automática y subsidiaria estatal de zonas tensionadas"
+      ],
+      "siguientes": [
+        "la ZMRT de oficio o a solicitud expresa del Ayuntamiento afectado."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "con propuestas",
+        "total": 354
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_422",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 422,
+      "texto": "196 VIVIR EN EL MEDIO RURAL TENDRÁ FUTURO. Bajaremos los impuestos a quienes viven, invierten y producen en el medio rural. Los jóvenes no pagarán impuestos por adquirir su vivienda habitual en municipios despoblados. Permitiremos repartir entre varios años, a efectos fiscales, los ingresos de una buena cosecha, una venta de madera o una campaña pesquera, y crear una reserva en los años buenos para los malos. Haremos efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin",
+      "propuestas": [
+        {
+          "cita": "Bajaremos los impuestos a quienes viven, invierten y producen en el medio rural.",
+          "id": "prop_9e9311bb3422af9e87df3a64",
+          "texto": "Bajar los impuestos a las personas que viven, invierten y producen en el medio rural."
+        },
+        {
+          "cita": "Los jóvenes no pagarán impuestos por adquirir su vivienda habitual en municipios despoblados.",
+          "id": "prop_a3b59523df83328fd360ca3f",
+          "texto": "Que los jóvenes no paguen impuestos al comprar su vivienda habitual en municipios despoblados."
+        },
+        {
+          "cita": "Permitiremos repartir entre varios años, a efectos fiscales, los ingresos de una buena cosecha, una venta de madera o una campaña pesquera",
+          "id": "prop_940848f26898b36b1ec87e2e",
+          "texto": "Permitir repartir entre varios años, a efectos fiscales, los ingresos de una buena cosecha, una venta de madera o una campaña pesquera."
+        },
+        {
+          "cita": "crear una reserva en los años buenos para los malos",
+          "id": "prop_6e85078500b62a6ecbd69265",
+          "texto": "Permitir crear una reserva con los ingresos de los años buenos para usarla en los años malos."
+        },
+        {
+          "cita": "Haremos efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin",
+          "id": "prop_f4422eb8b01f118dd220eff3",
+          "texto": "Hacer efectivo el Mecanismo Rural de Garantía para que ninguna norma se apruebe sin tener en cuenta el medio rural."
+        }
+      ],
+      "anteriores": [
+        "de ruralidad se contemplará en la financiación autonómica."
+      ],
+      "siguientes": [
+        "de Garantía para que ninguna norma se apruebe sin evaluar antes su impacto en el medio rural."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "con propuestas",
+        "total": 354
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_104",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 104,
+      "texto": "los órganos colapsados. Publicaremos los tiempos de respuesta y, cada trimestre, las plazas cubiertas por sus titulares. Estableceremos incentivos para los destinos de difícil cobertura. Impulsaremos el proceso de digitalización y la implantación del expediente electrónico en todo el territorio y en todas las jurisdicciones.",
+      "propuestas": [
+        {
+          "cita": "Publicaremos los tiempos de respuesta",
+          "id": "prop_c2981f2ab9c7e1e87e3615cb",
+          "texto": "Publicar los tiempos de respuesta de los órganos judiciales."
+        },
+        {
+          "cita": "cada trimestre, las plazas cubiertas por sus titulares",
+          "id": "prop_e8a0b0539ea9b3eef93327d1",
+          "texto": "Publicar cada trimestre cuántas plazas han sido cubiertas por sus titulares."
+        },
+        {
+          "cita": "Estableceremos incentivos para los destinos de difícil cobertura",
+          "id": "prop_95d5825ca9c13746a1a62481",
+          "texto": "Establecer incentivos para los destinos de difícil cobertura."
+        },
+        {
+          "cita": "Impulsaremos el proceso de digitalización y la implantación del expediente electrónico en todo el territorio y en todas las jurisdicciones",
+          "id": "prop_08d5b491ea1d38b491def667",
+          "texto": "Impulsar la digitalización y la implantación del expediente electrónico en todo el territorio y en todas las jurisdicciones."
+        }
+      ],
+      "anteriores": [
+        "33 CREAREMOS LAS PLAZAS DE JUECES, FISCALES, LETRADOS Y FUNCIONARIOS DE LA ADMINISTRACIÓN DE JUSTICIA NECESARIAS PARA QUE RESPONDA A TIEMPO. Planificaremos con continuidad y previsibilidad las convocatorias de nuevas plazas a lo largo de la legislatura y los requisitos de mérito y capacidad serán esenciales. Agilizaremos la gestión mediante los sistemas de oposición y contaremos con personal de refuerzo y medios materiales de forma prioritaria en los órganos colapsados. Publicaremos los tiempos"
+      ],
+      "siguientes": [
+        "34 UNA JUSTICIA PENAL MÁS ÁGIL Y ESPECIALIZADA. Eliminaremos las disfunciones y problemas generados en la implantación de los tribunales de instancia y la oficina judicial. Ampliaremos las competencias de la Audiencia Nacional frente al narcotráfico, el blanqueo y el crimen organizado. Especializaremos órganos en ciberdelincuencia, con especial atención a las estafas digitales, y en delitos fiscales y medioambientales. Se regularán con urgencia los procesos de especialización de jueces y"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "con propuestas",
+        "total": 354
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_369",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 369,
+      "texto": "nes sacan adelante una familia en solitario asumen cada día responsabilidades que en otros hogares se comparten. Las administraciones deben reconocer esa realidad y facilitarles la vida. Acordaremos con las Comunidades Autónomas un reconocimiento común válido en toda España. Simplificaremos el acceso a los derechos y ayudas existentes y adaptaremos las medidas de conciliación a las necesidades de quienes no pueden turnarse con otro progenitor para cuidar de sus hijos. Criar en solitario no debe",
+      "propuestas": [
+        {
+          "cita": "Acordaremos con las Comunidades Autónomas un reconocimiento común válido en toda España.",
+          "id": "prop_70767181989b2a8f9d16fe34",
+          "texto": "Acordar con las comunidades autónomas un reconocimiento común para las familias monoparentales, válido en toda España. Las familias monoparentales son las formadas por un solo adulto con hijos."
+        },
+        {
+          "cita": "Simplificaremos el acceso a los derechos y ayudas existentes",
+          "id": "prop_1ec9c3c1ad4f81a6bfc7011b",
+          "texto": "Simplificar el acceso a los derechos y ayudas que ya existen para las familias que crían en solitario."
+        },
+        {
+          "cita": "adaptaremos las medidas de conciliación a las necesidades de quienes no pueden turnarse con otro progenitor para cuidar de sus hijos",
+          "id": "prop_1f623fa142083e2431bf697e",
+          "texto": "Adaptar las medidas de conciliación a las necesidades de quienes no pueden turnarse con otro progenitor para cuidar de sus hijos. Es decir, a las personas que crían sin otro adulto que pueda hacerse cargo de los hijos."
+        }
+      ],
+      "anteriores": [
+        "## 165 LAS FAMILIAS MONOPARENTALES TENDRÁN MÁS APOYO Y MENOS OBSTÁCULOS. Quie-"
+      ],
+      "siguientes": [
+        "cuidar de sus hijos. Criar en solitario no debe significar afrontar en soledad todas las dificultades."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "con propuestas",
+        "total": 354
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_165",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 165,
+      "texto": "## 56 REFORZAREMOS EL CONTROL DEL VOTO POR CORREO EN TODO SU RECORRIDO. Garanti-",
+      "propuestas": [
+        {
+          "cita": "REFORZAREMOS EL CONTROL DEL VOTO POR CORREO EN TODO SU RECORRIDO",
+          "id": "prop_56fcd90bc8a5a751762ca676",
+          "texto": "Reforzar el control del voto por correo en todo su recorrido, desde que se pide hasta que se cuenta. El texto está cortado y no dice todavía cómo se hará."
+        }
+      ],
+      "anteriores": [
+        "## 2.1 EL PODER SE GANARÁ CON MÁS GARANTÍAS Y SE EJERCERÁ DE FORMA MÁS ESTABLE"
+      ],
+      "siguientes": [
+        "zaremos el ejercicio efectivo y seguro del derecho al voto por correo. La Administración electoral reforzará el control y la supervisión de la recepción, custodia y entrega de los votos por parte de Correos. Reforzaremos la identificación al solicitar y entregar el voto, con garantías para quien no pueda hacerlo personalmente. Y mantendremos la posibilidad de que cada elector pueda hacer seguimiento del sobre electoral y recibir una notificación de que el voto emitido por correo ha sido"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "con propuestas",
+        "total": 354
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_445",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 445,
+      "texto": "215 RECUPERAREMOS LA EXIGENCIA PARA PASAR DE ETAPA, Y QUIEN TENGA DIFICULTADES TENDRÁ APOYO. En la ESO volverá a pasarse de curso con las asignaturas aprobadas. El alumno que vaya mal tendrá refuerzo obligatorio antes de tener que repetir.",
+      "propuestas": [
+        {
+          "cita": "En la ESO volverá a pasarse de curso con las asignaturas aprobadas.",
+          "id": "prop_9931575e48ada35b530bf397",
+          "texto": "Volver a exigir aprobar para pasar de etapa. En la ESO, el alumno pasaría de curso con las asignaturas aprobadas. Quien vaya mal tendría refuerzo obligatorio antes de tener que repetir."
+        },
+        {
+          "cita": "El alumno que vaya mal tendrá refuerzo obligatorio antes de tener que repetir.",
+          "id": "prop_3890d3e9b2b0dccb5ba19e5e",
+          "texto": "Dar refuerzo obligatorio al alumno que vaya mal antes de que tenga que repetir curso."
+        }
+      ],
+      "anteriores": [
+        "214 TRABAJAREMOS PARA QUE NINGÚN ALUMNO TENGA MIEDO A IR A CLASE. Acordaremos con las Comunidades Autónomas un protocolo nacional contra el acoso escolar que obligue a detectarlo a tiempo, también en la red, y a responder a la vez desde el centro, la sanidad y los servicios sociales. Acabaremos con las expulsiones vacías. Quien acose tendrá una sanción con contenido educativo y reparador, y la víctima no tendrá que cambiar de centro por haber sido acosada."
+      ],
+      "siguientes": [
+        "216 LA FP SERÁ UNA PRIMERA OPCIÓN, CON PLAZAS DONDE HAY DE VERDAD EMPLEO. Ampliaremos con las Comunidades Autónomas las plazas de FP en los ciclos que más empleo generan, guiados por un Mapa Nacional de la FP, también en los oficios que hoy faltan, como los de la construcción. La FP dual tendrá las mismas reglas en toda España y llegará a todo el tejido empresarial, con independencia del tamaño de cada empresa; la formación se diseñará con cada sector y las empresas que formen alumnos tendrán"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "sin propuestas",
+        "total": 167
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_160",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 160,
+      "texto": "El sistema tiene cinco momentos de debilidad que el poder puede aprovechar para imponer sus intereses: cuando necesita apoyos para una investidura, cuando negocia los presupuestos, cuando elige a quienes deben controlarlo, cuando maneja dinero público sin suficiente transparencia y cuando recurre a vías excepcionales para aprobar leyes.",
+      "propuestas": [],
+      "anteriores": [
+        "Una democracia sana exige que quienes gobiernan respondan por sus actos. Acabar con la corrupción y con los mecanismos que la protegen es una condición de la reconstrucción nacional."
+      ],
+      "siguientes": [
+        "Ahí concentraremos nuestras reformas. En evitar que la investidura dependa de las imposiciones de unos pocos diputados. En dar estabilidad a los presupuestos para que las cuentas públicas no dependan cada año del regateo partidista. En separar el nombramiento de los órganos independientes de los pactos para formar o sostener un Gobierno. En cerrar los espacios de opacidad y de uso privado del dinero público. Y en acotar la urgencia y los procedimientos excepcionales, reforzando al mismo tiempo"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "sin propuestas",
+        "total": 167
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_439",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 439,
+      "texto": "Permanezca atento a la campaña para conocer esta nueva medida  \n210",
+      "propuestas": [],
+      "anteriores": [
+        "209 NINGÚN ALUMNO SE QUEDARÁ ATRÁS: TODOS SALDRÁN DE PRIMARIA LEYENDO Y CALCULANDO BIEN. Acordaremos con docentes, inspectores, expertos y familias un nuevo marco educativo que sustituya a la LOMLOE. Detectaremos a tiempo las dificultades de lectura y cálculo y cada alumno que las tenga recibirá refuerzo específico en ese mismo curso dentro del horario escolar. Los centros con más dificultades tendrán un plan de mejora con recursos."
+      ],
+      "siguientes": [
+        "211 SER PROFESOR SERÁ UNA CARRERA DE PRESTIGIO, CON AUTORIDAD EN EL AULA. Prestigiaremos la profesión docente, exigiremos una nota mínima para acceder al grado de Magisterio, ofreceremos incentivos para atraer a los mejores a materias como matemáticas, física o tecnología y a los centros más difíciles de atender. Desarrollaremos una carrera profesional docente, profesionalizaremos la función directiva, minimizaremos la carga burocrática y la Administración defenderá jurídicamente al docente que"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "sin propuestas",
+        "total": 167
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_0",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 0,
+      "texto": "## RECONSTRUCCIÓN NACIONAL  \n<!-- image -->  \npp  \n1  \n2  \nEL PROGRAMA DEL CAMBIO NECESARIO PARA ESPAÑA  \n3  \n<!-- image -->  \n<!-- image -->",
+      "propuestas": [],
+      "anteriores": [],
+      "siguientes": [
+        "3  \n<!-- image -->  \n<!-- image -->  \nEspaña vive un momento decisivo. Y los momentos decisivos exigen decisiones a su altura. Este documento no nace con el objetivo de desarrollar todas y cada una de las acciones que corresponden a un Gobierno. Nace para exponer ante los españoles lo que hará, sí o sí, un Gobierno del Partido Popular para reparar el daño ocasionado a la Nación en los últimos ocho años, impedir que se repita y abrir una nueva etapa en la historia de España."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "sin propuestas",
+        "total": 167
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_9",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 9,
+      "texto": "| 2.3                                   | EL PODER NO CONTROLARÁ A QUIEN LO VIGILA - Pág. 26                                         |\n| 2.4                                   | LA POLÍTICA NUNCA SERÁ UN NEGOCIO - Pág. 28                                                |\n| 2.5                                   | EL PARLAMENTO VOLVERÁ A HACER BUENAS LEYES Y A CONTROLAR                                   |",
+      "propuestas": [],
+      "anteriores": [
+        "| REGENERAR LA DEMOCRACIA               | REGENERAR LA DEMOCRACIA                                                                    |\n| 2.1                                   | EL PODER SE GANARÁ CON MÁS GARANTÍAS Y SE EJERCERÁ DE FORMA MÁS ESTABLE - Pág. 24          |\n| 2.2                                   | NADIE GOBERNARÁ SIN PRESUPUESTOS NI GASTARÁ SIN CONTROL - Pág. 26                          |"
+      ],
+      "siguientes": [
+        "|                                       | AL GOBIERNO - Pág. 29                                                                      |\n| REUNIR A LA NACIÓN                    | REUNIR A LA NACIÓN                                                                         |\n| 3.1                                   | UNA CIUDADANÍA COMÚN - Pág. 31                                                             |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PP",
+        "estado": "sin propuestas",
+        "total": 167
+      },
+      "id": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL_520",
+      "partido": "PP",
+      "fuente": "PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "indice": 520,
+      "texto": "## EL PROGRAMA DEL CAMBIO NECESARIO PARA ESPAÑA  \n2026  \n<!-- image -->  \nPp",
+      "propuestas": [],
+      "anteriores": [
+        "<!-- image -->  \n<!-- image -->  \n<!-- image -->  \n62  \n<!-- image -->  \n63  \n64"
+      ],
+      "siguientes": []
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "con propuestas",
+        "total": 502
+      },
+      "id": "PROGRAMAPSOE29N26_240",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 240,
+      "texto": "Desde el Ministerio hemos impulsado un cambio de paradigma que se sustenta en dos ejes: la ampliación de un parque público de vivienda asequible y la defensa de la función social de la vivienda. No existe una dicotomía entre construir y regular; ambas son líneas de trabajo complementarias e imprescindibles. Lo hemos demostrado.",
+      "propuestas": [
+        {
+          "cita": "la ampliación de un parque público de vivienda asequible",
+          "id": "prop_011be424fb2bb64858a362a5",
+          "texto": "Ampliar el parque público de vivienda asequible, es decir, las casas con precio accesible que gestiona la administración pública."
+        }
+      ],
+      "anteriores": [
+        "Con la creación del Ministerio de Vivienda y Agenda Urbana, dimos un salto cualitativo. El Estado dijo alto y claro que no se conformaba con ser un actor secundario en las políticas públicas de vivienda y asumió un papel principal, respetando siempre las competencias de las comunidades autónomas en la materia."
+      ],
+      "siguientes": [
+        "Desde 2018, hemos activado la construcción de casi 1 millón de viviendas. Para hacerlo, hemos necesitado reflotar un sector que seguía hundido desde la anterior crisis, en la que miles de empresas cerraron y se perdieron un millón de empleos en la construcción. Hemos apostado por la modernización del sector, con el PERTE de la Industrialización de la Vivienda, para construir más, mejor y más rápido, a la vez que se mejoran las condiciones laborales de las personas trabajadoras y se incorporan"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "con propuestas",
+        "total": 502
+      },
+      "id": "PROGRAMAPSOE29N26_695",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 695,
+      "texto": "368. Blindar los principales avances en derechos y libertades civiles, garantizando la máxima protección jurídica del matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo y la eutanasia. 368\n369. Profundizar en el reconocimiento pleno de los derechos de las personas con discapacidad, consolidando la actualización constitucional iniciada con la reforma del artículo 49.",
+      "propuestas": [
+        {
+          "cita": "Blindar los principales avances en derechos y libertades civiles, garantizando la máxima protección jurídica del matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo y la eutanasia.",
+          "id": "prop_f7ac09ef98efc93f2478fe16",
+          "texto": "Dar la máxima protección legal al matrimonio entre personas del mismo sexo, al derecho a abortar voluntariamente y a la eutanasia, para que no se puedan debilitar con facilidad."
+        },
+        {
+          "cita": "Profundizar en el reconocimiento pleno de los derechos de las personas con discapacidad, consolidando la actualización constitucional iniciada con la reforma del artículo 49.",
+          "id": "prop_1cb14907bde200ca4769b25a",
+          "texto": "Seguir avanzando en el reconocimiento completo de los derechos de las personas con discapacidad, dando continuidad a la reforma del artículo 49 de la Constitución."
+        }
+      ],
+      "anteriores": [
+        "## Compromisos  \n365. Blindar constitucionalmente el sistema público de pensiones y su revalorización conforme al IPC, garantizando el derecho de las personas mayores a una pensión digna, suficiente y actualizada.\n366. Reforzar la garantía constitucional de los derechos sociales, avanzando en la protección efectiva como derechos fundamentales de la salud y la vivienda\n367. Reconocer constitucionalmente el derecho a la seguridad climática y el acceso al agua potable."
+      ],
+      "siguientes": [
+        "370. Incluir en el código civil la figura de la unión de amistad. Crearemos una nueva figura jurídica de unión de amistad que dotará de un amparo legal a aquellas situaciones en las que personas unidas por un vínculo de amistad o compañerismo deciden asumir un compromiso mutuo de cuidados. La constitución de esta unión 370  \n<!-- image -->"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "con propuestas",
+        "total": 502
+      },
+      "id": "PROGRAMAPSOE29N26_527",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 527,
+      "texto": "Queremos una España más verde, pero también más segura, más próspera y más justa. Un país que aproveche el sol, el viento y sus recursos naturales para producir energía limpia y barata, reducir su dependencia del exterior y generar nuevas oportunidades industriales. Que esté mejor preparado para afrontar sequías, incendios e inundaciones. Que proteja el agua, los bosques, nuestros mares y nuestra biodiversidad. Y que convierta la lucha contra el cambio climático en una oportunidad para las",
+      "propuestas": [
+        {
+          "cita": "Un país que aproveche el sol, el viento y sus recursos naturales para producir energía limpia y barata, reducir su dependencia del exterior y generar nuevas oportunidades industriales.",
+          "id": "prop_59c9dc43b9755fc5f19f4408",
+          "texto": "Aprovechar el sol, el viento y los recursos naturales del país para producir energía limpia y barata, reducir la dependencia del exterior y crear nuevas oportunidades industriales."
+        },
+        {
+          "cita": "Que esté mejor preparado para afrontar sequías, incendios e inundaciones.",
+          "id": "prop_199b1d2b105db0b3be556eab",
+          "texto": "Preparar mejor al país para afrontar sequías, incendios e inundaciones."
+        },
+        {
+          "cita": "Que proteja el agua, los bosques, nuestros mares y nuestra biodiversidad.",
+          "id": "prop_2ef5abccaaf57bd37519ecda",
+          "texto": "Proteger el agua, los bosques, los mares y la biodiversidad."
+        }
+      ],
+      "anteriores": [
+        "menos tienen, sino una oportunidad de prosperidad compartida."
+      ],
+      "siguientes": [
+        "el cambio climático en una oportunidad para las generaciones presentes y futuras."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "con propuestas",
+        "total": 502
+      },
+      "id": "PROGRAMAPSOE29N26_487",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 487,
+      "texto": "206. Consolidar el Servicio de Ayuda a Domicilio como servicio público esencial del sistema de dependencia, garantizando junto a las AA.PP. una financiación suficiente y estable, una atención de calidad centrada en las personas y la mejora progresiva de las condiciones laborales de sus profesionales.\n207. Mejorar la protección social de las personas que son cuidadoras principales, especialmente quienes asumen esta responsabilidad de manera continuada durante  \n<!-- image -->",
+      "propuestas": [
+        {
+          "cita": "Consolidar el Servicio de Ayuda a Domicilio como servicio público esencial del sistema de dependencia, garantizando junto a las AA.PP. una financiación suficiente y estable, una atención de calidad centrada en las personas y la mejora progresiva de las condiciones laborales de sus profesionales.",
+          "id": "prop_320434818acddbf7f61f608d",
+          "texto": "Convertir el Servicio de Ayuda a Domicilio en un servicio público esencial dentro del sistema de dependencia. Para ello, se quiere garantizar, junto con las administraciones públicas, una financiación suficiente y estable, una atención de calidad centrada en las personas y la mejora progresiva de las condiciones laborales de sus profesionales."
+        }
+      ],
+      "anteriores": [
+        "205. Asegurar la plena aplicación de la reforma de los sistemas de discapacidad y dependencia (Ley 4/2026), con una programación económica plurianual orientada a seguir reduciendo las listas de espera y un sistema de seguimiento por territorios."
+      ],
+      "siguientes": [
+        "## LA FUERZA DA GENTE.  \nlargos periodos de tiempo, y estudiar medidas que compensen el impacto que esta tarea tiene sobre su trayectoria laboral.  \n208. Ampliar los servicios de asistencia personal, centros de día y programas de respiro familiar, favoreciendo la permanencia digna en el entorno elegido y liberando a las familias de la sobrecarga de cuidados."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "con propuestas",
+        "total": 502
+      },
+      "id": "PROGRAMAPSOE29N26_614",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 614,
+      "texto": "adquirido con la Unión Europea de crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61. Y hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género.",
+      "propuestas": [
+        {
+          "cita": "crear 52 centros de atención a víctimas de violencia sexual, alcanzando los 61",
+          "id": "prop_d3e536e0fb19d676695357b2",
+          "texto": "Crear centros de atención a víctimas de violencia sexual. El compromiso citado habla de 52 centros, y el texto indica que se alcanzaron 61. Es un logro ya realizado que se presenta como cumplimiento de un acuerdo con la Unión Europea, no una propuesta futura."
+        },
+        {
+          "cita": "hemos mejorado la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género",
+          "id": "prop_23c38858bdc5d995e6d01fb8",
+          "texto": "Mejorar la protección económica y las indemnizaciones de los huérfanos y huérfanas de la violencia de género. Ya se ha hecho, según el texto."
+        }
+      ],
+      "anteriores": [
+        "Y, por último, hemos combatido con determinación la lacra de la violencia machista en todas sus formas de expresión. Con recursos y con reformas legislativas. Impulsamos la aplicación del Pacto de Estado contra la Violencia de Género en 2018 y lo renovamos en 2025, ampliándolo de 290 a 461 medidas. Hemos incorporado nuevas formas de violencia machista y destinado 1.500 millones de euros para los siguientes cinco años. Hemos superado el compromiso adquirido con la Unión Europea de crear 52"
+      ],
+      "siguientes": [
+        "Sin embargo, son muchos los retos que España tiene por delante en su conquista de la igualdad efectiva entre hombres y mujeres. En primer lugar, pese a los avances en la incorporación de las mujeres al mercado laboral, persisten desigualdades estructurales que afectan a la calidad del empleo, los salarios y las oportunidades profesionales. La igualdad real no se alcanza únicamente con el reconocimiento de derechos, sino garantizando la autonomía económica de las mujeres. Combatir la"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "sin propuestas",
+        "total": 382
+      },
+      "id": "PROGRAMAPSOE29N26_22",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 22,
+      "texto": "| Más ayudas, estabilidad y protección a personas inquilinas                                                                                                                       | Más ayudas, estabilidad y protección a personas inquilinas                                                                      |",
+      "propuestas": [],
+      "anteriores": [
+        "| Construcción y rehabilitación al servicio de los hogares ............................................................                                                            | 30                                                                                                                              |"
+      ],
+      "siguientes": [
+        "| y pequeños propietarios y propietarias ....................................................................................                                                      | 31                                                                                                                              |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "sin propuestas",
+        "total": 382
+      },
+      "id": "PROGRAMAPSOE29N26_67",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 67,
+      "texto": "| y reproductivos de las mujeres y de una sanidad sin sesgos de género ....................................                                                                                  | 82                                                                                                                                             |",
+      "propuestas": [],
+      "anteriores": [
+        "| Más salud, más libertad para decidir: en defensa de los derechos sexuales                                                                                                                  | Más salud, más libertad para decidir: en defensa de los derechos sexuales                                                                      |"
+      ],
+      "siguientes": [
+        "| El negacionismo mata: por una sociedad libre de violencias machistas ......................................                                                                                | 83                                                                                                                                             |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "sin propuestas",
+        "total": 382
+      },
+      "id": "PROGRAMAPSOE29N26_617",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 617,
+      "texto": "Por otro lado, la corresponsabilidad constituye también un reto estructural. Las mujeres siguen asumiendo mayoritariamente los cuidados y las tareas domésticas, con consecuencias directas sobre su autonomía económica y su desarrollo profesional. El cuidado debe reconocerse como un derecho de todas las personas y una responsabilidad colectiva, garantizando también los derechos de quienes cuidan.",
+      "propuestas": [],
+      "anteriores": [
+        "autonomía económica de las mujeres. Combatir la feminización de la pobreza es otro de los grandes desafíos para alcanzar la igualdad efectiva."
+      ],
+      "siguientes": [
+        "Finalmente, crecen nuevas formas de violencia machista: la violencia económica, la violencia sexual alimentada por una pornografía que fetichiza las agresiones contra las mujeres, la trata, la banalización de la prostitución, la violencia digital o la explotación de la capacidad reproductiva de las mujeres a través de los vientres de alquiler. Nuestro reto es que mujeres y niñas víctimas de cualquier forma de violencia de género cuenten con la protección, justicia y acompañamiento necesarios"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "sin propuestas",
+        "total": 382
+      },
+      "id": "PROGRAMAPSOE29N26_786",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 786,
+      "texto": "## Alcanzar una administración pública de calidad para unos servicios públicos mejores",
+      "propuestas": [],
+      "anteriores": [
+        "438. Seguir combatiendo la ocupación ilegal de viviendas. Sobre la base de la puesta en marcha de juicios rápidos para el allanamiento de morada y la usurpación que existen desde 2025, seguiremos combatiendo las mafias de la ocupación y dando recursos a los juzgados de guardia para tramitar de forma ágil y efectiva estos delitos."
+      ],
+      "siguientes": [
+        "La Administración es lo que convierte los derechos en realidades. En esta legislatura las ofertas de empleo público han vuelto a crear empleo neto, especialmente en áreas clave como las emergencias, la protección civil y la digitalización. Además, el Acuerdo Marco firmado con los sindicatos marca el camino hacia un empleo público más estable y profesional. Mi Carpeta Ciudadana facilita ya a millones de personas el acceso a sus expedientes y notificaciones."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "PSOE",
+        "estado": "sin propuestas",
+        "total": 382
+      },
+      "id": "PROGRAMAPSOE29N26_394",
+      "partido": "PSOE",
+      "fuente": "PROGRAMAPSOE29N26.pdf",
+      "indice": 394,
+      "texto": "histórica en deporte base, escolar y federado como herramienta de bienestar y cohesión.",
+      "propuestas": [],
+      "anteriores": [
+        "En educación, pusimos los recursos para que estudiar sea un derecho garantizado para quien decida hacerlo, con independencia de su nivel de renta. Ejecutamos la mayor inversión en becas de la historia (hasta alcanzar los 2.560M€ este curso, un 83% más), financiamos 45.000 plazas públicas de 0 a 3 años y más de 400.000 plazas de Formación Profesional, alcanzando la cifra récord de 1,25 millones de estudiantes. Asimismo, impulsamos la mayor inversión histórica en deporte base, escolar y federado"
+      ],
+      "siguientes": [
+        "En cuidados, familias e inclusión hemos consolidado la dependencia como cuarto pilar del Estado de bienestar. El Estado aporta hoy cinco veces más a la dependencia que hace una década, elevando las ayudas a la gran dependencia de 190 a 660 euros al mes y garantizando apoyos de hasta 9.860 euros mensuales a personas con ELA. Además, reforzamos la protección a la infancia mediante el Ingreso Mínimo Vital (IMV), el Complemento de Ayuda para la Infancia (CAPI) y la Ley frente a la Violencia;"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "con propuestas",
+        "total": 818
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_901",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 901,
+      "texto": "animales fallecidos y las causas de su muerte. Impulsaremos una red estatal de adopción y acogida responsable y garantizaremos financiación estable para la gestión de colonias felinas mediante programas de captura, esterilización y retorno, identificación y atención veterinaria, protegiendo también a las personas cuidadoras.",
+      "propuestas": [
+        {
+          "cita": "Impulsaremos una red estatal de adopción y acogida responsable",
+          "id": "prop_aa70101087e4dd6f2a9a9358",
+          "texto": "Impulsar una red estatal de adopción y acogida responsable de animales."
+        },
+        {
+          "cita": "garantizaremos financiación estable para la gestión de colonias felinas mediante programas de captura, esterilización y retorno, identificación y atención veterinaria, protegiendo también a las personas cuidadoras",
+          "id": "prop_173b8767ad8333e9ccd6c4ce",
+          "texto": "Garantizar financiación estable para gestionar colonias de gatos callejeros mediante captura, esterilización y devolución al lugar de origen, identificación y atención veterinaria, protegiendo también a las personas que las cuidan."
+        }
+      ],
+      "anteriores": [
+        "suficiente para que los municipios garanticen la recogida, atención, rehabilitación y acogida de los animales. Avanzaremos hacia el sacrificio cero: ningún animal podrá morir por falta de plazas en un centro de acogida y la eutanasia quedará reservada exclusivamente a los casos de sufrimiento irremediable acreditados por criterio veterinario. Auditaremos los centros financiados con fondos públicos y garantizaremos la transparencia sobre los animales fallecidos y las causas de su muerte."
+      ],
+      "siguientes": [
+        "396. Frente al negocio de la compraventa de animales, adopción y tenencia responsable. Reforzaremos las inspecciones y la persecución de la cría ilegal y el comercio de animales, avanzando hacia un modelo que reduzca progresivamente su compraventa como bienes de consumo y priorice la adopción y la acogida responsable. Prohibiremos la publicidad comercial destinada a la venta de animales y estableceremos mecanismos de identificación y verificación de vendedores, con la colaboración obligatoria"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "con propuestas",
+        "total": 818
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_57",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 57,
+      "texto": "17. Prohibición de la venta y subasta de vivienda pública. Prohibiremos la venta al sector privado de las viviendas que formen parte del parque público de vivienda. Asimismo, prohibiremos la subasta y venta mediante procedimientos de ejecución de viviendas de titularidad pública, para impedir la pérdida de patrimonio residencial público y garantizar que se destine permanentemente a ampliar el parque público de vivienda y atender las necesidades habitacionales de la población.",
+      "propuestas": [
+        {
+          "cita": "Prohibiremos la venta al sector privado de las viviendas que formen parte del parque público de vivienda.",
+          "id": "prop_f3c4ff969cd5e5cebcf7fff0",
+          "texto": "Prohibir que las viviendas del parque público de vivienda se vendan a empresas o personas del sector privado."
+        },
+        {
+          "cita": "Asimismo, prohibiremos la subasta y venta mediante procedimientos de ejecución de viviendas de titularidad pública, para impedir la pérdida de patrimonio residencial público",
+          "id": "prop_49f5b3b255fe498b9ba5943d",
+          "texto": "Prohibir que las viviendas de titularidad pública se subasten o se vendan mediante procedimientos de ejecución, para evitar que el patrimonio residencial público se pierda."
+        }
+      ],
+      "anteriores": [
+        "reservar al menos el 50% de las nuevas viviendas previstas en los planes urbanísticos al alquiler social. Garantizaremos que todas las familias y personas que lo necesiten puedan acceder a una vivienda pública, procurando que el coste conjunto del alquiler y los suministros básicos no supere el 30 % de los ingresos de la unidad de convivencia."
+      ],
+      "siguientes": [
+        "18. Carácter permanente de la vivienda protegida. Toda vivienda que tenga algún tipo de protección pública conservará permanentemente esta condición, al objeto de impedir que sea vendida a precios de mercado y objeto de especulación."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "con propuestas",
+        "total": 818
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_716",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 716,
+      "texto": "- Las familias vulnerables tienen dificultades para la instalación de placas fotovoltaicas por la inversión inicial a realizar, y a pesar de las subvenciones públicas existentes, su coste económico sigue siendo considerable. Por ejemplo, actualmente los particulares pueden subvencionar aproximadamente entre un 30 y un 40% del coste de instalaciones fotovoltaicas. Por ello, una medida tanto de ahorro energético como de política social es la creación de un fondo de financiación para municipios",
+      "propuestas": [
+        {
+          "cita": "la creación de un fondo de financiación para municipios",
+          "id": "prop_b8f7e369067130cad0afb8e9",
+          "texto": "Crear un fondo de financiación para municipios que ayude a las familias vulnerables a instalar placas fotovoltaicas, que cuestan mucho dinero al principio. El texto lo presenta como una medida de ahorro energético y de política social."
+        }
+      ],
+      "anteriores": [
+        "doméstico. Este plan constará al menos de las siguientes vertientes:"
+      ],
+      "siguientes": [
+        "de un fondo de financiación para municipios que permita la financiación al 100% del coste de instalación de placas en barrios vulnerables y/o para familias de ingresos bajos. Las actuaciones las llevará a cabo directamente la administración pública, lo cual garantizaría la ausencia de cuellos de botella burocráticos. Al garantizarse que se van a producir las reformas, el plan liderará la creación de empleo en pymes locales y entidades de la economía social, fortaleciendo un sector emergente de"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "con propuestas",
+        "total": 818
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_361",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 361,
+      "texto": "160. Presupuesto estable para el Plan Camino. Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino para garantizar alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, así como a las mujeres en contextos de prostitución. Se reforzarán los recursos destinados a su atención integral, acceso a vivienda, formación, inserción sociolaboral y autonomía económica, garantizando la financiación plurianual de las entidades especializadas que las",
+      "propuestas": [
+        {
+          "cita": "Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino para garantizar alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, así como a las mujeres en contextos de prostitución.",
+          "id": "prop_864726f5ec5d10fd4c51e9fe",
+          "texto": "Garantizar que el Plan Camino tenga continuidad y presupuesto suficiente para ofrecer alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, y a las mujeres en contextos de prostitución."
+        },
+        {
+          "cita": "Se reforzarán los recursos destinados a su atención integral, acceso a vivienda, formación, inserción sociolaboral y autonomía económica",
+          "id": "prop_27dcdd7762c658428192bae4",
+          "texto": "Reforzar los recursos para la atención integral, el acceso a vivienda, la formación, la inserción sociolaboral y la autonomía económica de las mujeres y niñas atendidas por el Plan Camino."
+        },
+        {
+          "cita": "garantizando la financiación plurianual de las entidades especializadas que las",
+          "id": "prop_7f27e04c2aab327ab4b5636e",
+          "texto": "Garantizar la financiación plurianual de las entidades especializadas que atienden a estas mujeres."
+        }
+      ],
+      "anteriores": [
+        "para iniciar y consolidar el proceso de salida y emancipación de la situación de explotación."
+      ],
+      "siguientes": [
+        "de las entidades especializadas que las acompañan."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "con propuestas",
+        "total": 818
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_750",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 750,
+      "texto": "características de cada vuelo. Revisaremos las exenciones fiscales y las ayudas al sector aéreo para que la aviación contribuya de forma justa a la reducción de emisiones, destinando los recursos obtenidos a mejorar el ferrocarril y otras alternativas de transporte sostenible. Que volar en un jet privado no salga gratis mientras la gente paga las consecuencias de la crisis climática.",
+      "propuestas": [
+        {
+          "cita": "Revisaremos las exenciones fiscales y las ayudas al sector aéreo para que la aviación contribuya de forma justa a la reducción de emisiones, destinando los recursos obtenidos a mejorar el ferrocarril y otras alternativas de transporte sostenible.",
+          "id": "prop_70f799b98342f94f1b4e1c0e",
+          "texto": "Revisar las exenciones fiscales y las ayudas al sector aéreo para que la aviación contribuya de forma justa a la reducción de emisiones. Los ingresos obtenidos se destinarían a mejorar el ferrocarril y otras alternativas de transporte sostenible."
+        }
+      ],
+      "anteriores": [
+        "341. Prohibición de vuelos cortos cuando haya una alternativa ferroviaria de menos de tres horas, como se ha hecho recientemente en Francia. También para los vuelos en avión privado. Impulsaremos conexiones de tren más rápidas, frecuentes y económicas. Avanzaremos hacia la prohibición de los jets privados de uso no esencial y, mientras tanto, estableceremos una fiscalidad específica que grave su impacto climático en función de las emisiones y las características de cada vuelo. Revisaremos las"
+      ],
+      "siguientes": [
+        "342. Una red pública de recarga para impulsar la movilidad eléctrica."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "sin propuestas",
+        "total": 227
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_827",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 827,
+      "texto": "## 370. Un fondo permanente frente a la sequía y la crisis climática.",
+      "propuestas": [],
+      "anteriores": [
+        "<!-- image -->  \nademás servirá también para reducir la huella de carbono al requerir menores exigencias de transporte y para mejorar la salud de la población gracias al consumo de alimentos de mejor calidad."
+      ],
+      "siguientes": [
+        "- Ninguna explotación pequeña o mediana caerá por la sequía u otros desastres: habrá más ayudas directas y líneas de crédito, nunca para macroexplotaciones de fondos, seguros agrarios adaptados al nuevo clima y un fondo permanente frente a la crisis climática. La sequía será causa de fuerza mayor en la ley, como las zonas catastróficas, y habrá un plan contra el desabastecimiento de cereales, oleaginosas y piensos, con producción local de forrajes. En sequía, los pequeños ganaderos podrán"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "sin propuestas",
+        "total": 227
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_252",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 252,
+      "texto": "Las grandes empresas acumulan beneficios históricos y los márgenes empresariales han aumentado, pero esa prosperidad no se reparte de manera justa. Los beneficios de las grandes compañías contrastan con las dificultades de quienes viven de su salario. La inflación de los últimos años ha erosionado la capacidad adquisitiva de los salarios, y las mejoras salariales no se han traducido para muchas familias en una mayor seguridad económica.",
+      "propuestas": [],
+      "anteriores": [
+        "Esta situación resulta especialmente injusta en un momento de extraordinarios avances tecnológicos. La automatización, la robotización y la inteligencia artificial permiten producir más bienes y servicios con menos esfuerzo humano. Sin embargo, los beneficios de esta revolución tecnológica se están concentrando en manos de una minoría de grandes empresas y tecno oligarcas, como Elon Musk, Jeff Bezos o los grandes accionistas de las multinacionales tecnológicas."
+      ],
+      "siguientes": [
+        "Por eso defendemos un nuevo modelo laboral que permita trabajar menos, cobrar más y vivir mejor. Una distribución justa de los beneficios empresariales y una transición tecnológica que proteja los derechos de los trabajadores. Queremos que el tiempo recuperado se convierta en tiempo para cuidar, descansar, disfrutar, aprender, participar en la sociedad y compartir la vida con quienes queremos. Porque la verdadera riqueza no es solamente el dinero que tenemos, sino también el tiempo del que"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "sin propuestas",
+        "total": 227
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_162",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 162,
+      "texto": "España acaba de protagonizar el mayor rearme de su historia reciente por imperativo de la OTAN. En 2025, el gasto militar español aumentó un 50% hasta alcanzar los 34.200 millones de euros. España fue el país que más incrementó su gasto militar entre las quince mayores potencias militares del mundo.",
+      "propuestas": [],
+      "anteriores": [
+        "geopolíticos estadounidenses. Esta dependencia resulta especialmente peligrosa bajo el Gobierno de Donald Trump, que ha convertido la guerra en instrumento para imponer los intereses de Estados Unidos en el mundo."
+      ],
+      "siguientes": [
+        "Más allá de los discursos, el Gobierno de España ha seguido reforzando de facto su integración en la lógica de bloques liderada por Estados Unidos. Esta subordinación se expresa en una aplicación selectiva e hipócrita del derecho internacional. Por un lado, España ha participado de amplias sanciones contra Rusia por su invasión de Ucrania y se ha mantenido la escalada bélica, el envío de armamento y el apoyo a la estrategia militar de la OTAN en vez de impulsar una iniciativa Podemos"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "sin propuestas",
+        "total": 227
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_360",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 360,
+      "texto": "para iniciar y consolidar el proceso de salida y emancipación de la situación de explotación.",
+      "propuestas": [],
+      "anteriores": [
+        "159. Regularización para las mujeres víctimas de trata o explotación sexual y para las mujeres en contextos de prostitución. La regularización será accesible, flexible y adaptada a las distintas circunstancias de las mujeres. Hay que garantizar también la regularización administrativa de mujeres en contextos de prostitución que sin ser identificadas como víctimas de trata o explotación, presentan indicadores de vulnerabilidad extrema, como vía fundamental para iniciar y consolidar el proceso de"
+      ],
+      "siguientes": [
+        "160. Presupuesto estable para el Plan Camino. Asegurar la continuidad y dotación presupuestaria suficiente del Plan Camino para garantizar alternativas reales a las mujeres y niñas víctimas de trata y explotación sexual, así como a las mujeres en contextos de prostitución. Se reforzarán los recursos destinados a su atención integral, acceso a vivienda, formación, inserción sociolaboral y autonomía económica, garantizando la financiación plurianual de las entidades especializadas que las"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Podemos",
+        "estado": "sin propuestas",
+        "total": 227
+      },
+      "id": "programa-electoral-paz-casa-y-trabajo_689",
+      "partido": "Podemos",
+      "fuente": "programa-electoral-paz-casa-y-trabajo.pdf",
+      "indice": 689,
+      "texto": "no puede hacerse sobre las espaldas de la clase trabajadora.",
+      "propuestas": [],
+      "anteriores": [
+        "- Hay que aprobar un ambicioso plan de ayudas para que las familias con menos recursos y las personas trabajadoras que tengan que acceder al centro de nuestras grandes urbes puedan tener acceso a un coche eléctrico al mismo precio que les costaría su alternativa de gasolina o de diésel. Es muy beneficioso que se puedan tener ciudades libres de humo, y que cada vez haya menos coches que funcionan con combustibles fósiles, pero esta transición no puede hacerse sobre las espaldas de la clase"
+      ],
+      "siguientes": [
+        "- Establecer por ley la obligación de las diferentes administraciones de informar en tiempo real a la población sobre los parámetros de contaminación del aire, para proteger así a las personas más vulnerables, cuidar su salud y prevenir los ingresos hospitalarios."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "con propuestas",
+        "total": 296
+      },
+      "id": "Castellano_191",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 191,
+      "texto": "- 05 Dignificar y fortalecer los cuidados de larga duración, reconociendo la labor de los profesionales y promoviendo modelos de atención centrados en la persona. Mejorar las condiciones laborales, el reconocimiento profesional y la formación continua y especializada de quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad. Impulsar redes de cuidados comunitarios, favoreciendo la coordinación entre profesionales,",
+      "propuestas": [
+        {
+          "cita": "Mejorar las condiciones laborales, el reconocimiento profesional y la formación continua y especializada de quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad.",
+          "id": "prop_581ce377a299553e623ee85a",
+          "texto": "Mejorar las condiciones laborales de las personas que trabajan en centros residenciales y en servicios de atención a personas mayores, dependientes o en situación de fragilidad."
+        },
+        {
+          "cita": "Mejorar las condiciones laborales, el reconocimiento profesional y la formación continua y especializada de quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad.",
+          "id": "prop_08c62e30d0002610a94abc6e",
+          "texto": "Reconocer la labor de los profesionales que trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad."
+        },
+        {
+          "cita": "Mejorar las condiciones laborales, el reconocimiento profesional y la formación continua y especializada de quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad.",
+          "id": "prop_4b49a30c78dda47fafff7631",
+          "texto": "Ofrecer formación continua y especializada a quienes trabajan en centros residenciales y servicios de atención a personas mayores, dependientes o en situación de fragilidad."
+        },
+        {
+          "cita": "Impulsar redes de cuidados comunitarios, favoreciendo la coordinación entre profesionales,",
+          "id": "prop_91314ed8dc315d172b8d0878",
+          "texto": "Impulsar redes de cuidados comunitarios, favoreciendo la coordinación entre profesionales."
+        }
+      ],
+      "anteriores": [
+        "- 04 Reforzar la prevención de las adicciones y garantizar una atención integral y personalizada. Fortalecer el Plan Nacional sobre Drogas, incrementando los recursos destinados a la prevención, la educación en el ámbito escolar y el acceso a tratamientos. Promover modelos de tratamiento de las adicciones personalizados, preferentemente ambulatorios, garantizando los recursos y profesionales necesarios para su adecuada implementación."
+      ],
+      "siguientes": [
+        "favoreciendo la coordinación entre profesionales, servicios sociales y sanitarios, familias y comunidad, para promover"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "con propuestas",
+        "total": 296
+      },
+      "id": "Castellano_211",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 211,
+      "texto": "Los momentos más frágiles de la vida piden compañía, no soledad. Queremos que ninguna mujer afronte un embarazo difícil sin apoyo ni información, y que nadie llegue al final de su vida sin cuidados paliativos ni acompañamiento. Sobre estas cuestiones conviven en nuestro partido sensibilidades distintas, y nos une lo esencial: prevenir, acompañar y cuidar con respeto a cada persona en su decisión.",
+      "propuestas": [
+        {
+          "cita": "Queremos que ninguna mujer afronte un embarazo difícil sin apoyo ni información",
+          "id": "prop_d5b7709504fe671aee2914d8",
+          "texto": "Dar apoyo e información a las mujeres que afrontan un embarazo difícil. El partido dice que quiere que ninguna mujer pase por ello sin ayuda ni información, pero el texto no concreta qué medidas concretas tomaría."
+        },
+        {
+          "cita": "nadie llegue al final de su vida sin cuidados paliativos ni acompañamiento",
+          "id": "prop_8a5c27d1512acb0d6a92170b",
+          "texto": "Ofrecer cuidados paliativos y acompañamiento a las personas al final de su vida. El partido quiere que nadie llegue al final de su vida sin estos cuidados."
+        }
+      ],
+      "anteriores": [
+        "## Cuidar al principio y al final de la vida  \nTe interesa si te importa: Servicios públicos Familias e infancia Mayores"
+      ],
+      "siguientes": [
+        "- 01 Reforzar la prevención de los embarazos no deseados, mediante políticas públicas de educación afectivo-sexual integral, adaptadas a las distintas etapas educativas, que fomenten las relaciones saludables, la corresponsabilidad, el respeto mutuo y la prevención de la violencia sexual y de género, garantizando el acceso universal a información rigurosa y a métodos anticonceptivos."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "con propuestas",
+        "total": 296
+      },
+      "id": "Castellano_391",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 391,
+      "texto": "temporal de los subsidios y garantizar el reconocimiento de las ayudas y derechos de las víctimas en toda la Unión Europea. Establecer, asimismo, una protección económica y social estable y prolongada para los huérfanos y huérfanas de la violencia de género.",
+      "propuestas": [
+        {
+          "cita": "Establecer, asimismo, una protección económica y social estable y prolongada para los huérfanos y huérfanas de la violencia de género.",
+          "id": "prop_3085a14e38dfdb4d6603f210",
+          "texto": "Establecer una protección económica y social estable y prolongada para los huérfanos y huérfanas de la violencia de género."
+        }
+      ],
+      "anteriores": [
+        "2. Garantizar la autonomía económica y la protección social de las mujeres víctimas de violencia de género, facilitando el acceso a ayudas económicas suficientes y a recursos residenciales, incluso cuando no exista riesgo vital. Equiparar la vigencia y el alcance de las acreditaciones de violencia de género a las de violencia sexual, ampliar la cobertura"
+      ],
+      "siguientes": [
+        "3. Combatir la feminización de la pobreza y las desigualdades económicas que afectan a las mujeres, impulsando medidas para reducir la brecha salarial, mejorar las condiciones laborales de las trabajadoras informales de cuidados y abordar situaciones de vulnerabilidad como la pobreza menstrual. Prestar especial atención a las mujeres gitanas, migrantes y en riesgo de exclusión social."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "con propuestas",
+        "total": 296
+      },
+      "id": "Castellano_65",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 65,
+      "texto": "## Convivencia  \nTe interesa si te importa: Derechos y democracia  \nLa diversidad de orígenes, creencias y formas de vida es una riqueza, pero solo cuando nos conocemos y nos tratamos como iguales. Frente a los discursos que siembran miedo y señalan a colectivos enteros, apostamos por la mediación, la educación para la paz y la justicia restaurativa. Queremos barrios y pueblos donde nadie sea sospechoso por su nombre, su color de piel o su religión.",
+      "propuestas": [
+        {
+          "cita": "apostamos por la mediación, la educación para la paz y la justicia restaurativa",
+          "id": "prop_372aac510c296bb64d9881c2",
+          "texto": "Apostar por la mediación como forma de resolver conflictos entre personas y colectivos. El texto no fija plazos, cifras ni instrumentos concretos para ello."
+        },
+        {
+          "cita": "apostamos por la mediación, la educación para la paz y la justicia restaurativa",
+          "id": "prop_1304e833063c44b234924661",
+          "texto": "Apostar por la educación para la paz como herramienta de convivencia. El texto no fija plazos, cifras ni instrumentos concretos para ello."
+        },
+        {
+          "cita": "apostamos por la mediación, la educación para la paz y la justicia restaurativa",
+          "id": "prop_0df15d8226f355e6bfdb7385",
+          "texto": "Apostar por la justicia restaurativa, un enfoque que busca reparar el daño causado entre la persona que ha cometido una falta o delito y quienes lo han sufrido. El texto no fija plazos, cifras ni instrumentos concretos para ello."
+        }
+      ],
+      "anteriores": [
+        "| Esfuerzo del alquiler                 | 98,7 % del salario joven para alquilar en solitario CJE · 2025 | Alquiler social: nunca más del 30 % de la renta familiar |    2028 |  \nHOY: último dato oficial disponible, con su fuente. META: compromiso de M+J para la legislatura 2026-2030.  \nFUENTES CONSUL TADAS [6] Oxfam Intermón [9] Red FACIAM  \n<!-- image -->  \nEJE 02 · PROGRAMA ELECTORAL 29N 2026  \n02"
+      ],
+      "siguientes": [
+        "- 01 Aprobar un Pacto de Estado contra los discursos de odio hacia colectivos en situación de vulnerabilidad con medidas efectivas, que recoja las propuestas de las organizaciones de la sociedad civil firmantes del Pacto Social y esté dotado de recursos económicos que permitan su viabilidad y eficiencia. Reconocer la aporofobia (rechazo o miedo a las personas pobres) como un mal a enfrentar y combatir."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "con propuestas",
+        "total": 296
+      },
+      "id": "Castellano_249",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 249,
+      "texto": "- 03 Poner fin a la externalización de fronteras, y recuperar la autonomía de esta competencia junto con la UE promoviendo una política común y digna para las personas que quieren rehacer su vida de manera digna.",
+      "propuestas": [
+        {
+          "cita": "Poner fin a la externalización de fronteras, y recuperar la autonomía de esta competencia junto con la UE promoviendo una política común y digna para las personas que quieren rehacer su vida de manera digna.",
+          "id": "prop_db449e858454a27fd6ae6b85",
+          "texto": "Dejar de trasladar el control de las fronteras a otros países. Recuperar el control propio de esta competencia, junto con la Unión Europea, con una política común y digna para las personas que quieren rehacer su vida."
+        }
+      ],
+      "anteriores": [
+        "protección efectiva de la infancia, garantizando el derecho a ser escuchados, informados de manera adaptada y que su interés superior sea prioritario."
+      ],
+      "siguientes": [
+        "- 04 Eliminar las devoluciones en caliente sin garantías. Reformar la legislación de extranjería para eliminar los rechazos fronterizos inmediatos que impidan la identificación individual, el acceso efectivo al derecho de asilo y la protección de personas vulnerables. Garantizar asistencia jurídica, respeto al principio de no devolución y control judicial efectivo en todas las actuaciones fronterizas. Concretamente, proponemos la retirada definitiva del proyecto de real decreto-ley sobre"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "sin propuestas",
+        "total": 175
+      },
+      "id": "Castellano_10",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 10,
+      "texto": "|     | 30   | Prisiones y reinserción social                                     |  86 |\n|     | 31   | Cooperación internacional                                          |  88 |\n| 888 | 32   | Repoblación rural                                                  |  91 |\n| ı   | +    | Fuentes documentales y aportaciones de la sociedad civil           |  93 |  \nETIQUETAS TRANSVERSALES",
+      "propuestas": [],
+      "anteriores": [
+        "|     | 25   | Participación ciudadana                                            |  74 |\n|     | 26   | Erradicación de la pobreza                                         |  76 |\n|     | 27   | Igualdad de género y protección de los derechos de las mujeres     |  78 |\n| @   | 28   | Derechos e igualdad efectiva de las personas LGTBI                 |  81 |\n|     | 29   | Sinhogarismo                                                       |  83 |"
+      ],
+      "siguientes": [
+        "## Guía por colectivos  \nEncuentra las propuestas que más te afectan. Pulsa en cada eje para ir a él.  \n<!-- image -->"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "sin propuestas",
+        "total": 175
+      },
+      "id": "Castellano_373",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 373,
+      "texto": "## COMPROMISOS MEDIBLES 2026-2030",
+      "propuestas": [],
+      "anteriores": [
+        "- 06 Fortalecer y consolidar canales estables de participación infantil que permitan trasladar las propuestas de niñas, niños y adolescentes al diseño, seguimiento y evaluación de las políticas que les afectan."
+      ],
+      "siguientes": [
+        "## Así podrás comprobar si cumplimos  \n| Q U É                                         | H O Y                                  | M E T A   |   PLAZO |\n|-----------------------------------------------|----------------------------------------|-----------|---------|\n| Reglamento de la Ley 45/2015 del Voluntariado | Pendiente desde 2015 Dato del programa | Aprobado  |    2027 |\n| Ley de Seguridad Ciudadana                    | Medida nueva                           | Reformada |    2027 |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "sin propuestas",
+        "total": 175
+      },
+      "id": "Castellano_316",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 316,
+      "texto": "## COMPROMISOS MEDIBLES 2026-2030",
+      "propuestas": [],
+      "anteriores": [
+        "5. Cultura viva en el mundo rural. Una red de cultura rural que lleve programación estable, y no solo campañas de verano, a los municipios pequeños. Incluirá residencias para creadores dispuestos a vivir y trabajar en pueblos, apoyo a las fiestas, tradiciones y oficios que forman parte del patrimonio inmaterial, y a los espacios polivalentes donde la cultura y el deporte de base vuelven a hacer comunidad. Una cultura viva da razones para quedarse y para volver."
+      ],
+      "siguientes": [
+        "## Así podrás comprobar si cumplimos  \n| Q U É                        | H O Y        | M E T A             |   PLAZO |\n|------------------------------|--------------|---------------------|---------|\n| Ley del Derecho a la Cultura | Medida nueva | Aprobada            |    2028 |\n| Estatuto del Artista         | Medida nueva | Desarrollo completo |    2027 |  \n<!-- image -->  \nEJE 22 · PROGRAMA ELECTORAL 29N 2026  \n22"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "sin propuestas",
+        "total": 175
+      },
+      "id": "Castellano_207",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 207,
+      "texto": "## COMPROMISOS MEDIBLES 2026-2030",
+      "propuestas": [],
+      "anteriores": [
+        "formación y apoyo a sus familias para reducir la sobrecarga de cuidados."
+      ],
+      "siguientes": [
+        "## Así podrás comprobar si cumplimos  \n| Q U É                                               | H O Y                              | M E T A                            | PLAZO      |\n|-----------------------------------------------------|------------------------------------|------------------------------------|------------|\n| Psicólogos clínicos en el SNS                       | 6 por 100.000 hab. (UE: ≈ 18) SNS  | 12 por 100.000 hab.                | 2030       |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "Sumar",
+        "estado": "sin propuestas",
+        "total": 175
+      },
+      "id": "Castellano_450",
+      "partido": "Sumar",
+      "fuente": "Castellano.pdf",
+      "indice": 450,
+      "texto": "## COMPROMISOS MEDIBLES 2026-2030",
+      "propuestas": [],
+      "anteriores": [
+        "- 09 Promover la cancelación de la deuda externa y la creación de comisiones independientes que realicen auditorías ciudadanas sobre los contratos de deuda externa."
+      ],
+      "siguientes": [
+        "## Así podrás comprobar si cumplimos  \n| Q U É                       | H O Y                                                     | M E T A         |   PLAZO |\n|-----------------------------|-----------------------------------------------------------|-----------------|---------|\n| Ayuda Oficial al Desarrollo | 0,27 % de la RNB · 4.500 ≈ M€ Cooperación Española · 2025 | 0,7 % de la RNB |    2030 |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "con propuestas",
+        "total": 119
+      },
+      "id": "Programa-completo-A5-1_12",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 12,
+      "texto": "- Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efectiva de empleo.\n- Apoyo a los trabajadores autónomos. Cuota de cero euros si los ingresos no llegan al Salario Mínimo Interprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus ingresos.",
+      "propuestas": [
+        {
+          "cita": "Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efectiva de empleo.",
+          "id": "prop_5ef41cbc00e80a27cf774d2e",
+          "texto": "Bajar el tipo del Impuesto de Sociedades, que es el impuesto que pagan las empresas por sus beneficios. El objetivo es impulsar la economía, hacer crecer las empresas y crear empleo de forma efectiva."
+        },
+        {
+          "cita": "Cuota de cero euros si los ingresos no llegan al Salario Mínimo Interprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus ingresos.",
+          "id": "prop_93d9381e49ae4c95e3642cfb",
+          "texto": "Cuota de cero euros para los trabajadores autónomos cuyos ingresos no lleguen al Salario Mínimo Interprofesional. Si sus ingresos superan ese umbral, pagarían una cuota progresiva desde 50 euros, que sube según sus ingresos."
+        }
+      ],
+      "anteriores": [
+        "## ECONOMÍA, INDUSTRIA Y ENERGÍA  \n2. Rebaja masiva de impuestos para proteger a los españoles del infierno fiscal y burocrático que impide la prosperidad de los españoles.\n- Reforma del sistema de tributación sobre la renta (IRPF). Simplificación y bajada del IRPF. Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos.\n- Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad."
+      ],
+      "siguientes": [
+        "- Revisión y reducción sistemática de todos los impuestos y tasas que lastran la prosperidad de los trabajadores, familias y empresas españolas.\n3. Reducción de la deuda pública. Compatibilizar la rebaja de impuestos con la financiación de los servicios  \n<!-- image -->  \npúblicos esenciales, mediante el control del déficit, la eliminación del gasto superfluo e ideológico y el impulso del crecimiento económico."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "con propuestas",
+        "total": 119
+      },
+      "id": "Programa-completo-A5-1_55",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 55,
+      "texto": "licencias ni registros adicionales. Garantizar la unidad del mercado nacional mediante la eliminación de trabas administrativas y duplicidades regulatorias: no puede ser que",
+      "propuestas": [
+        {
+          "cita": "Garantizar la unidad del mercado nacional mediante la eliminación de trabas administrativas y duplicidades regulatorias",
+          "id": "prop_f1d4d147bdba6fe89beee982",
+          "texto": "Garantizar que el mercado nacional sea uno solo, eliminando los trámites administrativos innecesarios y las normas que se repiten entre administraciones. Se pide quitar obstáculos que frenan la actividad económica en todo el país."
+        }
+      ],
+      "anteriores": [
+        "42. España es un solo mercado y una sola Nación. Ley de Unidad de Mercado. Lo que es legal en una región de España, lo es en toda España. Una misma actividad económica no debe quedar sometida a requisitos administrativos diferentes e injustificados por razón del territorio en el que se ejerza. Cualquier empresa, profesional o producto que ya opere legalmente en una Comunidad Autónoma podrá hacerlo en el resto del territorio nacional sin trámites, licencias ni registros adicionales. Garantizar"
+      ],
+      "siguientes": [
+        "<!-- image -->  \nun autónomo, un comerciante o un fabricante tenga que pedir diecisiete permisos distintos para vender lo mismo.  \n43. Auditoría integral de las administraciones y reducción radical de los gastos de la Administración Pública. Para compensar la bajada masiva de impuestos, se recortarán todos los gastos superfluos de la Administración hasta el mínimo imprescindible."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "con propuestas",
+        "total": 119
+      },
+      "id": "Programa-completo-A5-1_28",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 28,
+      "texto": "10. Endurecimiento de los requisitos de adquisición de la nacionalidad española. Revisión de las concesiones fraudulentas de la nacionalidad. Aumento de los supuestos de pérdida de nacionalidad española para los españoles no de origen en casos de delitos graves o reiterados.\n11. Supresión de la institución del arraigo como forma de atajar la inmigración ilegal y revocación de las pasarelas rápidas para adquirir la nacionalidad española.",
+      "propuestas": [
+        {
+          "cita": "Endurecimiento de los requisitos de adquisición de la nacionalidad española",
+          "id": "prop_74c9275ef8cc48281f22e7a7",
+          "texto": "Endurecer los requisitos para obtener la nacionalidad española."
+        },
+        {
+          "cita": "Revisión de las concesiones fraudulentas de la nacionalidad",
+          "id": "prop_1ce4b3956f759e025f327389",
+          "texto": "Revisar las concesiones de nacionalidad española que se consideren fraudulentas."
+        },
+        {
+          "cita": "Aumento de los supuestos de pérdida de nacionalidad española para los españoles no de origen en casos de delitos graves o reiterados",
+          "id": "prop_813b68808fd8940433ae9fb0",
+          "texto": "Aumentar los casos en los que se puede quitar la nacionalidad española a los españoles que no lo son de origen, cuando cometan delitos graves o reiterados."
+        },
+        {
+          "cita": "Supresión de la institución del arraigo como forma de atajar la inmigración ilegal",
+          "id": "prop_4ac61c3900e244a9ef5e4404",
+          "texto": "Eliminar el arraigo como vía para regularizar la situación de los inmigrantes, con el objetivo de frenar la inmigración ilegal."
+        },
+        {
+          "cita": "revocación de las pasarelas rápidas para adquirir la nacionalidad española",
+          "id": "prop_21c64c7dfbcc55776a24fad1",
+          "texto": "Revocar las pasarelas rápidas para adquirir la nacionalidad española."
+        }
+      ],
+      "anteriores": [
+        "## INMIGRACIÓN  \n9. Ni uno más. Después de recibir a 5 millones de personas en 5 años España no puede acoger a más inmigrantes. Prohibición de las regularizaciones masivas. Quien entra de forma ilegal jamás podrá regularizar su situación."
+      ],
+      "siguientes": [
+        "12. Repatriación de quienes permanezcan en situación ilegal en nuestra nación.\n13. Remigración. Plan para facilitar el retorno a sus países de los extranjeros que no contribuyan o vivan de subsidios públicos que no alcanzan a los españoles.\n14. Deportación de quienes cometan delitos graves o hagan del delito leve su forma de vida, así como de quienes traten de imponer costumbres, hábitos o culturas ajenas a nuestro modo de vida o incompatibles con el respeto a la dignidad de las mujeres."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "con propuestas",
+        "total": 119
+      },
+      "id": "Programa-completo-A5-1_96",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 96,
+      "texto": "78. Fomento del deporte como motor de desarrollo y cohesión nacional. Despolitizar el deporte y garantizar que las selecciones nacionales representen a España en las competiciones internacionales, reforzando la Unidad Nacional frente a las cesiones al separatismo. Compromiso con la defensa del deporte femenino, que debe regirse por criterios biológicos y deportivos objetivos para garantizar la igualdad real en la competición. Impulso de becas a deportistas, rebajas fiscales y apoyo a clubes y",
+      "propuestas": [
+        {
+          "cita": "Despolitizar el deporte y garantizar que las selecciones nacionales representen a España en las competiciones internacionales",
+          "id": "prop_2ec6e3af77cb57466322c7d5",
+          "texto": "Hacer que las selecciones nacionales representen a España en las competiciones internacionales, sin que el deporte esté politizado. El partido lo vincula a reforzar la unidad nacional frente a las cesiones al separatismo."
+        }
+      ],
+      "anteriores": [
+        "<!-- image -->  \nmedio rural, sus iglesias y monumentos. Protección de nuestro patrimonio histórico frente al vandalismo. Reducción de impuestos para el arte y los espectáculos en vivo. Nueva Ley de Mecenazgo para elevar las deducciones del IRPF.  \n77. Defensa de la Tauromaquia y promoción de la difusión del arte taurino y potenciación del conjunto de actividades alrededor de esta tradición."
+      ],
+      "siguientes": [
+        "deportistas, rebajas fiscales y apoyo a clubes y federaciones deportivas."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "con propuestas",
+        "total": 119
+      },
+      "id": "Programa-completo-A5-1_26",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 26,
+      "texto": "- Fomentar la industria turística mediante empleos de calidad y garantizando la convivencia y la preservación de la identidad de nuestros barrios. Adoptar medidas fiscales y de promoción interior y exterior de esta industria para crear empleo y riqueza, y para vertebrar esa España abandonada por los sucesivos gobiernos. Fomento del turismo rural, de montaña o interior, y apoyo a la conservación y difusión de nuestro patrimonio natural, cultural y artístico.  \n<!-- image -->  \n<!-- image -->",
+      "propuestas": [
+        {
+          "cita": "Fomentar la industria turística mediante empleos de calidad y garantizando la convivencia y la preservación de la identidad de nuestros barrios.",
+          "id": "prop_47d6dacb8f2e87701f6e8377",
+          "texto": "Impulsar el turismo creando empleos de calidad, cuidando que convivan bien vecinos y visitantes y que los barrios conserven su identidad."
+        },
+        {
+          "cita": "Adoptar medidas fiscales y de promoción interior y exterior de esta industria para crear empleo y riqueza, y para vertebrar esa España abandonada por los sucesivos gobiernos.",
+          "id": "prop_08e4f9d6627e4f6f2caef94b",
+          "texto": "Aplicar medidas fiscales y de promoción del sector turístico, dentro y fuera del país, para crear empleo y riqueza y para reforzar las zonas de España que, según el partido, han sido abandonadas por los gobiernos anteriores."
+        },
+        {
+          "cita": "Fomento del turismo rural, de montaña o interior, y apoyo a la conservación y difusión de nuestro patrimonio natural, cultural y artístico.",
+          "id": "prop_5aef878fea2f266b2f65fbe6",
+          "texto": "Impulsar el turismo rural, de montaña e interior, y apoyar la conservación y difusión del patrimonio natural, cultural y artístico."
+        }
+      ],
+      "anteriores": [
+        "- Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contratación y empeorado una situación ya de por sí insostenible, que ha maquillado las cifras de temporalidad y que beneficia al duopolio sindical que ha traicionado a los trabajadores."
+      ],
+      "siguientes": [
+        "## INMIGRACIÓN  \n9. Ni uno más. Después de recibir a 5 millones de personas en 5 años España no puede acoger a más inmigrantes. Prohibición de las regularizaciones masivas. Quien entra de forma ilegal jamás podrá regularizar su situación."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "sin propuestas",
+        "total": 27
+      },
+      "id": "Programa-completo-A5-1_1",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 1,
+      "texto": "## PROGRAMA ELECTORAL  \n<!-- image -->",
+      "propuestas": [],
+      "anteriores": [
+        "VOTA"
+      ],
+      "siguientes": [
+        "## 29N ELECCIONES:2026 GENERALES"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "sin propuestas",
+        "total": 27
+      },
+      "id": "Programa-completo-A5-1_125",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 125,
+      "texto": "competencia profesional e independencia del Fiscal General del Estado.",
+      "propuestas": [],
+      "anteriores": [
+        "100. Independencia y despolitización de la Justicia. Modificar la Ley Orgánica del Poder Judicial para que los doce vocales de procedencia judicial del Consejo General del Poder Judicial sean elegidos mediante voto personal, directo y secreto por y entre los propios jueces y magistrados, terminando con el sistema de cuotas partidistas. Acabar con la colonización partidista de cualquier institución judicial. Garantizar la idoneidad, imparcialidad, competencia profesional e independencia del"
+      ],
+      "siguientes": [
+        "101. Liberar el Tribunal Constitucional de las manos de los políticos. El control de la constitucionalidad de las leyes no puede depender de un órgano político. Velar por el respeto del papel funcional del Tribunal Supremo y evitar que el Tribunal Constitucional actúe como un tribunal extraordinario por encima del mismo."
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "sin propuestas",
+        "total": 27
+      },
+      "id": "Programa-completo-A5-1_63",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 63,
+      "texto": "ES SENTIDO COMÚN  \n31  \nRuta ES SENTIDO COMÚN  \nRuta  \n3  \n32  \n<!-- image -->",
+      "propuestas": [],
+      "anteriores": [
+        "víctimas, y añadido otras nuevas. Poner fin a la criminalización de la mitad de la población y al desamparo que sufren familias enteras expuestas a ser perjudicadas por el fenómeno creciente de denuncias falsas. En su lugar, impulsar la aprobación de leyes y normas que protejan de verdad a las mujeres víctimas de violencia, en especial a aquellas que sufran maltrato, y que no dejen a ninguna víctima desamparada."
+      ],
+      "siguientes": [
+        "## SECTOR PRIMARIO Y MUNDO RURAL"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "sin propuestas",
+        "total": 27
+      },
+      "id": "Programa-completo-A5-1_4",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 4,
+      "texto": "## ÍNDICE  \n| ·   | Ceuta y Melilla ......... 7             |              |\n|-----|-----------------------------------------|--------------|\n| ·   | Economía, industria y energía ......... | 9            |\n| ·   | Inmigración ......... 15                |              |\n| ·   | Prioridad nacional ......... 19         |              |\n| ·   | Vivienda ......... 23                   |              |\n| ·   | Desregulación ......... 27              |              |",
+      "propuestas": [],
+      "anteriores": [
+        "## PROGRAMA ELECTORAL ES SENTIDO COMÚN VOX  \n29 de noviembre de 2026  \n<!-- image -->  \n<!-- image -->"
+      ],
+      "siguientes": [
+        "| ·   | Sector primario y Mundo rural ......... | 33           |\n| ·   | Sanidad ......... 37                    |              |\n| ·   | Educación, Cultura y Deporte            | ......... 41 |\n| ·   | Seguridad y Defensa ......... 45        |              |\n| ·   | Familia y Vida ......... 51             |              |\n| ·   | Independencia de la Justicia            |              |\n|     | y lucha contra la corrupción .........  | 55           |"
+      ]
+    },
+    {
+      "estrato": {
+        "partido": "VOX",
+        "estado": "sin propuestas",
+        "total": 27
+      },
+      "id": "Programa-completo-A5-1_0",
+      "partido": "VOX",
+      "fuente": "Programa-completo-A5-1.pdf",
+      "indice": 0,
+      "texto": "VOTA",
+      "propuestas": [],
+      "anteriores": [],
+      "siguientes": [
+        "## PROGRAMA ELECTORAL  \n<!-- image -->"
+      ]
+    }
+  ]
+}
