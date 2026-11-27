@@ -1,13 +1,8 @@
-/* UI GraphRAG electoral: SPA sin dependencias. Datos desde /api/*. */
+/* UI GraphRAG electoral: SPA estática sin dependencias. Datos en data/ (scripts/exportar_sitio_estatico.py). */
 const COLORS = { PP: '#2563EB', PSOE: '#DB2777', VOX: '#0D9488', Sumar: '#7C3AED', Podemos: '#A16207', 'Frente Amplio': '#475569' };
 const FALLBACK = ['#0369A1', '#B45309', '#4D7C0F', '#9D174D'];
-const SUGGEST = [
-  '¿Qué medidas proponen en materia de vivienda y en qué chocan los partidos?',
-  '¿Qué propone cada partido en sanidad?',
-  'Compara las propuestas de fiscalidad entre PP, PSOE y Sumar',
-];
 
-const state = { data: null, byId: {}, tema: null, party: null, prop: null, a: null, b: null, ptab: null, chat: [], busy: false };
+const state = { data: null, byId: {}, tema: null, party: null, prop: null, a: null, b: null, ptab: null, q: '', sparty: null, stema: null };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const short = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
@@ -24,11 +19,11 @@ const pill = (label, on, act, v) => `<button type="button" class="pill" aria-pre
 
 async function init() {
   try {
-    const r = await fetch('/api/graph');
+    const r = await fetch('data/graph.json');
     if (!r.ok) throw new Error(r.status);
     state.data = await r.json();
   } catch (e) {
-    $('#view').innerHTML = `<div class="err">No se pudo cargar el grafo. ¿Está Memgraph levantado (docker compose up -d) y la API en marcha?</div>`;
+    $('#view').innerHTML = `<div class="err">No se pudo cargar el grafo. Genera los datos con scripts/exportar_sitio_estatico.py y sirve web/ con un servidor estático.</div>`;
     return;
   }
   const d = state.data;
@@ -48,7 +43,7 @@ function render() {
   if (!state.data) return;
   const { r, id } = route();
   document.querySelectorAll('#nav .nav').forEach((a) => a.classList.toggle('on', a.dataset.route === (r === 'propuesta' ? 'partidos' : r)));
-  const view = { explorar, comparar, partidos, preguntar }[r];
+  const view = { explorar, comparar, partidos, buscar }[r];
   if (r === 'propuesta') return propuesta(id);
   $('#view').innerHTML = (view || explorar)();
 }
@@ -115,7 +110,7 @@ function explorar() {
   const mini = (arr) => arr.map((n) => `<i style="height:${Math.max(6, (n / Math.max(1, ...arr)) * 44)}px"></i>`).join('');
 
   return `
-  <div class="topbar">${crumb('Explorar')}<div class="row"><a class="btn" href="#/comparar">Comparar</a><a class="btn pri" href="#/preguntar">Preguntar</a></div></div>
+  <div class="topbar">${crumb('Explorar')}<div class="row"><a class="btn" href="#/comparar">Comparar</a><a class="btn pri" href="#/buscar">Buscar</a></div></div>
   <nav class="row" aria-label="Temas">${d.temas.map((x) => pill(x.nombre, x.nombre === t, 'tema')).join('')}</nav>
   <div class="kpis">
     <div class="card kpi"><span class="t">Propuestas en ${esc(t)}</span><div class="v"><span class="n">${props.length}</span><div class="mini">${mini(Object.values(counts))}</div></div><span class="s">${parties.length} partidos</span></div>
@@ -160,7 +155,7 @@ function comparar() {
     return `<div class="rel"><span class="badge ${co ? 'co' : 'op'}">${x.revision_asistente === 'coincidencia_parcial' ? 'Coincidencia parcial' : co ? 'Posible coincidencia' : 'Posible oposición'}</span>${x.estado === 'pendiente_revision' ? '<small> · Pendiente de revisión humana</small>' : ''}<div class="pair"><div><small>${dot(s.partido)}${esc(s.partido)}</small>${esc(s.texto)}</div><div><small>${dot(g.partido)}${esc(g.partido)}</small>${esc(g.texto)}</div></div>${x.motivo_revision ? `<p class="why">${esc(x.motivo_revision)}</p>` : x.motivo ? `<p class="why">${esc(x.motivo)}</p>` : ''}</div>`;
   }).join('') : '<div class="rel"><p class="muted">El análisis del grafo no ha detectado choques ni coincidencias entre estos dos partidos en este tema.</p></div>';
   return `
-  <div class="topbar">${crumb('Comparar')}<div class="row"><a class="btn" href="#/explorar">Ver grafo</a><a class="btn pri" href="#/preguntar">Preguntar</a></div></div>
+  <div class="topbar">${crumb('Comparar')}<div class="row"><a class="btn" href="#/explorar">Ver grafo</a><a class="btn pri" href="#/buscar">Buscar</a></div></div>
   <section class="card sel-card">
     <div class="g"><span>Partido A</span><div class="row">${names.map((n) => pill(n, n === a, 'pa')).join('')}</div></div>
     <div class="g"><span>Partido B</span><div class="row">${names.map((n) => pill(n, n === b, 'pb')).join('')}</div></div>
@@ -183,59 +178,38 @@ function partidos() {
   <section class="grid3" aria-label="Propuestas por tema">${Object.entries(byTema).map(([t, list]) => `<div class="card"><h2>${esc(t)} <span class="muted" style="font-weight:400;font-size:13px">· ${list.length}</span></h2>${list.map((q) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(q.id)}"><span class="x">${esc(q.texto)}</span><span class="tags">${q.entidades.map((e) => `<span class="chip">${esc(e)}</span>`).join('')}</span></a>`).join('')}</div>`).join('')}</section>`;
 }
 
-/* ---------- Preguntar ---------- */
-function md(src) {
-  const lines = esc(src).split('\n');
-  let out = '', inList = false, table = [];
-  const inline = (s) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
-  const flushTable = () => {
-    if (!table.length) return;
-    const rows = table.filter((r) => !/^\|?[\s:|-]+\|?$/.test(r)).map((r) => r.replace(/^\||\|$/g, '').split('|').map((c) => inline(c.trim())));
-    const [head, ...body] = rows;
-    out += `<div class="tbl"><table><thead><tr>${head.map((c) => `<th>${c}</th>`).join('')}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    table = [];
-  };
-  for (const raw of lines) {
-    const l = raw.trim();
-    if (l.startsWith('|')) { if (inList) { out += '</ul>'; inList = false; } table.push(l); continue; }
-    flushTable();
-    if (/^-{3,}$/.test(l)) continue;
-    const li = l.match(/^[-*]\s+(.*)/);
-    if (li) { if (!inList) { out += '<ul>'; inList = true; } out += `<li>${inline(li[1])}</li>`; continue; }
-    if (inList) { out += '</ul>'; inList = false; }
-    const h = l.match(/^#{1,4}\s+(.*)/);
-    if (h) out += `<h3>${inline(h[1])}</h3>`; else if (l) out += `<p>${inline(l)}</p>`;
+/* ---------- Buscar ---------- */
+const norm = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const MAX_RES = 50;
+function resultadosBusqueda() {
+  const tokens = norm(state.q).split(/\s+/).filter(Boolean);
+  if (!tokens.length) return { total: 0, items: [] };
+  const hits = [];
+  for (const p of state.data.propuestas) {
+    if ((state.sparty && p.partido !== state.sparty) || (state.stema && p.tema !== state.stema)) continue;
+    p._t = p._t ?? norm(p.texto); p._e = p._e ?? norm(p.entidades.join(' '));
+    if (!tokens.every((t) => p._t.includes(t) || p._e.includes(t))) continue;
+    hits.push({ p, score: tokens.reduce((a, t) => a + (p._e.includes(t) ? 2 : 0) + (p._t.includes(t) ? 1 : 0), 0) });
   }
-  flushTable();
-  return out + (inList ? '</ul>' : '');
+  hits.sort((a, b) => b.score - a.score);
+  return { total: hits.length, items: hits.slice(0, MAX_RES).map((h) => h.p) };
 }
-function preguntar() {
-  const last = [...state.chat].reverse().find((m) => m.role === 'bot' && m.props);
-  const msgs = state.chat.map((m) => m.role === 'user' ? `<div class="bubble">${esc(m.text)}</div>`
-    : `<div class="answer">${m.error ? `<div class="err">${esc(m.text)}</div>` : md(m.text)}</div>`).join('');
-  const empty = state.chat.length ? '' : `<div class="suggest"><span class="muted" style="font-size:13px">Prueba con:</span>${SUGGEST.map((s) => `<button type="button" data-act="suggest" data-v="${esc(s)}">${esc(s)}</button>`).join('')}</div>`;
-  const src = last ? last.props.slice(0, 12).map((p) => `<a href="#/propuesta/${encodeURIComponent(p.prop_id)}"><span class="m">${dot(p.partido)}${esc(p.partido)} · ${esc(p.tema)}</span><span class="x">${esc(p.texto)}</span></a>`).join('') : '<p class="muted" style="font-size:14px">Aquí aparecerán las propuestas del grafo en las que se apoya cada respuesta.</p>';
+function listaResultados() {
+  const { total, items } = resultadosBusqueda();
+  if (!state.q.trim()) return '<p class="muted">Escribe una o varias palabras: se buscan en el texto de las propuestas y en sus conceptos.</p>';
+  if (!total) return '<p class="muted">Sin resultados. Prueba con otras palabras o quita filtros.</p>';
+  return `<p class="muted" style="font-size:13px;margin-bottom:4px">${total} resultados${total > MAX_RES ? ` (se muestran ${MAX_RES})` : ''}</p>`
+    + items.map((q) => `<a class="pitem" href="#/propuesta/${encodeURIComponent(q.id)}"><span class="m" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)">${dot(q.partido)}${esc(q.partido)} · ${esc(q.tema)}</span><span class="x">${esc(q.texto)}</span><span class="tags">${q.entidades.map((e) => `<span class="chip">${esc(e)}</span>`).join('')}</span></a>`).join('');
+}
+function buscar() {
   return `
-  <div class="topbar">${crumb('Preguntar')}<a class="btn" href="#/explorar">Ver en el grafo</a></div>
-  <div class="askwrap">
-    <section class="card chat" aria-label="Conversación">${empty}${msgs}${state.busy ? '<p class="muted">Consultando el grafo…</p>' : ''}
-      <form class="askform" id="askform"><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Tu pregunta</label><input id="q" type="text" autocomplete="off" placeholder="Haz una pregunta sobre los programas" ${state.busy ? 'disabled' : ''}><button class="btn pri" type="submit" ${state.busy ? 'disabled' : ''}>Enviar</button></form>
-    </section>
-    <aside class="card sources" aria-label="Fuentes"><h2>Propuestas consultadas</h2>${src}</aside>
-  </div>`;
-}
-async function ask(text) {
-  if (!text.trim() || state.busy) return;
-  state.chat.push({ role: 'user', text }); state.busy = true; render();
-  try {
-    const r = await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pregunta: text }) });
-    const j = await r.json();
-    if (!r.ok) throw new Error(j.detail || r.status);
-    state.chat.push({ role: 'bot', text: j.respuesta, props: j.propuestas });
-  } catch (e) {
-    state.chat.push({ role: 'bot', text: String(e.message || e), error: true });
-  }
-  state.busy = false; render();
+  <div class="topbar">${crumb('Buscar')}<a class="btn" href="#/explorar">Ver en el grafo</a></div>
+  <section class="card sel-card">
+    <div class="g"><span>Buscar</span><div class="askform" style="margin:0"><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Texto a buscar</label><input id="q" type="search" autocomplete="off" placeholder="Ej.: alquiler, IRPF, atención primaria" value="${esc(state.q)}"></div></div>
+    <div class="g"><span>Partido</span><div class="row">${state.data.partidos.map((x) => pill(x.nombre, x.nombre === state.sparty, 'sparty')).join('')}</div></div>
+    <div class="g"><span>Tema</span><div class="row">${state.data.temas.map((x) => pill(x.nombre, x.nombre === state.stema, 'stema')).join('')}</div></div>
+  </section>
+  <section class="card" aria-label="Resultados" style="padding:20px" id="results">${listaResultados()}</section>`;
 }
 
 /* ---------- Propuesta ---------- */
@@ -243,7 +217,7 @@ async function propuesta(id) {
   $('#view').innerHTML = '<p class="muted">Cargando propuesta…</p>';
   let d;
   try {
-    const r = await fetch('/api/propuesta/' + encodeURIComponent(id));
+    const r = await fetch('data/propuestas/' + encodeURIComponent(id) + '.json');
     if (!r.ok) throw new Error(r.status);
     d = await r.json();
   } catch (e) { $('#view').innerHTML = '<div class="err">Propuesta no encontrada.</div>'; return; }
@@ -284,13 +258,14 @@ document.addEventListener('click', (e) => {
     case 'pa': state.a = v; break;
     case 'pb': state.b = v; break;
     case 'ptab': state.ptab = v; break;
-    case 'suggest': return ask(v);
+    case 'sparty': state.sparty = same('sparty') ? null : v; break;
+    case 'stema': state.stema = same('stema') ? null : v; break;
   }
   render();
 });
-document.addEventListener('submit', (e) => {
-  if (e.target.id !== 'askform') return;
-  e.preventDefault();
-  const i = $('#q'); const t = i.value; i.value = ''; ask(t);
+document.addEventListener('input', (e) => {
+  if (e.target.id !== 'q') return;
+  state.q = e.target.value;
+  $('#results').innerHTML = listaResultados();
 });
 init();

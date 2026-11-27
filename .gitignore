@@ -11,3 +11,6 @@ wheels/
 
 
 .env
+
+# Datos exportados para la UI estática (make sitio)
+web/data/

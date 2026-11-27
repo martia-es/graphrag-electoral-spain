@@ -43,7 +43,82 @@ El esquema y el prompt vigentes están en [src/prompts.py](src/prompts.py). Cada
 ```text
 ├── docker-compose.yml       # Memgraph 3.14 (MAGE) + Memgraph Lab en Podman
 ├── docs/                    # Programas electorales en PDF
-├── grafo.html               # Visualizador web interactivo autónomo (Canvas 2D)
+├── web/                     # Herramienta web estática (Explorar, Comparar, Partidos, Buscar, Propuesta)
+├── pyproject.toml           # Dependencias del proyecto (uv)
+├── .env                     # Variables de entorno (GROQ_API_KEY)
+└── src/
+    ├── main.py              # Ingesta, chunking con Docling, embeddings e indexación
+    ├── memgraph_store.py    # Clase de abstracción de Memgraph (vectores + grafo)
+    ├── prompts.py           # Prompts y esquemas Pydantic centralizados
+    ├── extract_knowledge.py # Extracción semántica con Claude -> Nodos Tema/Propuesta y Choques
+    ├── query_graphrag.py    # Motor de consultas analíticas y comparativas GraphRAG
+    └── export_graph_html.py # Exportador de Memgraph a grafo interactivo HTML
+```
+
+---
+
+## 🛠️ Cómo ejecutar el proyecto
+
+### Generar o reanudar el grafo con progreso
+
+Con Memgraph en marcha, las dependencias instaladas y `ANTHROPIC_API_KEY` configurada, ejecuta:
+
+```bash
+make grafo
+```
+
+El comando indexa los PDF de `docs/`, procesa los fragmentos con Claude y analiza relaciones candidatas. Muestra el porcentaje por documentos indexados, fragmentos extraídos y pares de relaciones intentados. La fase de relaciones examina **hasta 30 pares por tema**, por lo que no es exhaustiva; los resultados están pendientes de revisión humana. La primera fase puede tardar en procesar un documento antes de que aumente su porcentaje.
+
+El progreso semántico se guarda en `cache/generacion-grafo-v3.progreso`. Si se interrumpe, vuelve a ejecutar `make grafo` para continuar; se volverá a indexar el material documental y se retomarán los fragmentos semánticos completados. Los fragmentos con errores quedan pendientes, y el comando sale con error si hay fallos. Las relaciones se vuelven a intentar al reanudar. El checkpoint identifica el texto principal, no detecta por sí solo cambios exclusivos en sus vecinos; usa otro archivo de estado si quieres reprocesar con contexto distinto.
+
+Para omitir la ingesta cuando los documentos ya estén indexados:
+
+```bash
+make grafo-semantico
+```
+
+Puedes elegir otro checkpoint o modificar el límite de pares, por ejemplo: `make grafo ESTADO=cache/otra-ejecucion.progreso MAX_LOTES=10`. Usar un checkpoint nuevo sobre el mismo grafo puede repetir trabajo y generar duplicados. Estos comandos no vacían Memgraph ni aíslan una versión; la reindexación y la extracción actualizan o añaden datos sobre la base existente, y la identificación de duplicados requiere revisión. Las llamadas a Anthropic tienen coste.
+
+### 1. Iniciar base de datos Memgraph y visualizador
+```bash
+podman compose up -d
+```
+- **Bolt (Base de datos)**: `bolt://localhost:7687`
+- **Memgraph Lab (Web UI)**: [http://localhost:3000](http://localhost:3000)
+
+### 2. Procesar PDFs e indexar vectores (Docling + Bge-M3)
+```bash
+python src/main.py
+```
+
+El proceso integral indexa los PDF y después ejecuta el mismo extractor semántico que el comando del paso 3, sin límite de fragmentos. No es necesario ejecutar ambos comandos consecutivamente. El resumen distingue fragmentos procesados, vacíos y fallidos; un fallo produce una salida de error. La cobertura corresponde a los fragmentos indexados, no garantiza que la conversión del PDF o el LLM hayan recuperado todas las medidas.
+
+### 3. Extraer el Grafo de Conocimiento Semántico (Anthropic)
+```bash
+python src/extract_knowledge.py --limite 10  # piloto: primeros 10 fragmentos
+python src/extract_knowledge.py             # todos los fragmentos; consume llamadas LLM
+```
+
+Configura `ANTHROPIC_API_KEY` en el entorno o en `.env`. Para reanudar la ejecución anterior sin repetir los fragmentos ya guardados: `python src/extract_knowledge.py --relaciones --estado cache/regeneracion-20261125.progreso`. Las nuevas propuestas registran el modelo utilizado; las anteriores se conservan. Este comando realiza llamadas de pago y no se inicia automáticamente al configurar la clave.
+
+La extracción incorpora como contexto los fragmentos adyacentes verificables del mismo documento. La cita principal y las citas adicionales se validan por separado contra su fragmento de origen; sus identificadores se guardan. Solo los compromisos se guardan como `Propuesta`; hechos, aspiraciones, estudios, diagnósticos y casos inciertos se guardan como `Afirmacion`. Una clasificación del modelo no equivale a revisión humana. El archivo de progreso existente no reprocesa automáticamente los fragmentos que ya completó; repetir toda la extracción con un estado nuevo puede generar duplicados. `scripts/reconciliar_duplicados.py` genera candidatos conservadores sin fusionar nodos.
+
+La extracción no borra la capa anterior. Al combinar versiones puede haber duplicados: la migración y limpieza requieren revisión. La misma cita, acción y fragmento producen el mismo identificador, pero una extracción modificada puede crear otra propuesta. Las citas no verificables se descartan. Cada llamada fallida al LLM se reintenta hasta tres veces; si persiste cualquier fallo se muestran los identificadores y el comando devuelve un error. Una ejecución completa puede suponer muchas llamadas y coste. El análisis opcional `--relaciones` es experimental: prioriza pares con conceptos y vocabulario compartidos, analiza hasta 30 pares por tema por defecto y deja las relaciones pendientes de revisión. No constituye un análisis exhaustivo. Puede ejecutarse aparte con `--solo-relaciones --tema Seguridad --max-lotes 10`.
+
+### 4. Exportar la herramienta web estática
+La UI es solo frontend: lee ficheros JSON de `web/data/`, sin API ni Memgraph en tiempo de uso. Genera los datos desde Memgraph cada vez que cambie el grafo:
+```bash
+make sitio    # python scripts/exportar_sitio_estatico.py
+make web      # sirve web/ en http://localhost:8010
+```
+
+
+## 🚀 Estructura del Proyecto
+
+```text
+├── docker-compose.yml       # Memgraph 3.14 (MAGE) + Memgraph Lab en Podman
+├── docs/                    # Programas electorales en PDF
+├── web/                     # Herramienta web estática (Explorar, Comparar, Partidos, Buscar, Propuesta)
 ├── pyproject.toml           # Dependencias del proyecto (uv)
 ├── .env                     # Variables de entorno (GROQ_API_KEY)
 └── src/
@@ -121,14 +196,14 @@ python src/query_graphrag.py "¿Qué medidas proponen en Sanidad y Salud Mental?
 
 ---
 
-### 6. UI web (Explorar, Comparar, Partidos, Preguntar, Propuesta)
+### 6. UI web estática (Explorar, Comparar, Partidos, Buscar, Propuesta)
 
 ```bash
-uv run uvicorn api:app --app-dir src --port 8010
+make sitio && make web
 # abrir http://localhost:8010
 ```
 
-API en [src/api.py](src/api.py) (`/api/graph`, `/api/propuesta/{id}`, `/api/ask`) y frontend sin dependencias en [web/](web/). El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
+Frontend sin dependencias en [web/](web/) que consume `web/data/` (generado con [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): `graph.json` y un JSON por propuesta, cargado bajo demanda). Se puede publicar en cualquier hosting estático. La búsqueda se hace en el navegador; no hay vista de preguntas al LLM. El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
 
 ## 📊 Visualización en Memgraph Lab
 
