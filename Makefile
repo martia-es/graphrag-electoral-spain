@@ -20,4 +20,4 @@ sitio:
 	@"$(PYTHON)" scripts/exportar_sitio_estatico.py
 
 web:
-	@cd web && "../$(PYTHON)" -m http.server 8010
+	@"$(PYTHON)" scripts/servir_web.py 8010

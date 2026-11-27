@@ -81,25 +81,21 @@ function explorar() {
   const maxCol = Object.fromEntries(temas.map((t) => [t.nombre, Math.max(1, ...partidos.map((p) => cuenta[p + '|' + t.nombre] || 0))]));
   const matriz = `<div class="tablewrap"><table><thead><tr><th>Partido</th>${temas.map((t) => `<th class="num">${esc(t.nombre)}</th>`).join('')}<th class="num">Total</th></tr></thead><tbody>${d.partidos.map((p) => `<tr><td><button type="button" class="tag" style="--c:${color(p.nombre)}" data-act="goparty" data-v="${esc(p.nombre)}">${esc(p.nombre)}</button></td>${temas.map((t) => {
     const n = cuenta[p.nombre + '|' + t.nombre] || 0;
-    return `<td class="num"><button type="button" class="cell${n ? '' : ' zero'}" style="background:rgba(35,131,226,${(0.04 + 0.2 * n / maxCol[t.nombre]).toFixed(2)})" data-act="cell" data-p="${esc(p.nombre)}" data-v="${esc(t.nombre)}" aria-label="${esc(p.nombre)}, ${esc(t.nombre)}: ${n} propuestas">${n}</button></td>`;
-  }).join('')}<td class="num">${p.total_propuestas}</td></tr>`).join('')}</tbody></table></div>`;
+    return `<td class="num"><button type="button" class="cell${n ? '' : ' zero'}" style="background:rgba(47,107,255,${(0.04 + 0.2 * n / maxCol[t.nombre]).toFixed(2)})" data-act="cell" data-p="${esc(p.nombre)}" data-v="${esc(t.nombre)}" aria-label="${esc(p.nombre)}, ${esc(t.nombre)}: ${n} propuestas">${n}</button></td>`;
+  }).join('')}<td class="num"><b>${p.total_propuestas}</b></td></tr>`).join('')}</tbody></table></div>`;
   const rel = temas.map((t) => { const deb = debatesEn(t.nombre), co = deb.filter(esCo).length; return { t: t.nombre, n: t.total_propuestas, co, op: deb.length - co }; });
-  const tablaRel = `<div class="tablewrap"><table><thead><tr><th>Tema</th><th class="num">Propuestas</th><th class="num">Posibles coincidencias</th><th class="num">Posibles oposiciones</th><th></th></tr></thead><tbody>${rel.map((x) => `<tr><td>${esc(x.t)}</td><td class="num">${x.n}</td><td class="num">${x.co}</td><td class="num">${x.op}</td><td class="num"><button type="button" class="btn" data-act="cmp" data-v="${esc(x.t)}">Comparar ${chev}</button></td></tr>`).join('')}</tbody></table></div>`;
+  const tablaRel = `<div class="tablewrap"><table><thead><tr><th>Tema</th><th class="num">Propuestas</th><th class="num">Posibles coincidencias</th><th class="num">Posibles oposiciones</th><th></th></tr></thead><tbody>${rel.map((x) => `<tr><td>${esc(x.t)}</td><td class="num">${x.n}</td><td class="num"><span class="tag co">${x.co}</span></td><td class="num"><span class="tag op">${x.op}</span></td><td class="num"><button type="button" class="btn" data-act="cmp" data-v="${esc(x.t)}">Comparar ${chev}</button></td></tr>`).join('')}</tbody></table></div>`;
   const conceptos = [...d.entidades].sort((a, b) => b.count - a.count).slice(0, 14);
+  const nCo = d.debates.filter(esCo).length;
+  const kpi = (t, v, s) => `<div class="card kpi"><div class="t">${t}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
   return page(`
     ${crumb('<span>Resumen</span>')}
-    <h1>Programas electorales 2026</h1>
-    <p class="lead">${state.total} propuestas de ${partidos.length} partidos, extraídas de sus programas y organizadas por tema.</p>
+    <div class="head"><h1>Programas electorales 2026</h1><p class="lead">Propuestas extraídas de los programas de ${partidos.length} partidos y organizadas por tema.</p></div>
+    <div class="kpis">${kpi('Propuestas', state.total, 'en todos los programas')}${kpi('Partidos', partidos.length, partidos.join(', '))}${kpi('Posibles coincidencias', nCo, 'entre partidos distintos')}${kpi('Posibles oposiciones', d.debates.length - nCo, 'entre partidos distintos')}</div>
     <div class="callout">${info}<span>Las propuestas y las relaciones entre partidos las genera un modelo de lenguaje a partir del texto de cada programa. Cada propuesta enlaza con su fragmento original. Las relaciones no han pasado revisión humana.</span></div>
-    <h2>Propuestas por partido y tema</h2>
-    <p class="lead">Pulsa un número para ver esas propuestas.</p>
-    ${matriz}
-    <h2>Dónde coinciden y dónde chocan</h2>
-    <p class="lead">Relaciones detectadas entre propuestas de partidos distintos, por tema.</p>
-    ${tablaRel}
-    <h2>Conceptos más frecuentes</h2>
-    <p class="lead">Pulsa un concepto para buscarlo.</p>
-    ${chips(conceptos.map((c) => c.nombre), true)}`);
+    <section class="card"><h2>Propuestas por partido y tema</h2><p class="lead">Pulsa un número para ver esas propuestas.</p>${matriz}</section>
+    <section class="card"><h2>Dónde coinciden y dónde chocan</h2><p class="lead">Relaciones detectadas entre propuestas de partidos distintos, por tema.</p>${tablaRel}</section>
+    <section class="card"><h2>Conceptos más frecuentes</h2><p class="lead" style="margin-bottom:12px">Pulsa un concepto para buscarlo.</p>${chips(conceptos.map((c) => c.nombre), true)}</section>`);
 }
 
 /* ---------- Comparar ---------- */
@@ -109,27 +105,25 @@ function comparar() {
   const pa = propsDe(t).filter((p) => p.partido === a), pb = propsDe(t).filter((p) => p.partido === b);
   const rels = debatesEn(t).filter((x) => { const s = state.byId[x.source]?.partido, g = state.byId[x.target]?.partido; return (s === a && g === b) || (s === b && g === a); });
   const nRel = state.verTodo ? rels.length : Math.min(rels.length, PAGE);
-  const relHtml = rels.length ? rels.slice(0, nRel).map((x) => {
+  const relHtml = rels.length ? `<div class="rels">${rels.slice(0, nRel).map((x) => {
     const s = state.byId[x.source], g = state.byId[x.target];
     const motivo = x.motivo_revision || x.motivo;
     return `<div class="rel"><div class="top">${tagRel(x)}${auto(x)}</div><div class="pair"><a href="${url(s.id)}"><small>${tagParty(s.partido)}</small>${esc(s.texto)}</a><a href="${url(g.id)}"><small>${tagParty(g.partido)}</small>${esc(g.texto)}</a></div>${motivo ? `<p class="why"><b>Por qué:</b> ${esc(motivo)}</p>` : ''}</div>`;
-  }).join('') : '<p class="empty">No se han detectado coincidencias ni oposiciones entre estos dos partidos en este tema.</p>';
-  const lista = (p, arr) => {
+  }).join('')}</div>` : '<div class="card"><p class="empty">No se han detectado coincidencias ni oposiciones entre estos dos partidos en este tema.</p></div>';
+  const columna = (p, arr) => {
     const n = state.verTodo ? arr.length : Math.min(arr.length, PAGE);
-    return `<div><h2 style="margin-top:0;font-size:16px">${tagParty(p)} <span class="muted" style="font-weight:400">${arr.length} propuestas</span></h2><div class="rows">${arr.length ? arr.slice(0, n).map((q) => fila(q)).join('') : '<p class="empty">Sin propuestas en este tema.</p>'}</div></div>`;
+    return `<div class="kcol"><div class="khead">${tagParty(p)} ${arr.length} propuestas</div>${arr.length ? arr.slice(0, n).map((q) => fila(q, '', false)).join('') : '<p class="empty">Sin propuestas en este tema.</p>'}</div>`;
   };
   const hayMas = rels.length > PAGE || pa.length > PAGE || pb.length > PAGE;
   return page(`
     ${crumb('<a href="#/explorar">Resumen</a>', '<span>Comparar</span>')}
-    <h1>Comparar partidos</h1>
-    <p class="lead">Elige dos partidos y un tema para ver qué proponen y cómo se relacionan.</p>
-    <dl class="props"><dt>Partido A</dt><dd>${select('a', a, names)}</dd><dt>Partido B</dt><dd>${select('b', b, names)}</dd><dt>Tema</dt><dd>${select('tema', t, state.data.temas.map((x) => x.nombre))}</dd></dl>
-    <div class="hr"></div>
-    <h2 style="margin-top:0">Coincidencias y oposiciones <span class="muted" style="font-weight:400;font-size:15px">${rels.length}</span></h2>
+    <div class="head"><h1>Comparar partidos</h1><p class="lead">Elige dos partidos y un tema para ver qué proponen y cómo se relacionan.</p></div>
+    <div class="card toolbar"><label>Partido A${select('a', a, names)}</label><label>Partido B${select('b', b, names)}</label><label>Tema${select('tema', t, state.data.temas.map((x) => x.nombre))}</label></div>
+    <div class="head"><h2>Coincidencias y oposiciones <span class="muted" style="font-weight:400">· ${rels.length}</span></h2></div>
     ${relHtml}
-    <h2>Propuestas de cada partido</h2>
-    <div class="cols">${lista(a, pa)}${lista(b, pb)}</div>
-    ${hayMas ? `<p class="more"><button type="button" class="btn" data-act="todo">${state.verTodo ? 'Mostrar menos' : 'Mostrar todo'}</button></p>` : ''}`);
+    <div class="head"><h2>Propuestas de cada partido</h2></div>
+    <div class="board">${columna(a, pa)}${columna(b, pb)}</div>
+    ${hayMas ? `<p class="more" style="margin:0"><button type="button" class="btn" data-act="todo">${state.verTodo ? 'Mostrar menos' : 'Mostrar todo'}</button></p>` : ''}`);
 }
 
 /* ---------- Partidos ---------- */
@@ -146,10 +140,9 @@ function partidos() {
   }).join('');
   return page(`
     ${crumb('<a href="#/explorar">Resumen</a>', '<span>Partidos</span>')}
-    <h1>${dot(p)} ${esc(p)}</h1>
-    <p class="lead">${new Set(props.map((x) => x.id)).size} propuestas en ${temas.length} temas. Abre un tema para ver el detalle.</p>
+    <div class="head"><h1>${dot(p)} ${esc(p)}</h1><p class="lead">${new Set(props.map((x) => x.id)).size} propuestas en ${temas.length} temas. Abre un tema para ver el detalle.</p></div>
     <div class="tabs" role="tablist" aria-label="Partidos">${state.data.partidos.map((x) => `<button type="button" class="tab" role="tab" aria-selected="${x.nombre === p}" data-act="ptab" data-v="${esc(x.nombre)}">${esc(x.nombre)}</button>`).join('')}</div>
-    ${secciones}`);
+    <section class="card" style="padding-top:8px;padding-bottom:8px">${secciones}</section>`);
 }
 
 /* ---------- Buscar ---------- */
@@ -176,12 +169,12 @@ function listaResultados() {
 function buscar() {
   return page(`
     ${crumb('<a href="#/explorar">Resumen</a>', '<span>Buscar</span>')}
-    <h1>Buscar propuestas</h1>
-    <p class="lead">Encuentra qué propone cada partido sobre un concepto concreto.</p>
-    <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Texto a buscar</label>
-    <input id="q" type="search" autocomplete="off" placeholder="Ej.: alquiler, IRPF, atención primaria" value="${esc(state.q)}">
-    <dl class="props" style="grid-template-columns:auto auto auto auto;justify-content:start"><dt>Partido</dt><dd>${select('sparty', state.sparty, state.data.partidos.map((x) => x.nombre), 'Todos')}</dd><dt>Tema</dt><dd>${select('stema', state.stema, state.data.temas.map((x) => x.nombre), 'Todos')}</dd></dl>
-    <div id="results">${listaResultados()}</div>`);
+    <div class="head"><h1>Buscar propuestas</h1><p class="lead">Encuentra qué propone cada partido sobre un concepto concreto.</p></div>
+    <div class="card toolbar" style="align-items:stretch;flex-direction:column;gap:14px">
+      <div><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Texto a buscar</label><input id="q" type="search" autocomplete="off" placeholder="Ej.: alquiler, IRPF, atención primaria" value="${esc(state.q)}"></div>
+      <div class="toolbar"><label>Partido${select('sparty', state.sparty, state.data.partidos.map((x) => x.nombre), 'Todos')}</label><label>Tema${select('stema', state.stema, state.data.temas.map((x) => x.nombre), 'Todos')}</label></div>
+    </div>
+    <section class="card" id="results">${listaResultados()}</section>`);
 }
 
 /* ---------- Propuesta ---------- */
@@ -208,14 +201,14 @@ async function propuesta(id) {
   const extra = evidencias.filter((e) => e.fragmento !== 'principal').map((e) => `<p><b>Cita del fragmento ${e.fragmento === 'anterior' ? 'anterior' : 'siguiente'}:</b> «${esc(e.cita)}»</p>`).join('');
   $('#view').innerHTML = page(`
     ${crumb('<a href="#/partidos">Partidos</a>', `<a href="#/partidos" data-act="goparty" data-v="${esc(d.partido)}">${esc(d.partido)}</a>`, '<span>Propuesta</span>')}
-    <h1 class="long">${esc(d.texto)}</h1>
-    <dl class="props"><dt>Partido</dt><dd>${tagParty(d.partido)}</dd><dt>Tema</dt><dd>${esc(d.tema)}</dd>${d.entidades.length ? `<dt>Conceptos</dt><dd>${chips(d.entidades, true)}</dd>` : ''}${fuente ? `<dt>Fuente</dt><dd>${esc(fuente)}</dd>` : ''}${campos.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+    <div class="head"><h1 class="long">${esc(d.texto)}</h1></div>
+    <section class="card"><dl class="props"><dt>Partido</dt><dd>${tagParty(d.partido)}</dd><dt>Tema</dt><dd>${esc(d.tema)}</dd>${d.entidades.length ? `<dt>Conceptos</dt><dd>${chips(d.entidades, true)}</dd>` : ''}${fuente ? `<dt>Fuente</dt><dd>${esc(fuente)}</dd>` : ''}${campos.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
     <div class="callout">${info}<span>La explicación de arriba es un resumen automático. Las palabras exactas del partido están en el texto original, más abajo.</span></div>
-    <h2>Texto original</h2>
+    <section class="card"><h2 style="margin-bottom:12px">Texto original</h2>
     ${d.cita ? `<div class="quote">«${esc(d.cita)}»</div>` : ''}${extra}
-    <div class="srcbox">${d.anterior ? `<p class="ctx">${esc(d.anterior)}</p>` : ''}${d.chunk ? `<p>${resaltar(d.chunk, d.cita)}</p>` : '<p>Sin fragmento enlazado.</p>'}${d.siguiente ? `<p class="ctx">${esc(d.siguiente)}</p>` : ''}</div>
-    ${rel ? `<h2>Relaciones con otros partidos</h2><div class="rows">${rel}</div>` : ''}
-    ${af ? `<h2>Otros partidos sobre los mismos conceptos</h2><div class="rows">${af}</div>` : ''}`);
+    <div class="srcbox">${d.anterior ? `<p class="ctx">${esc(d.anterior)}</p>` : ''}${d.chunk ? `<p>${resaltar(d.chunk, d.cita)}</p>` : '<p>Sin fragmento enlazado.</p>'}${d.siguiente ? `<p class="ctx">${esc(d.siguiente)}</p>` : ''}</div></section>
+    ${rel ? `<section class="card"><h2>Relaciones con otros partidos</h2><div class="rows">${rel}</div></section>` : ''}
+    ${af ? `<section class="card"><h2>Otros partidos sobre los mismos conceptos</h2><div class="rows">${af}</div></section>` : ''}`);
 }
 
 /* ---------- eventos ---------- */
