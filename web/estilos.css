@@ -161,3 +161,46 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 }
 @media (max-width:480px){.kpis{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---------- filas con acceso al PDF ---------- */
+.prow{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:start;padding:14px 10px;margin:0 -10px;border-bottom:1px solid var(--line);border-radius:var(--r)}
+.rows>.prow:last-child{border-bottom:0}
+.prow:hover{background:var(--head)}
+.rowlink{display:flex;flex-direction:column;gap:6px;min-width:0}
+.rowlink .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--muted)}
+.btn.sm{height:28px;padding:0 10px;font-size:12.5px;white-space:nowrap}
+h3{font-size:13.5px;font-weight:600;margin:0 0 6px}
+.lab{font-size:12.5px;font-weight:600;color:var(--muted);margin:14px 0 6px}
+
+/* comparar */
+.foldhead .resumen{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.foldhead .resumen .tag{font-weight:500}
+.cmpbody{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cmpacts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+
+/* similitud */
+.simgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.svgmap{width:100%;height:auto;display:block}
+.svgt{font:600 12px Inter,sans-serif;fill:var(--ink)}.svgt.muted{fill:var(--muted);font-weight:500;font-size:11px}
+.simtab th,.simtab td{padding:6px 4px}.cell.on{outline:2px solid var(--blue)}
+.bars{display:flex;flex-direction:column;gap:4px}
+.bar{display:grid;grid-template-columns:110px 1fr 44px;gap:10px;align-items:center;padding:5px 6px;border-radius:var(--r);text-align:left;font-size:13px}
+.bar:hover,.bar.on{background:var(--blue-bg)}
+.bt{display:block;height:8px;border-radius:999px;background:var(--hover);overflow:hidden}.bt i{display:block;height:100%;background:var(--blue);border-radius:999px}
+.bv{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+
+/* visor de PDF */
+.pdfpanel{position:fixed;top:0;right:0;bottom:0;width:min(48vw,760px);background:var(--card);border-left:1px solid var(--line);box-shadow:-8px 0 24px rgba(16,24,40,.08);display:flex;flex-direction:column;z-index:20}
+.pdfpanel[hidden]{display:none}
+.pdfhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.pdft{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.pdfcita{font-size:13px;color:var(--muted);max-height:4.6em;overflow:auto}
+.pdfnav{display:flex;align-items:center;gap:10px;font-size:13px}
+.pdfmsg{margin:0;padding:8px 10px;border-radius:var(--r);background:var(--blue-bg);font-size:13px}
+.pdfbody{flex:1;overflow:auto;padding:12px;background:var(--bg)}
+.pdfpage{position:relative;margin:0 auto;box-shadow:0 1px 4px rgba(16,24,40,.18);background:#fff}
+.pdfpage canvas{display:block}
+.hl{position:absolute;background:rgba(255,214,0,.4);mix-blend-mode:multiply;border-radius:2px;pointer-events:none}
+@media (min-width:1100px){body.pdf-open .main{margin-right:min(48vw,760px)}}
+@media (max-width:1099px){.pdfpanel{width:100vw}}
+@media (max-width:900px){.simgrid,.cmpbody{grid-template-columns:1fr}.prow{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 40px}}

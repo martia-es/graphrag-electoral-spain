@@ -196,14 +196,22 @@ python src/query_graphrag.py "¿Qué medidas proponen en Sanidad y Salud Mental?
 
 ---
 
-### 6. UI web estática (Explorar, Comparar, Partidos, Buscar, Propuesta)
+### 6. UI web estática (Tema, Comparar, Similitud, Puntos por partido, Buscar)
 
 ```bash
 make sitio && make web
 # abrir http://localhost:8010
 ```
 
-Frontend sin dependencias en [web/](web/) que consume `web/data/` (generado con [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): `graph.json` y un JSON por propuesta, cargado bajo demanda). Se puede publicar en cualquier hosting estático. La búsqueda se hace en el navegador; no hay vista de preguntas al LLM. El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
+Frontend sin dependencias propias en [web/](web/), sin backend. `make sitio` ejecuta [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): genera `web/data/` (JSON), localiza la página de cada cita con [scripts/indexar_paginas.py](scripts/indexar_paginas.py) y copia los PDF a `web/docs/` (ambos ignorados por git).
+
+- **Tema:** visión global de una temática: grafo de conceptos por partido o de relaciones entre propuestas.
+- **Comparar:** dos partidos tema a tema: conceptos comunes y exclusivos, coincidencias y oposiciones.
+- **Similitud:** TF-IDF sobre palabras y conceptos, similitud coseno, mapa MDS y desglose por temática con los términos que explican el parecido.
+- **Puntos por partido:** todas las propuestas, una a una, con "Ver en el programa": abre el PDF original en un panel lateral (PDF.js desde cdnjs, requiere conexión) en la página de la cita y con el párrafo subrayado.
+- **Buscar:** texto y conceptos, sin distinguir acentos.
+
+Las relaciones entre partidos son automáticas y sin revisión humana; hay pocas oposiciones detectadas. El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
 
 ## 📊 Visualización en Memgraph Lab
 

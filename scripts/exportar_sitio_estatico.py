@@ -17,6 +17,8 @@ from neo4j import GraphDatabase
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "src"))
 from export_graph_html import extraer_datos_grafo  # noqa: E402
+sys.path.insert(0, str(RAIZ / "scripts"))
+from indexar_paginas import localizar  # noqa: E402
 
 URI = os.getenv("MEMGRAPH_URI", "bolt://localhost:7687")
 DESTINO = RAIZ / "web" / "data"
@@ -80,9 +82,15 @@ def main():
         for e in d["entidades"]:
             por_entidad[e].append(pid)
 
+    paginas = localizar([(pid, d["source"], d["cita"]) for pid, d in detalle.items() if d["source"] and d["cita"]])
+
     if DESTINO.exists():
         shutil.rmtree(DESTINO)
     (DESTINO / "propuestas").mkdir(parents=True)
+    docs_web = RAIZ / "web" / "docs"
+    docs_web.mkdir(exist_ok=True)
+    for pdf in {d["source"] for d in detalle.values() if d["source"]}:
+        shutil.copy2(RAIZ / "docs" / pdf, docs_web / pdf)
 
     escribir(DESTINO / "graph.json", {
         "partidos": partidos, "temas": temas, "propuestas": propuestas,
@@ -97,10 +105,14 @@ def main():
                     afines.append({"id": otro, "texto": detalle[otro]["texto"], "partido": detalle[otro]["partido"]})
         escribir(DESTINO / "propuestas" / f"{pid}.json", {
             **d, "afines": afines[:MAX_AFINES], "relaciones": por_propuesta.get(pid, []),
+            "pdf": f"docs/{d['source']}" if d["source"] else None,
+            "pagina": paginas.get(pid, {}).get("pagina"),
         })
 
     tamano = sum(f.stat().st_size for f in DESTINO.rglob("*.json")) / 1e6
-    print(f"{len(detalle)} propuestas, {len(debates)} relaciones; {tamano:.1f} MB en {DESTINO}")
+    con_pagina = sum(1 for v in paginas.values() if v["pagina"])
+    print(f"{len(detalle)} propuestas, {len(debates)} relaciones; {tamano:.1f} MB en {DESTINO}; "
+          f"página localizada en {con_pagina}/{len(paginas)}")
 
 
 if __name__ == "__main__":
