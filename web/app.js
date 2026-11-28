@@ -8,7 +8,7 @@ const PAGE = 5, PASO = 30, MAX_RES = 50, MAX_REL = 90, K_CONC = 20;
 const state = {
   data: null, byId: {}, tema: null, a: null, b: null, gmodo: 'conceptos', gtipo: 'todas',
   abiertos: new Set(), ptab: null, ptema: '', pq: '', pmas: PASO,
-  simTema: '*', simA: null, simB: null, q: '', sparty: '', stema: '',
+  simTema: '*', simA: null, simB: null,
 };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,7 +33,7 @@ const nombreRel = (x) => (x.revision_asistente === 'coincidencia_parcial' ? 'Coi
 const tagRel = (x) => `<span class="tag ${esCo(x) ? 'co' : 'op'}">${nombreRel(x)}</span>`;
 const auto = (x) => (x.estado === 'pendiente_revision' ? '<span>Detectada automáticamente, sin revisión humana</span>' : '');
 const unicos = (arr) => { const v = new Set(); return arr.filter((e) => { const k = e.toLowerCase(); return v.has(k) ? false : v.add(k); }); };
-const chips = (arr, act) => `<span class="chips">${unicos(arr).map((e) => (act ? `<button type="button" class="tag plain" data-act="ent" data-v="${esc(e)}">${esc(e)}</button>` : `<span class="tag plain">${esc(e)}</span>`)).join('')}</span>`;
+const chips = (arr, act, partido) => `<span class="chips">${unicos(arr).map((e) => (act ? `<button type="button" class="tag plain" data-act="ent" data-v="${esc(e)}"${partido ? ` data-p="${esc(partido)}"` : ''} title="Ver propuestas con este concepto">${esc(e)}</button>` : `<span class="tag plain">${esc(e)}</span>`)).join('')}</span>`;
 const select = (id, valor, opciones, vacio) => `<select id="${id}" data-sel="${id}" aria-label="${esc(id)}">${vacio !== undefined ? `<option value="">${esc(vacio)}</option>` : ''}${opciones.map((o) => `<option value="${esc(o)}"${o === valor ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
 const selectKV = (id, valor, pares) => `<select id="${id}" data-sel="${id}" aria-label="${esc(id)}">${pares.map(([v, l]) => `<option value="${esc(v)}"${v === valor ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
 const nombresPartidos = () => state.data.partidos.map((p) => p.nombre);
@@ -94,9 +94,9 @@ function render() {
   });
   cancelAnimationFrame(gAnim); if (gRO) gRO.disconnect(); cerrarDetalle();
   if (r === 'propuesta') return propuesta(id);
-  const view = { tema, comparar, similitud, puntos, buscar }[r] || tema;
+  const view = { tema, comparar, similitud, puntos }[r] || tema;
   $('#view').innerHTML = view();
-  if (r === 'tema' || !{ comparar: 1, similitud: 1, puntos: 1, buscar: 1 }[r]) (state.gmodo === 'conceptos' ? montarConceptos : montarRelaciones)();
+  if (r === 'tema' || !{ comparar: 1, similitud: 1, puntos: 1 }[r]) (state.gmodo === 'conceptos' ? montarConceptos : montarRelaciones)();
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
@@ -207,7 +207,7 @@ function montarConceptos() {
   cv.addEventListener('click', (e) => {
     const n = cerca(e); sel = n && n !== sel ? n : null; dibujar();
     if (!sel) return ponerDetalle(null);
-    ponerDetalle(`<h2 style="margin-bottom:4px">${esc(sel.t.nombre)}</h2><p class="lead" style="margin-bottom:12px">${sel.t.n} propuestas en ${esc(state.tema)}. <button type="button" class="tag plain" data-act="ent" data-v="${esc(sel.t.nombre)}">Buscar en todos los temas</button></p>`
+    ponerDetalle(`<h2 style="margin-bottom:4px">${esc(sel.t.nombre)}</h2><p class="lead" style="margin-bottom:12px">${sel.t.n} propuestas en ${esc(state.tema)}.</p>`
       + sel.partes.sort((a, b) => b[1].n - a[1].n).map(([p, c]) => `<div class="fold"><div class="foldhead" style="cursor:default">${tagParty(p)}<span class="n">${c.n} propuestas</span></div><div class="foldbody">${c.ids.slice(0, 3).map((id) => fila(state.byId[id], '', false)).join('')}${c.n > 3 ? `<p class="more"><button type="button" class="btn" data-act="verpuntos" data-p="${esc(p)}" data-v="${esc(sel.t.nombre)}">Ver las ${c.n} en Puntos por partido</button></p>` : ''}</div></div>`).join(''));
   });
 }
@@ -401,7 +401,7 @@ function similitud() {
       <div class="simgrid" style="margin-top:14px">
         <div><h3>Por temática</h3><p class="lead" style="margin-bottom:8px">En qué temas se parecen más. Pulsa uno para ver el detalle.</p><div class="bars">${barras}</div></div>
         <div><h3>Por qué se parecen</h3><p class="lead" style="margin-bottom:8px">Lo que más pesa en los dos programas${sc === '*' ? '' : ' en ' + esc(sc)}.</p>
-          <p class="lab">Conceptos comunes</p>${w.conceptos.length ? chips(w.conceptos, true) : '<p class="empty" style="padding:0">Ninguno.</p>'}
+          <p class="lab">Conceptos comunes</p>${w.conceptos.length ? chips(w.conceptos) : '<p class="empty" style="padding:0">Ninguno.</p>'}
           <p class="lab">Palabras comunes</p>${chips(w.palabras)}
           <p class="lab">Más de ${esc(a)}</p>${chips(w.soloA)}<p class="lab">Más de ${esc(b)}</p>${chips(w.soloB)}</div>
       </div></section>`);
@@ -421,37 +421,6 @@ function puntos() {
     <div class="tabs" role="tablist" aria-label="Partidos">${nombresPartidos().map((x) => `<button type="button" class="tab" role="tab" aria-selected="${x === p}" data-act="ptab" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>
     <div class="card toolbar"><label>Tema${select('ptema', state.ptema, nombresTemas(), 'Todos')}</label><label style="flex:1;min-width:200px">Filtrar<input id="pq" type="search" autocomplete="off" placeholder="Palabra o concepto" value="${esc(state.pq)}" style="height:36px;font-size:14px;padding:0 12px"></label><span class="muted" style="font-size:13px;align-self:center">${lista.length} propuestas</span></div>
     <section class="card" id="plist">${lista.length ? `<div class="rows">${lista.slice(0, n).map((x) => fila(x, `<span>${esc(x.tema)}</span>`, false)).join('')}</div>${lista.length > n ? `<p class="more"><button type="button" class="btn" data-act="pmas">Mostrar ${Math.min(PASO, lista.length - n)} más</button></p>` : ''}` : '<p class="empty">No hay propuestas con estos filtros.</p>'}</section>`);
-}
-
-/* ---------- Buscar ---------- */
-function resultadosBusqueda() {
-  const tokens = norm(state.q).split(/\s+/).filter(Boolean);
-  if (!tokens.length) return { total: 0, items: [] };
-  const hits = [];
-  for (const p of state.data.propuestas) {
-    if ((state.sparty && p.partido !== state.sparty) || (state.stema && p.tema !== state.stema)) continue;
-    p._t = p._t ?? norm(p.texto); p._e = p._e ?? norm(p.entidades.join(' '));
-    if (!tokens.every((t) => p._t.includes(t) || p._e.includes(t))) continue;
-    hits.push({ p, score: tokens.reduce((a, t) => a + (p._e.includes(t) ? 2 : 0) + (p._t.includes(t) ? 1 : 0), 0) });
-  }
-  hits.sort((a, b) => b.score - a.score);
-  return { total: hits.length, items: hits.slice(0, MAX_RES).map((h) => h.p) };
-}
-function listaResultados() {
-  const { total, items } = resultadosBusqueda();
-  if (!state.q.trim()) return '<p class="empty">Escribe una o varias palabras. Se buscan en el texto de las propuestas y en sus conceptos, sin distinguir acentos.</p>';
-  if (!total) return '<p class="empty">Sin resultados. Prueba con otras palabras o quita los filtros.</p>';
-  return `<p class="muted" style="font-size:13px;margin:0">${total} resultados${total > MAX_RES ? ` (se muestran ${MAX_RES})` : ''}</p><div class="rows">${items.map((q) => fila(q, `<span>${esc(q.tema)}</span>`)).join('')}</div>`;
-}
-function buscar() {
-  return page(`
-    ${crumb('<span>Buscar</span>')}
-    ${head('Buscar propuestas', 'Encuentra qué propone cada partido sobre un concepto concreto.')}
-    <div class="card toolbar" style="align-items:stretch;flex-direction:column;gap:14px">
-      <div><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Texto a buscar</label><input id="q" type="search" autocomplete="off" placeholder="Ej.: alquiler, IRPF, atención primaria" value="${esc(state.q)}"></div>
-      <div class="toolbar"><label>Partido${select('sparty', state.sparty, nombresPartidos(), 'Todos')}</label><label>Tema${select('stema', state.stema, nombresTemas(), 'Todos')}</label></div>
-    </div>
-    <section class="card" id="results">${listaResultados()}</section>`);
 }
 
 /* ---------- Propuesta ---------- */
@@ -482,7 +451,7 @@ async function propuesta(id) {
   $('#view').innerHTML = page(`
     ${crumb('<a href="#/puntos" data-act="goparty" data-v="' + esc(d.partido) + '">Puntos por partido</a>', '<span>Propuesta</span>')}
     <div class="head"><h1 class="long">${esc(d.texto)}</h1><p><button type="button" class="btn pri" data-act="pdf" data-v="${esc(d.id)}">${icoDoc} Ver en el programa${d.pagina ? ' (pág. ' + d.pagina + ')' : ''}</button></p></div>
-    <section class="card"><dl class="props"><dt>Partido</dt><dd>${tagParty(d.partido)}</dd><dt>Tema</dt><dd>${esc(d.tema)}</dd>${d.entidades.length ? `<dt>Conceptos</dt><dd>${chips(d.entidades, true)}</dd>` : ''}${fuente ? `<dt>Fuente</dt><dd>${esc(fuente)}</dd>` : ''}${campos.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
+    <section class="card"><dl class="props"><dt>Partido</dt><dd>${tagParty(d.partido)}</dd><dt>Tema</dt><dd>${esc(d.tema)}</dd>${d.entidades.length ? `<dt>Conceptos</dt><dd>${chips(d.entidades, true, d.partido)}</dd>` : ''}${fuente ? `<dt>Fuente</dt><dd>${esc(fuente)}</dd>` : ''}${campos.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
     <div class="callout">${info}<span>La explicación de arriba es un resumen automático. Las palabras exactas del partido están en el texto original, más abajo.</span></div>
     <section class="card"><h2 style="margin-bottom:12px">Texto original</h2>
     ${d.cita ? `<div class="quote">«${esc(d.cita)}»</div>` : ''}${extra}
@@ -576,7 +545,7 @@ document.addEventListener('click', (e) => {
     case 'pdf': e.preventDefault(); abrirPdf(v); return;
     case 'goparty': state.ptab = v; state.ptema = ''; state.pq = ''; state.pmas = PASO; location.hash = '#/puntos'; if (route().r === 'puntos') render(); return;
     case 'verpuntos': state.ptab = el.dataset.p; const esTema = nombresTemas().includes(v); state.ptema = esTema ? v : ''; state.pq = esTema ? '' : v; state.pmas = PASO; location.hash = '#/puntos'; if (route().r === 'puntos') render(); return;
-    case 'ent': state.q = v; state.sparty = ''; state.stema = ''; location.hash = '#/buscar'; if (route().r === 'buscar') render(); return;
+    case 'ent': state.ptab = el.dataset.p || state.ptab; state.ptema = ''; state.pq = v; state.pmas = PASO; location.hash = '#/puntos'; if (route().r === 'puntos') render(); return;
     case 'ptab': state.ptab = v; state.pmas = PASO; break;
     case 'pmas': state.pmas += PASO; break;
     case 'toggle': state.abiertos.has(v) ? state.abiertos.delete(v) : state.abiertos.add(v); break;
@@ -595,7 +564,6 @@ document.addEventListener('change', (e) => {
   render();
 });
 document.addEventListener('input', (e) => {
-  if (e.target.id === 'q') { state.q = e.target.value; $('#results').innerHTML = listaResultados(); }
   if (e.target.id === 'pq') { state.pq = e.target.value; state.pmas = PASO; const pos = e.target.selectionStart; render(); const i = $('#pq'); if (i) { i.focus(); i.setSelectionRange(pos, pos); } }
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('#pdfpanel').hidden) cerrarPdf(); else cerrarDetalle(); } });
