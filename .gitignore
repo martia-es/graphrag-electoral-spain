@@ -12,7 +12,4 @@ wheels/
 
 .env
 
-# Datos exportados para la UI estática (make sitio)
-web/data/
-web/docs/
 cache/paginas-pdf.json

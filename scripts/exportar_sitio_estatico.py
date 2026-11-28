@@ -1,6 +1,6 @@
 """Exporta el grafo de Memgraph a ficheros JSON para la UI estática (web/).
 
-Genera web/data/graph.json y web/data/propuestas/<id>.json. Tras ejecutarlo, web/ se
+Genera web/data/graph.json y web/data/propuestas/<shard>.json (256 ficheros con varias propuestas cada uno). Tras ejecutarlo, web/ se
 puede servir con cualquier servidor de ficheros estáticos; no necesita API ni Memgraph.
 
 Uso: python scripts/exportar_sitio_estatico.py
@@ -23,6 +23,11 @@ from indexar_paginas import localizar  # noqa: E402
 URI = os.getenv("MEMGRAPH_URI", "bolt://localhost:7687")
 DESTINO = RAIZ / "web" / "data"
 MAX_AFINES = 8
+
+
+def shard(pid):
+    """Fichero que agrupa varias propuestas; debe coincidir con shardDe() en web/app.js."""
+    return f"{sum(ord(c) for c in pid) % 256:02x}"
 
 
 def escribir(ruta, datos):
@@ -96,6 +101,7 @@ def main():
         "partidos": partidos, "temas": temas, "propuestas": propuestas,
         "debates": debates, "entidades": entidades,
     })
+    por_shard = defaultdict(dict)
     for pid, d in detalle.items():
         afines, vistos = [], set()
         for e in d["entidades"]:
@@ -103,11 +109,13 @@ def main():
                 if otro not in vistos and detalle[otro]["partido"] != d["partido"]:
                     vistos.add(otro)
                     afines.append({"id": otro, "texto": detalle[otro]["texto"], "partido": detalle[otro]["partido"]})
-        escribir(DESTINO / "propuestas" / f"{pid}.json", {
+        por_shard[shard(pid)][pid] = {
             **d, "afines": afines[:MAX_AFINES], "relaciones": por_propuesta.get(pid, []),
             "pdf": f"docs/{d['source']}" if d["source"] else None,
             "pagina": paginas.get(pid, {}).get("pagina"),
-        })
+        }
+    for nombre, grupo in por_shard.items():
+        escribir(DESTINO / "propuestas" / f"{nombre}.json", grupo)
 
     tamano = sum(f.stat().st_size for f in DESTINO.rglob("*.json")) / 1e6
     con_pagina = sum(1 for v in paginas.values() if v["pagina"])

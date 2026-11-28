@@ -203,7 +203,7 @@ make sitio && make web
 # abrir http://localhost:8010
 ```
 
-Frontend sin dependencias propias en [web/](web/), sin backend. `make sitio` ejecuta [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): genera `web/data/` (JSON), localiza la página de cada cita con [scripts/indexar_paginas.py](scripts/indexar_paginas.py) y copia los PDF a `web/docs/` (ambos ignorados por git).
+Frontend sin dependencias propias en [web/](web/), sin backend. `make sitio` ejecuta [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): genera `web/data/` (JSON, la ficha de cada propuesta agrupada en 256 ficheros), localiza la página de cada cita con [scripts/indexar_paginas.py](scripts/indexar_paginas.py) y copia los PDF a `web/docs/`. Ambos directorios se versionan para poder publicar el sitio tal cual.
 
 - **Tema:** visión global de una temática: grafo de conceptos por partido o de relaciones entre propuestas.
 - **Comparar:** dos partidos tema a tema: conceptos comunes y exclusivos, coincidencias y oposiciones.
@@ -211,6 +211,16 @@ Frontend sin dependencias propias en [web/](web/), sin backend. `make sitio` eje
 - **Puntos por partido:** todas las propuestas, una a una, con "Ver en el programa": abre el PDF original en un panel lateral (PDF.js desde cdnjs, requiere conexión) en la página de la cita y con el párrafo subrayado.
 
 Las relaciones entre partidos son automáticas y sin revisión humana; hay pocas oposiciones detectadas. El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
+
+#### Publicar en GitHub Pages
+
+`web/` es un sitio estático autocontenido (rutas relativas, navegación por `#`), sin servidor ni base de datos. El workflow [.github/workflows/pages.yml](.github/workflows/pages.yml) lo publica al hacer push a `develop`:
+
+1. En GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. Si cambia el grafo: `make sitio`, commit de `web/` y push.
+3. El sitio queda en `https://<usuario>.github.io/<repositorio>/`.
+
+Peso aproximado: 50 MB de datos y 45 MB de PDF (límite de Pages: 1 GB). Los PDF son los programas de los partidos: comprueba que puedes redistribuirlos antes de publicar, o retira `web/docs/` (el visor lateral dejará de funcionar, el resto no). El visor carga PDF.js desde cdnjs, así que necesita conexión.
 
 ## 📊 Visualización en Memgraph Lab
 

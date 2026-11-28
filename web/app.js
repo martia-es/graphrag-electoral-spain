@@ -1,6 +1,7 @@
 /* UI estática de programas electorales. Datos en data/ (scripts/exportar_sitio_estatico.py), PDF en docs/. */
-const COLORS = { PP: '#2563EB', PSOE: '#DB2777', VOX: '#0D9488', Sumar: '#C2410C', Podemos: '#A16207', 'Frente Amplio': '#475569' };
-const FALLBACK = ['#0369A1', '#B45309', '#4D7C0F', '#9D174D'];
+/* Colores de partido: ninguno es naranja (reservado al acento de la interfaz) */
+const COLORS = { PP: '#2563EB', PSOE: '#BE123C', VOX: '#0D9488', Sumar: '#C026D3', Podemos: '#7C3AED', 'Frente Amplio': '#475569' };
+const FALLBACK = ['#0369A1', '#4D7C0F', '#0E7490', '#6D28D9'];
 const PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
 const PDFJS_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 const PAGE = 5, PASO = 30, MAX_RES = 50, MAX_REL = 90, K_CONC = 20;
@@ -177,11 +178,11 @@ function montarConceptos() {
       ctx.beginPath(); ctx.moveTo(n.x, n.y); ctx.lineTo(hub[p].x, hub[p].y); ctx.stroke();
     }));
     ctx.globalAlpha = 1;
-    hubs.forEach((h) => { ctx.beginPath(); ctx.arc(h.x, h.y, h.r, 0, 7); ctx.fillStyle = color(h.partido); ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = v('--card'); ctx.stroke(); ctx.fillStyle = v('--ink'); ctx.font = '600 12px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(h.partido, h.x, h.y + h.r + 16); });
+    hubs.forEach((h) => { ctx.beginPath(); ctx.arc(h.x, h.y, h.r, 0, 7); ctx.fillStyle = color(h.partido); ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = v('--bg'); ctx.stroke(); ctx.fillStyle = v('--ink'); ctx.font = '600 12px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(h.partido, h.x, h.y + h.r + 16); });
     ctx.font = '11px Inter, sans-serif';
     nodos.forEach((n) => {
       const on = !sel || sel === n; ctx.globalAlpha = on ? 1 : 0.2;
-      ctx.beginPath(); ctx.arc(n.x, n.y, n.r + (n === hov ? 2 : 0), 0, 7); ctx.fillStyle = v('--card'); ctx.fill();
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r + (n === hov ? 2 : 0), 0, 7); ctx.fillStyle = v('--bg'); ctx.fill();
       ctx.lineWidth = n === sel ? 3 : 2; ctx.strokeStyle = color(n.dom); ctx.stroke();
       ctx.fillStyle = v('--ink'); ctx.textAlign = 'center'; ctx.fillText(n.t.nombre.length > 22 ? n.t.nombre.slice(0, 21) + '…' : n.t.nombre, n.x, n.y - n.r - 5);
     });
@@ -240,14 +241,14 @@ function montarRelaciones() {
       const on = !sel || l.a === sel || l.b === sel;
       ctx.globalAlpha = on ? 1 : 0.08; ctx.beginPath(); ctx.moveTo(l.a.x, l.a.y); ctx.lineTo(l.b.x, l.b.y);
       if (l.k === 'own') { ctx.strokeStyle = v('--line'); ctx.lineWidth = 1; ctx.setLineDash([]); }
-      else { ctx.globalAlpha = on ? (sel ? 1 : 0.55) : 0.06; ctx.strokeStyle = l.k === 'co' ? '#16A34A' : '#EA580C'; ctx.lineWidth = on && sel ? 2.5 : 1.4; ctx.setLineDash(l.k === 'op' ? [5, 4] : []); }
+      else { ctx.globalAlpha = on ? (sel ? 1 : 0.55) : 0.06; ctx.strokeStyle = l.k === 'co' ? v('--co') : v('--op'); ctx.lineWidth = on && sel ? 2.5 : 1.4; ctx.setLineDash(l.k === 'op' ? [5, 4] : []); }
       ctx.stroke();
     });
     ctx.setLineDash([]);
     arr.forEach((n) => {
       ctx.globalAlpha = vivo(n) ? 1 : 0.25; ctx.beginPath(); ctx.arc(n.x, n.y, n === sel ? 8 : n.r + (n === hov ? 2 : 0), 0, 7);
       ctx.fillStyle = color(n.partido); ctx.fill();
-      if (n.hub || n === sel) { ctx.lineWidth = 3; ctx.strokeStyle = v('--card'); ctx.stroke(); }
+      if (n.hub || n === sel) { ctx.lineWidth = 3; ctx.strokeStyle = v('--bg'); ctx.stroke(); }
       if (n.hub) { ctx.fillStyle = v('--ink'); ctx.font = '600 12px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(n.partido, n.x, n.y + n.r + 16); }
     });
     ctx.globalAlpha = 1;
@@ -380,9 +381,9 @@ function similitud() {
   const { simA: a, simB: b } = state;
   const pos = mds(P, S.sim), VW = 560, VH = 340, m = 60;
   const xy = (i) => [m + pos[i][0] * (VW - 2 * m), m + pos[i][1] * (VH - 2 * m)];
-  const lineas = pares.slice(0, 5).map(([x, y, s]) => { const [x1, y1] = xy(P.indexOf(x)), [x2, y2] = xy(P.indexOf(y)); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--blue)" stroke-opacity="${(0.15 + 0.6 * s).toFixed(2)}" stroke-width="${(1 + 4 * s).toFixed(1)}"/><text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 4}" text-anchor="middle" class="svgt muted">${pct(s)}%</text>`; }).join('');
-  const puntos = P.map((p, i) => { const [x, y] = xy(i); return `<g><circle cx="${x}" cy="${y}" r="${8 + 10 * Math.sqrt(S.n[p] / Math.max(...Object.values(S.n)))}" fill="${color(p)}" stroke="var(--card)" stroke-width="3"/><text x="${x}" y="${y + 34}" text-anchor="middle" class="svgt">${esc(p)}</text></g>`; }).join('');
-  const matriz = `<div class="tablewrap"><table class="simtab"><thead><tr><th></th>${P.map((p) => `<th class="num">${esc(p)}</th>`).join('')}</tr></thead><tbody>${P.map((x) => `<tr><td>${tagParty(x)}</td>${P.map((y) => x === y ? '<td class="num muted">—</td>' : `<td class="num"><button type="button" class="cell${(x === a && y === b) || (x === b && y === a) ? ' on' : ''}" style="background:rgba(47,107,255,${(0.05 + 0.5 * S.sim[x][y]).toFixed(2)})" data-act="par" data-p="${esc(x)}" data-v="${esc(y)}">${pct(S.sim[x][y])}%</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const lineas = pares.slice(0, 5).map(([x, y, s]) => { const [x1, y1] = xy(P.indexOf(x)), [x2, y2] = xy(P.indexOf(y)); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--accent)" stroke-opacity="${(0.15 + 0.6 * s).toFixed(2)}" stroke-width="${(1 + 4 * s).toFixed(1)}"/><text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 4}" text-anchor="middle" class="svgt muted">${pct(s)}%</text>`; }).join('');
+  const puntos = P.map((p, i) => { const [x, y] = xy(i); return `<g><circle cx="${x}" cy="${y}" r="${8 + 10 * Math.sqrt(S.n[p] / Math.max(...Object.values(S.n)))}" fill="${color(p)}" stroke="var(--bg)" stroke-width="3"/><text x="${x}" y="${y + 34}" text-anchor="middle" class="svgt">${esc(p)}</text></g>`; }).join('');
+  const matriz = `<div class="tablewrap"><table class="simtab"><thead><tr><th></th>${P.map((p) => `<th class="num">${esc(p)}</th>`).join('')}</tr></thead><tbody>${P.map((x) => `<tr><td>${tagParty(x)}</td>${P.map((y) => x === y ? '<td class="num muted">—</td>' : `<td class="num"><button type="button" class="cell${(x === a && y === b) || (x === b && y === a) ? ' on' : ''}" style="background:rgba(217,72,15,${(0.05 + 0.5 * S.sim[x][y]).toFixed(2)})" data-act="par" data-p="${esc(x)}" data-v="${esc(y)}">${pct(S.sim[x][y])}%</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const temas = nombresTemas(), sims = temas.map((t) => ({ t, s: similitud_scope(t).sim[a][b] }));
   const maxS = Math.max(...sims.map((x) => x.s), 0.01);
   const barras = sims.slice().sort((x, y) => y.s - x.s).map((x) => `<button type="button" class="bar${state.simTema === x.t ? ' on' : ''}" data-act="simtema" data-v="${esc(x.t)}"><span class="bl">${esc(x.t)}</span><span class="bt"><i style="width:${(100 * x.s / maxS).toFixed(0)}%"></i></span><span class="bv">${pct(x.s)}%</span></button>`).join('');
@@ -428,12 +429,16 @@ function resaltar(texto, cita) {
   if (i < 0) return esc(texto);
   return esc(texto.slice(0, i)) + '<mark>' + esc(cita) + '</mark>' + esc(texto.slice(i + cita.length));
 }
-const detalles = {};
+const detalles = {}, shards = {};
+const shardDe = (id) => ([...id].reduce((a, c) => a + c.charCodeAt(0), 0) % 256).toString(16).padStart(2, '0');
 async function detalle(id) {
-  if (detalles[id]) return detalles[id];
-  const r = await fetch('data/propuestas/' + encodeURIComponent(id) + '.json');
-  if (!r.ok) throw new Error(r.status);
-  return (detalles[id] = await r.json());
+  const k = shardDe(id);
+  if (!shards[k]) {
+    shards[k] = fetch('data/propuestas/' + k + '.json').then((r) => { if (!r.ok) { delete shards[k]; throw new Error(r.status); } return r.json(); });
+  }
+  const d = (await shards[k])[id];
+  if (!d) throw new Error('Propuesta no encontrada');
+  return d;
 }
 async function propuesta(id) {
   $('#view').innerHTML = page('<p class="muted">Cargando propuesta…</p>');
