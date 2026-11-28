@@ -130,6 +130,14 @@ a.row:hover{background:var(--head)}
 .kcol .row:last-child{margin-bottom:0}
 .kcol a.row:hover{background:var(--card);border-color:var(--blue)}
 
+/* grafo */
+.gwrap{background:var(--head)}
+.gwrap canvas{display:block;width:100%}
+.glegend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.glegend span{display:inline-flex;align-items:center;gap:8px}
+.ln{display:inline-block;width:22px;height:0;border-top:2px solid}
+.ln.co{border-color:#16A34A}.ln.op{border-color:#EA580C;border-top-style:dashed}.ln.own{border-color:var(--line);border-top-width:1px}
+
 /* fuente */
 .quote{border-left:3px solid var(--blue);padding:2px 0 2px 14px;margin:0 0 12px;font-size:15.5px}
 .srcbox{background:var(--head);border-radius:12px;padding:16px 18px;font-size:14px}
