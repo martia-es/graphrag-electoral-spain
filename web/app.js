@@ -77,7 +77,6 @@ async function init() {
   state.a = names.includes('PP') ? 'PP' : names[0];
   state.b = names.includes('PSOE') ? 'PSOE' : names[1];
   state.ptab = state.a;
-  $('#side-parties').innerHTML = d.partidos.map((p) => `<button type="button" class="sideparty" data-act="goparty" data-v="${esc(p.nombre)}">${dot(p.nombre)}${esc(p.nombre)}<span class="n">${p.total_propuestas}</span></button>`).join('');
   render();
 }
 
