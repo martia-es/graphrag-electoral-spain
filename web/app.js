@@ -176,7 +176,7 @@ function datosConceptos(v) {
   }
   const maxE = Math.max(...nodos.flatMap((n) => n.ps.map(([, c]) => c.n)));
   const elements = [
-    ...parties.map((p) => ({ data: { id: 'P:' + p, tipo: 'hub', partido: p, label: p, color: color(p) }, position: hub[p] })),
+    ...parties.map((p) => ({ data: { id: 'P:' + p, tipo: 'hub', partido: p, label: labelParty(p), color: color(p) }, position: hub[p] })),
     ...nodos.map((n) => ({ data: { id: 'C:' + n.k, tipo: 'concepto', label: n.t.nombre.length > 26 ? n.t.nombre.slice(0, 25) + '…' : n.t.nombre, n: n.t.n, color: color(n.dom) }, position: { x: n.x, y: n.y } })),
     ...nodos.flatMap((n) => n.ps.map(([p, c]) => ({ data: { id: `E:${p}:${n.k}`, source: 'P:' + p, target: 'C:' + n.k, w: c.n, color: color(p) } }))),
   ];
@@ -194,7 +194,7 @@ function datosRelaciones(v) {
   const parties = [...new Set(rels.flatMap((x) => [state.byId[x.source].partido, state.byId[x.target].partido]))];
   const cx = VW / 2, cyy = VH / 2, R = 340, hub = {};
   const nodes = new Map(), links = [];
-  parties.forEach((p, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / parties.length; hub[p] = { id: 'P:' + p, hub: true, partido: p, x: cx + R * Math.cos(a), y: cyy + R * Math.sin(a) }; nodes.set('P:' + p, hub[p]); });
+  parties.forEach((p, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / parties.length; hub[p] = { id: 'P:' + p, hub: true, partido: p, label: labelParty(p), x: cx + R * Math.cos(a), y: cyy + R * Math.sin(a) }; nodes.set('P:' + p, hub[p]); });
   const prop = (id) => {
     if (!nodes.has(id)) { const q = state.byId[id], h = hub[q.partido]; nodes.set(id, { id, partido: q.partido, texto: q.texto, x: h.x + (Math.random() - 0.5) * 70, y: h.y + (Math.random() - 0.5) * 70, vx: 0, vy: 0 }); links.push({ a: nodes.get(id), b: h, k: 'own' }); }
     return nodes.get(id);
@@ -217,7 +217,7 @@ function datosRelaciones(v) {
     props.forEach((n) => { n.vx *= 0.82; n.vy *= 0.82; n.x += n.vx; n.y += n.vy; });
   }
   const elements = [
-    ...[...nodes.values()].map((n) => (n.hub ? { data: { id: n.id, tipo: 'hub', partido: n.partido, label: n.partido, color: color(n.partido) }, position: { x: n.x, y: n.y } }
+    ...[...nodes.values()].map((n) => (n.hub ? { data: { id: n.id, tipo: 'hub', partido: n.partido, label: labelParty(n.partido), color: color(n.partido) }, position: { x: n.x, y: n.y } }
       : { data: { id: n.id, tipo: 'prop', partido: n.partido, texto: n.texto, label: '', color: color(n.partido) }, position: { x: n.x, y: n.y } })),
     ...links.map((l, i) => ({ data: { id: 'L' + i, source: l.a.id, target: l.b.id, rel: l.rel || null }, classes: l.k })),
   ];
@@ -228,7 +228,7 @@ function datosRelaciones(v) {
     { selector: 'edge.co', style: { width: 2, 'line-color': v('--co'), opacity: 0.75 } },
     { selector: 'edge.op', style: { width: 2, 'line-color': v('--op'), 'line-style': 'dashed', opacity: 0.85 } },
   ];
-  return { elements, estilos, info: null, tooltip: (d) => (d.tipo === 'hub' ? d.partido : (d.texto || '').slice(0, 170) + ((d.texto || '').length > 170 ? '…' : '')) };
+  return { elements, estilos, info: null, tooltip: (d) => (d.tipo === 'hub' ? labelParty(d.partido) : (d.texto || '').slice(0, 170) + ((d.texto || '').length > 170 ? '…' : '')) };
 }
 
 /* ---------- detalle al pulsar un nodo ---------- */
@@ -238,7 +238,7 @@ function detalleConcepto(t) {
 }
 function detalleNodo(n) {
   const d = n.data();
-  if (d.tipo === 'hub') return `<div class="meta">${tagParty(d.partido)}</div><p style="margin:8px 0 0">${esc(d.partido)}: ${n.connectedEdges('.own').length} propuestas en este grafo. <button type="button" class="tag plain" data-act="goparty" data-v="${esc(d.partido)}">Ver todas sus propuestas</button></p>`;
+  if (d.tipo === 'hub') return `<div class="meta">${tagParty(d.partido)}</div><p style="margin:8px 0 0">${esc(labelParty(d.partido))}: ${n.connectedEdges('.own').length} propuestas en este grafo. <button type="button" class="tag plain" data-act="goparty" data-v="${esc(d.partido)}">Ver todas sus propuestas</button></p>`;
   const rels = n.connectedEdges('.co, .op').map((e) => { const o = e.source().id() === n.id() ? e.target() : e.source(); const x = e.data('rel'); return `<a class="row" href="${url(o.id())}"><span class="meta">${tagRel(x)}${tagParty(o.data('partido'))}</span><span class="x">${esc(o.data('texto'))}</span></a>`; }).join('');
   return `<div class="meta">${tagParty(d.partido)}</div><p style="margin:8px 0">${esc(d.texto)}</p><a class="btn" href="${url(d.id)}">Abrir propuesta ${chev}</a> <button type="button" class="btn" data-act="pdf" data-v="${esc(d.id)}">${icoDoc} Ver en el programa</button>${rels ? `<h3 style="margin-top:20px">Relaciones</h3><div class="rows">${rels}</div>` : ''}`;
 }
