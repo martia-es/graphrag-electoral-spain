@@ -163,8 +163,15 @@ a.row:hover{background:var(--head)}
 .why{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
 
 /* grafo */
-.gwrap{background:var(--head)}
-.gwrap canvas{display:block;width:100%}
+.gwrap{background:var(--head);position:relative}
+#cy{width:100%;height:min(78vh,780px);min-height:480px}
+.gtools{position:absolute;top:12px;right:12px;display:flex;flex-direction:column;gap:6px}
+.gtools .btn{background:var(--bg);width:36px;padding:0;justify-content:center}.gtools .btn:last-child{width:auto;padding:0 10px}
+.cytip{position:absolute;z-index:5;max-width:320px;padding:8px 12px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.45;pointer-events:none}
+.cytip[hidden]{display:none}
+.rng{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);height:36px}
+.rng input{accent-color:var(--accent);width:120px}.rng output{min-width:30px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.gp[aria-pressed=false]{opacity:.4;text-decoration:line-through}
 .glegend{display:flex;flex-wrap:wrap;gap:8px 24px;padding:12px 20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 .glegend span{display:inline-flex;align-items:center;gap:8px}
 .ln{display:inline-block;width:22px;height:0;border-top:2px solid}

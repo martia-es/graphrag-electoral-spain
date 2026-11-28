@@ -205,10 +205,10 @@ make sitio && make web
 
 Frontend sin dependencias propias en [web/](web/), sin backend. `make sitio` ejecuta [scripts/exportar_sitio_estatico.py](scripts/exportar_sitio_estatico.py): genera `web/data/` (JSON, la ficha de cada propuesta agrupada en 256 ficheros), localiza la página de cada cita con [scripts/indexar_paginas.py](scripts/indexar_paginas.py) y copia los PDF a `web/docs/`. Ambos directorios se versionan para poder publicar el sitio tal cual.
 
-- **Tema:** visión global de una temática: grafo de conceptos por partido o de relaciones entre propuestas.
+- **Tema:** visión global de una temática con [Cytoscape.js](https://js.cytoscape.org/) (zoom con rueda, desplazamiento, nodos arrastrables, resaltado del vecindario, tooltips, buscador y filtro por partido): grafo de conceptos por partido o de relaciones entre propuestas, con control de cuántos nodos mostrar.
 - **Comparar:** dos partidos tema a tema: conceptos comunes y exclusivos, coincidencias y oposiciones.
 - **Similitud:** TF-IDF sobre palabras y conceptos, similitud coseno, mapa MDS y desglose por temática con los términos que explican el parecido.
-- **Puntos por partido:** todas las propuestas, una a una, con "Ver en el programa": abre el PDF original en un panel lateral (PDF.js desde cdnjs, requiere conexión) en la página de la cita y con el párrafo subrayado.
+- **Puntos por partido:** todas las propuestas, una a una, con "Ver en el programa": abre el PDF original en un panel lateral (PDF.js) en la página de la cita y con el párrafo subrayado.
 
 Las relaciones entre partidos son automáticas y sin revisión humana; hay pocas oposiciones detectadas. El puerto 8000 lo ocupa `gvproxy` (podman) en esta máquina.
 
@@ -220,7 +220,7 @@ Las relaciones entre partidos son automáticas y sin revisión humana; hay pocas
 2. Si cambia el grafo: `make sitio`, commit de `web/` y push.
 3. El sitio queda en `https://<usuario>.github.io/<repositorio>/`.
 
-Peso aproximado: 50 MB de datos y 45 MB de PDF (límite de Pages: 1 GB). Los PDF son los programas de los partidos: comprueba que puedes redistribuirlos antes de publicar, o retira `web/docs/` (el visor lateral dejará de funcionar, el resto no). El visor carga PDF.js desde cdnjs, así que necesita conexión.
+Peso aproximado: 50 MB de datos y 45 MB de PDF (límite de Pages: 1 GB). Los PDF son los programas de los partidos: comprueba que puedes redistribuirlos antes de publicar, o retira `web/docs/` (el visor lateral dejará de funcionar, el resto no). El grafo (Cytoscape.js) y el visor (PDF.js) se cargan desde cdnjs, así que la web necesita conexión.
 
 ## 📊 Visualización en Memgraph Lab
 
