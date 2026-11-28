@@ -6,7 +6,7 @@
 <title>Programas electorales</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=7">
+<link rel="stylesheet" href="estilos.css?v=10">
 </head>
 <body>
 <div class="app">
@@ -27,6 +27,10 @@
   <main class="main" id="view" aria-live="polite"><div class="page"><p class="muted">Cargando datos…</p></div></main>
 
 </div>
+<aside id="detpanel" class="detpanel" hidden aria-label="Detalle">
+  <div class="pdfhead"><div class="pdft"><b>Detalle</b><button type="button" id="detclose" class="btn sm" aria-label="Cerrar el detalle">Cerrar</button></div></div>
+  <div id="detbody" class="detbody"></div>
+</aside>
 <aside id="pdfpanel" class="pdfpanel" hidden aria-label="Programa original">
   <div class="pdfhead"><div class="pdft"><b id="pdftitle"></b><button type="button" id="pdfclose" class="btn sm" aria-label="Cerrar el visor">Cerrar</button></div>
     <div id="pdfcita" class="pdfcita"></div>
@@ -34,6 +38,6 @@
     <p id="pdfmsg" class="pdfmsg" hidden></p></div>
   <div id="pdfbody" class="pdfbody"><div id="pdfpages"></div></div>
 </aside>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

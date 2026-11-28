@@ -92,7 +92,7 @@ function render() {
     a.classList.toggle('on', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
-  cancelAnimationFrame(gAnim);
+  cancelAnimationFrame(gAnim); if (gRO) gRO.disconnect(); cerrarDetalle();
   if (r === 'propuesta') return propuesta(id);
   const view = { tema, comparar, similitud, puntos, buscar }[r] || tema;
   $('#view').innerHTML = view();
@@ -118,7 +118,7 @@ function tema() {
     <p class="lead" style="margin:0">${ayuda}</p>
     <section class="card" style="padding:0;overflow:hidden"><div class="gwrap"><canvas id="gc" role="img" aria-label="Grafo del tema ${esc(state.tema)}"></canvas></div>
       <div class="glegend">${rel ? '<span><i class="ln co"></i>Posible coincidencia</span><span><i class="ln op"></i>Posible oposición</span><span><i class="ln own"></i>Propuesta del partido</span>' : '<span><i class="ln own" style="border-top-width:3px"></i>Más propuestas = línea más gruesa</span><span>Pulsa un concepto para ver sus propuestas</span>'}</div></section>
-    <section class="card" id="gdet"><p class="empty">Pulsa un punto del grafo para ver el detalle.</p></section>`);
+    `);
 }
 const relsGrafo = () => debatesEn(state.tema).filter((x) => state.gtipo === 'todas' || (state.gtipo === 'co') === esCo(x));
 
@@ -129,12 +129,29 @@ function preparar(cv, alto) {
   const css = getComputedStyle(document.documentElement);
   return { W, H, ctx, v: (k) => css.getPropertyValue(k).trim() };
 }
-function ponerDetalle(html) { $('#gdet').innerHTML = html; }
+let gRO = null;
+/* mantiene el grafo ajustado cuando el contenedor cambia de ancho (p. ej. al abrir el panel de detalle) */
+function observar(cv, H, getW, aplicar, dibujar) {
+  if (gRO) gRO.disconnect();
+  const dpr = window.devicePixelRatio || 1;
+  gRO = new ResizeObserver(() => {
+    const nW = cv.parentElement.clientWidth;
+    if (!nW || Math.abs(nW - getW()) < 2) return;
+    aplicar(nW); cv.width = nW * dpr; cv.height = H * dpr; cv.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0); dibujar();
+  });
+  gRO.observe(cv.parentElement);
+}
+function cerrarDetalle() { document.body.classList.remove('det-open'); $('#detpanel').hidden = true; }
+function ponerDetalle(html) {
+  if (!html) return cerrarDetalle();
+  $('#detbody').innerHTML = html; $('#detbody').scrollTop = 0;
+  $('#detpanel').hidden = false; document.body.classList.add('det-open');
+}
 
 /* --- vista de conceptos --- */
 function montarConceptos() {
   const cv = $('#gc'); if (!cv) return;
-  const { W, H, ctx, v } = preparar(cv, Math.min(680, Math.max(460, $('#gc').clientWidth * 0.66)));
+  let { W, H, ctx, v } = preparar(cv, Math.min(680, Math.max(460, $('#gc').clientWidth * 0.66)));
   const porPartido = conceptos(state.tema);
   const parties = nombresPartidos().filter((p) => porPartido[p].size);
   const total = new Map();
@@ -184,11 +201,12 @@ function montarConceptos() {
   };
   const bucle = () => { for (let k = 0; k < 3 && it < 260; k++) paso(); dibujar(); if (it < 260) gAnim = requestAnimationFrame(bucle); };
   bucle();
+  observar(cv, H, () => W, (nW) => { const k = nW / W; W = nW; hubs.forEach((h) => { h.x *= k; }); nodos.forEach((n) => { n.x *= k; n.gx *= k; }); }, dibujar);
   const cerca = (e) => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, bd = 400; nodos.forEach((n) => { const d = (n.x - x) ** 2 + (n.y - y) ** 2; if (d < Math.max(bd, 0) && d < (n.r + 8) ** 2 + 100) { bd = d; best = n; } }); return best; };
   cv.addEventListener('mousemove', (e) => { const n = cerca(e); if (n !== hov) { hov = n; cv.style.cursor = n ? 'pointer' : 'default'; dibujar(); } });
   cv.addEventListener('click', (e) => {
     const n = cerca(e); sel = n && n !== sel ? n : null; dibujar();
-    if (!sel) return ponerDetalle('<p class="empty">Pulsa un punto del grafo para ver el detalle.</p>');
+    if (!sel) return ponerDetalle(null);
     ponerDetalle(`<h2 style="margin-bottom:4px">${esc(sel.t.nombre)}</h2><p class="lead" style="margin-bottom:12px">${sel.t.n} propuestas en ${esc(state.tema)}. <button type="button" class="tag plain" data-act="ent" data-v="${esc(sel.t.nombre)}">Buscar en todos los temas</button></p>`
       + sel.partes.sort((a, b) => b[1].n - a[1].n).map(([p, c]) => `<div class="fold"><div class="foldhead" style="cursor:default">${tagParty(p)}<span class="n">${c.n} propuestas</span></div><div class="foldbody">${c.ids.slice(0, 3).map((id) => fila(state.byId[id], '', false)).join('')}${c.n > 3 ? `<p class="more"><button type="button" class="btn" data-act="verpuntos" data-p="${esc(p)}" data-v="${esc(sel.t.nombre)}">Ver las ${c.n} en Puntos por partido</button></p>` : ''}</div></div>`).join(''));
   });
@@ -197,7 +215,7 @@ function montarConceptos() {
 /* --- vista de relaciones entre propuestas --- */
 function montarRelaciones() {
   const cv = $('#gc'); if (!cv) return;
-  const { W, H, ctx, v } = preparar(cv);
+  let { W, H, ctx, v } = preparar(cv);
   const rels = relsGrafo().slice(0, MAX_REL);
   const nodes = new Map(), links = [];
   if (!rels.length) { ctx.fillStyle = v('--muted'); ctx.font = '14px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.fillText('No hay relaciones de este tipo en este tema.', W / 2, H / 2); return; }
@@ -253,11 +271,12 @@ function montarRelaciones() {
   };
   const bucle = () => { for (let k = 0; k < 3 && it < 300; k++) paso(); dibujar(); if (it < 300) gAnim = requestAnimationFrame(bucle); };
   bucle();
+  observar(cv, H, () => W, (nW) => { const k = nW / W; W = nW; arr.forEach((n) => { n.x *= k; }); }, dibujar);
   const cerca = (e) => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, bd = 144; arr.forEach((n) => { const d = (n.x - x) ** 2 + (n.y - y) ** 2; if (d < bd) { bd = d; best = n; } }); return best; };
   cv.addEventListener('mousemove', (e) => { const n = cerca(e); if (n !== hov) { hov = n; cv.style.cursor = n ? 'pointer' : 'default'; dibujar(); } });
   cv.addEventListener('click', (e) => {
     const n = cerca(e); sel = n && n !== sel ? n : null; dibujar();
-    ponerDetalle(!sel ? '<p class="empty">Pulsa un punto del grafo para ver el detalle.</p>'
+    ponerDetalle(!sel ? null
       : sel.hub ? `<div class="meta">${tagParty(sel.partido)}</div><p style="margin:8px 0 0">${esc(sel.partido)}: ${links.filter((l) => l.k === 'own' && l.b === sel).length} propuestas en este grafo. <button type="button" class="tag plain" data-act="goparty" data-v="${esc(sel.partido)}">Ver todas sus propuestas</button></p>`
         : `<div class="meta">${tagParty(sel.partido)}</div><p style="margin:8px 0">${esc(sel.texto)}</p><a class="btn" href="${url(sel.id)}">Abrir propuesta ${chev}</a> <button type="button" class="btn" data-act="pdf" data-v="${esc(sel.id)}">${icoDoc} Ver en el programa</button>
          <div class="rows" style="margin-top:12px">${links.filter((l) => l.k !== 'own' && (l.a === sel || l.b === sel)).map((l) => { const o = l.a === sel ? l.b : l.a; return `<a class="row" href="${url(o.id)}"><span class="meta">${tagRel(l.rel)}${tagParty(o.partido)}</span><span class="x">${esc(o.texto)}</span></a>`; }).join('')}</div>`);
@@ -579,7 +598,8 @@ document.addEventListener('input', (e) => {
   if (e.target.id === 'q') { state.q = e.target.value; $('#results').innerHTML = listaResultados(); }
   if (e.target.id === 'pq') { state.pq = e.target.value; state.pmas = PASO; const pos = e.target.selectionStart; render(); const i = $('#pq'); if (i) { i.focus(); i.setSelectionRange(pos, pos); } }
 });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrarPdf(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('#pdfpanel').hidden) cerrarPdf(); else cerrarDetalle(); } });
+$('#detclose').addEventListener('click', cerrarDetalle);
 $('#pdfclose').addEventListener('click', cerrarPdf);
 $('#pdfprev').addEventListener('click', () => visor.doc && irPagina(visor.pag - 1));
 $('#pdfnext').addEventListener('click', () => visor.doc && irPagina(visor.pag + 1));
