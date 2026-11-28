@@ -1,5 +1,6 @@
 /* UI estática de programas electorales. Datos en data/ (scripts/exportar_sitio_estatico.py), PDF en docs/. */
 /* Colores de partido: ninguno es naranja (reservado al acento de la interfaz) */
+const PARTY_LABELS = { Sumar: 'Por un Mundo Más Justo (M+J)' };
 const COLORS = { PP: '#2563EB', PSOE: '#BE123C', VOX: '#0D9488', Sumar: '#C026D3', Podemos: '#7C3AED', 'Frente Amplio': '#475569' };
 const FALLBACK = ['#0369A1', '#4D7C0F', '#0E7490', '#6D28D9'];
 const PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
@@ -15,7 +16,8 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const color = (p) => COLORS[p] || FALLBACK[[...p].reduce((a, c) => a + c.charCodeAt(0), 0) % FALLBACK.length];
 const dot = (p) => `<span class="dot" style="background:${color(p)}"></span>`;
-const tagParty = (p) => `<span class="tag" style="--c:${color(p)}">${esc(p)}</span>`;
+const labelParty = (p) => PARTY_LABELS[p] || p;
+const tagParty = (p) => `<span class="tag" style="--c:${color(p)}">${esc(labelParty(p))}</span>`;
 const url = (id) => '#/propuesta/' + encodeURIComponent(id);
 const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const chev = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
@@ -38,6 +40,7 @@ const chips = (arr, act, partido) => `<span class="chips">${unicos(arr).map((e) 
 const select = (id, valor, opciones, vacio) => `<select id="${id}" data-sel="${id}" aria-label="${esc(id)}">${vacio !== undefined ? `<option value="">${esc(vacio)}</option>` : ''}${opciones.map((o) => `<option value="${esc(o)}"${o === valor ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
 const selectKV = (id, valor, pares) => `<select id="${id}" data-sel="${id}" aria-label="${esc(id)}">${pares.map(([v, l]) => `<option value="${esc(v)}"${v === valor ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
 const nombresPartidos = () => state.data.partidos.map((p) => p.nombre);
+const opcionesPartidos = () => nombresPartidos().map((p) => [p, labelParty(p)]);
 const nombresTemas = () => state.data.temas.map((t) => t.nombre);
 
 /* conceptos por partido y tema: Map(clave -> {n, nombre, ids}) */
@@ -137,7 +140,7 @@ function tema() {
     <div class="card toolbar"><label>Tema${select('tema', state.tema, nombresTemas())}</label><label>Vista${selectKV('gmodo', state.gmodo, modos)}</label>
       ${rel ? `<label>Relaciones${selectKV('gtipo', state.gtipo, tipos)}</label><label>Máximo${rango('gRel', 30, 400, 10, state.gRel)}</label>` : `<label>Conceptos mostrados${rango('gK', 10, 100, 5, state.gK)}</label>`}
       <label style="flex:1;min-width:160px">Buscar en el grafo<input id="gsearch" type="search" autocomplete="off" placeholder="Concepto o texto"></label></div>
-    <div class="chips" id="gparties" aria-label="Partidos visibles">${nombresPartidos().map((p) => `<button type="button" class="tag plain gp" style="--c:${color(p)}" data-act="gparty" data-v="${esc(p)}" aria-pressed="${!state.gHide.has(p)}" title="Mostrar u ocultar">${esc(p)}</button>`).join('')}${rel ? `<span class="muted" style="font-size:13px;align-self:center;margin-left:8px">${nRel > mx ? `Se muestran ${mx} de ${nRel} relaciones` : `${nRel} relaciones`}</span>` : ''}</div>
+    <div class="chips" id="gparties" aria-label="Partidos visibles">${nombresPartidos().map((p) => `<button type="button" class="tag plain gp" style="--c:${color(p)}" data-act="gparty" data-v="${esc(p)}" aria-pressed="${!state.gHide.has(p)}" title="Mostrar u ocultar">${esc(labelParty(p))}</button>`).join('')}${rel ? `<span class="muted" style="font-size:13px;align-self:center;margin-left:8px">${nRel > mx ? `Se muestran ${mx} de ${nRel} relaciones` : `${nRel} relaciones`}</span>` : ''}</div>
     <section class="card" style="padding:0;overflow:hidden"><div class="gwrap"><div id="cy" role="img" aria-label="Grafo del tema ${esc(state.tema)}"></div>
       <div class="gtools"><button type="button" class="btn sm" data-act="cyzoom" data-v="in" aria-label="Acercar">+</button><button type="button" class="btn sm" data-act="cyzoom" data-v="out" aria-label="Alejar">−</button><button type="button" class="btn sm" data-act="cyzoom" data-v="fit">Ajustar</button></div>
       <div id="cytip" class="cytip" hidden></div></div>
@@ -342,7 +345,7 @@ function comparar() {
   return page(`
     ${crumb('<span>Comparar</span>')}
     ${head('Comparar dos partidos', 'Elige dos partidos y un tema. Los resultados se muestran siempre con los dos partidos en columnas paralelas.')}
-    <div class="card toolbar"><label>Partido A${select('a', a, nombresPartidos())}</label><button type="button" class="btn sm" data-act="cmpswap" aria-label="Intercambiar partidos" title="Intercambiar">⇄</button><label>Partido B${select('b', b, nombresPartidos())}</label></div>
+    <div class="card toolbar"><label>Partido A${selectKV('a', a, opcionesPartidos())}</label><button type="button" class="btn sm" data-act="cmpswap" aria-label="Intercambiar partidos" title="Intercambiar">⇄</button><label>Partido B${selectKV('b', b, opcionesPartidos())}</label></div>
     ${a === b ? `<div class="callout">${info}<span>Elige dos partidos distintos.</span></div>` : ''}
     <div class="cmplayout">
       <nav class="temalist" aria-label="Temas"><div class="tlh"><span>Tema</span><span class="tlc"><span title="Coinciden">Coinc.</span><span title="Se oponen">Opon.</span></span></div>${orden.map((x) => `<button type="button" class="tl${x === t ? ' on' : ''}" data-act="cmptema" data-v="${esc(x)}"><span class="tln">${esc(x)}</span><span class="tlc"><span class="co">${res[x].co.length}</span><span>${res[x].op.length}</span></span></button>`).join('')}</nav>
@@ -410,8 +413,8 @@ function similitud() {
   const pos = mds(P, S.sim), VW = 560, VH = 340, m = 60;
   const xy = (i) => [m + pos[i][0] * (VW - 2 * m), m + pos[i][1] * (VH - 2 * m)];
   const lineas = pares.slice(0, 5).map(([x, y, s]) => { const [x1, y1] = xy(P.indexOf(x)), [x2, y2] = xy(P.indexOf(y)); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--accent)" stroke-opacity="${(0.15 + 0.6 * s).toFixed(2)}" stroke-width="${(1 + 4 * s).toFixed(1)}"/><text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 4}" text-anchor="middle" class="svgt muted">${pct(s)}%</text>`; }).join('');
-  const puntos = P.map((p, i) => { const [x, y] = xy(i); return `<g><circle cx="${x}" cy="${y}" r="${8 + 10 * Math.sqrt(S.n[p] / Math.max(...Object.values(S.n)))}" fill="${color(p)}" stroke="var(--bg)" stroke-width="3"/><text x="${x}" y="${y + 34}" text-anchor="middle" class="svgt">${esc(p)}</text></g>`; }).join('');
-  const matriz = `<div class="tablewrap"><table class="simtab"><thead><tr><th></th>${P.map((p) => `<th class="num">${esc(p)}</th>`).join('')}</tr></thead><tbody>${P.map((x) => `<tr><td>${tagParty(x)}</td>${P.map((y) => x === y ? '<td class="num muted">—</td>' : `<td class="num"><button type="button" class="cell${(x === a && y === b) || (x === b && y === a) ? ' on' : ''}" style="background:rgba(217,72,15,${(0.05 + 0.5 * S.sim[x][y]).toFixed(2)})" data-act="par" data-p="${esc(x)}" data-v="${esc(y)}">${pct(S.sim[x][y])}%</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const puntos = P.map((p, i) => { const [x, y] = xy(i); return `<g><circle cx="${x}" cy="${y}" r="${8 + 10 * Math.sqrt(S.n[p] / Math.max(...Object.values(S.n)))}" fill="${color(p)}" stroke="var(--bg)" stroke-width="3"/><text x="${x}" y="${y + 34}" text-anchor="middle" class="svgt">${esc(labelParty(p))}</text></g>`; }).join('');
+  const matriz = `<div class="tablewrap"><table class="simtab"><thead><tr><th></th>${P.map((p) => `<th class="num">${esc(labelParty(p))}</th>`).join('')}</tr></thead><tbody>${P.map((x) => `<tr><td>${tagParty(x)}</td>${P.map((y) => x === y ? '<td class="num muted">—</td>' : `<td class="num"><button type="button" class="cell${(x === a && y === b) || (x === b && y === a) ? ' on' : ''}" style="background:rgba(217,72,15,${(0.05 + 0.5 * S.sim[x][y]).toFixed(2)})" data-act="par" data-p="${esc(x)}" data-v="${esc(y)}">${pct(S.sim[x][y])}%</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const temas = nombresTemas(), sims = temas.map((t) => ({ t, s: similitud_scope(t).sim[a][b] }));
   const maxS = Math.max(...sims.map((x) => x.s), 0.01);
   const barras = sims.slice().sort((x, y) => y.s - x.s).map((x) => `<button type="button" class="bar${state.simTema === x.t ? ' on' : ''}" data-act="simtema" data-v="${esc(x.t)}"><span class="bl">${esc(x.t)}</span><span class="bt"><i style="width:${(100 * x.s / maxS).toFixed(0)}%"></i></span><span class="bv">${pct(x.s)}%</span></button>`).join('');
@@ -445,8 +448,8 @@ function puntos() {
   const n = Math.min(lista.length, state.pmas);
   return page(`
     ${crumb('<span>Puntos por partido</span>')}
-    ${head(`${dot(p)} ${esc(p)}`, 'Todas las propuestas del partido, una a una. Cada una abre el programa original en el lateral con el párrafo subrayado.')}
-    <div class="tabs" role="tablist" aria-label="Partidos">${nombresPartidos().map((x) => `<button type="button" class="tab" role="tab" aria-selected="${x === p}" data-act="ptab" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+    ${head(`${dot(p)} ${esc(labelParty(p))}`, 'Todas las propuestas del partido, una a una. Cada una abre el programa original en el lateral con el párrafo subrayado.')}
+    <div class="tabs" role="tablist" aria-label="Partidos">${nombresPartidos().map((x) => `<button type="button" class="tab" role="tab" aria-selected="${x === p}" data-act="ptab" data-v="${esc(x)}">${esc(labelParty(x))}</button>`).join('')}</div>
     <div class="card toolbar"><label>Tema${select('ptema', state.ptema, nombresTemas(), 'Todos')}</label><label style="flex:1;min-width:200px">Filtrar<input id="pq" type="search" autocomplete="off" placeholder="Palabra o concepto" value="${esc(state.pq)}" style="height:36px;font-size:14px;padding:0 12px"></label><span class="muted" style="font-size:13px;align-self:center">${lista.length} propuestas</span></div>
     <section class="card" id="plist">${lista.length ? `<div class="rows">${lista.slice(0, n).map((x) => fila(x, `<span>${esc(x.tema)}</span>`, false)).join('')}</div>${lista.length > n ? `<p class="more"><button type="button" class="btn" data-act="pmas">Mostrar ${Math.min(PASO, lista.length - n)} más</button></p>` : ''}` : '<p class="empty">No hay propuestas con estos filtros.</p>'}</section>`);
 }
