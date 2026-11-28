@@ -8,7 +8,7 @@ const PAGE = 5, PASO = 30, MAX_RES = 50, MAX_REL = 90, K_CONC = 20;
 
 const state = {
   data: null, byId: {}, tema: null, a: null, b: null, gmodo: 'conceptos', gtipo: 'todas',
-  abiertos: new Set(), ptab: null, ptema: '', pq: '', pmas: PASO,
+  cmpTema: null, cmpTab: 'comunes', cmpOpen: new Set(), cmpMas: 12, ptab: null, ptema: '', pq: '', pmas: PASO,
   simTema: '*', simA: null, simB: null,
 };
 const $ = (s) => document.querySelector(s);
@@ -288,42 +288,66 @@ function montarRelaciones() {
    ===================================================================== */
 function resumenPar(a, b, t) {
   const ca = conceptos(t)[a], cb = conceptos(t)[b];
-  const comunes = [...ca].filter(([k]) => cb.has(k)).map(([k, c]) => ({ nombre: c.nombre, na: c.n, nb: cb.get(k).n })).sort((x, y) => Math.min(y.na, y.nb) - Math.min(x.na, x.nb));
-  const soloA = [...ca].filter(([k]) => !cb.has(k)).map(([, c]) => ({ nombre: c.nombre, n: c.n })).sort((x, y) => y.n - x.n);
-  const soloB = [...cb].filter(([k]) => !ca.has(k)).map(([, c]) => ({ nombre: c.nombre, n: c.n })).sort((x, y) => y.n - x.n);
+  const comunes = [...ca].filter(([k]) => cb.has(k)).map(([k, c]) => ({ k, nombre: c.nombre, na: c.n, nb: cb.get(k).n, idsA: c.ids, idsB: cb.get(k).ids }))
+    .sort((x, y) => Math.min(y.na, y.nb) - Math.min(x.na, x.nb) || (y.na + y.nb) - (x.na + x.nb));
+  const solo = (m, o) => [...m].filter(([k]) => !o.has(k)).map(([k, c]) => ({ k, nombre: c.nombre, n: c.n, ids: c.ids })).sort((x, y) => y.n - x.n);
   const rels = debatesEn(t).filter((x) => { const s = state.byId[x.source]?.partido, g = state.byId[x.target]?.partido; return (s === a && g === b) || (s === b && g === a); });
-  return { comunes, soloA, soloB, co: rels.filter(esCo), op: rels.filter((x) => !esCo(x)), na: propsDe(t).filter((p) => p.partido === a).length, nb: propsDe(t).filter((p) => p.partido === b).length };
+  return { comunes, soloA: solo(ca, cb), soloB: solo(cb, ca), co: rels.filter(esCo), op: rels.filter((x) => !esCo(x)), na: propsDe(t).filter((p) => p.partido === a).length, nb: propsDe(t).filter((p) => p.partido === b).length };
 }
-function tarjetaRel(x) {
-  const s = state.byId[x.source], g = state.byId[x.target], motivo = x.motivo_revision || x.motivo;
-  return `<div class="rel"><div class="top">${tagRel(x)}${auto(x)}</div><div class="pair"><a href="${url(s.id)}"><small>${tagParty(s.partido)}</small>${esc(s.texto)}</a><a href="${url(g.id)}"><small>${tagParty(g.partido)}</small>${esc(g.texto)}</a></div>${motivo ? `<p class="why"><b>Por qué:</b> ${esc(motivo)}</p>` : ''}</div>`;
+const ladoRel = (x, a) => { const s = state.byId[x.source], g = state.byId[x.target]; return s.partido === a ? [s, g] : [g, s]; };
+const PASO_CMP = 12, VER_CMP = 5;
+const botonPdf = (id) => `<button type="button" class="btn sm" data-act="pdf" data-v="${esc(id)}">${icoDoc} Ver en el programa</button>`;
+function listaProps(ids, partido, concepto) {
+  const vis = ids.slice(0, VER_CMP).map((id) => fila(state.byId[id], '', false)).join('');
+  const resto = ids.length - VER_CMP;
+  return vis + (resto > 0 ? `<p class="more" style="margin-top:8px"><button type="button" class="btn sm" data-act="ent" data-p="${esc(partido)}" data-v="${esc(concepto)}">Ver las ${ids.length} en Puntos por partido</button></p>` : '');
 }
 function comparar() {
   const { a, b } = state, temas = nombresTemas();
-  const filas = temas.map((t) => ({ t, ...resumenPar(a, b, t) })).sort((x, y) => (y.co.length + y.op.length) - (x.co.length + x.op.length) || (y.na + y.nb) - (x.na + x.nb));
-  const totCo = filas.reduce((s, f) => s + f.co.length, 0), totOp = filas.reduce((s, f) => s + f.op.length, 0);
-  const cuerpo = (f) => {
-    const lista = (arr, vacio) => (arr.length ? chips(arr.slice(0, 10).map((c) => `${c.nombre} (${c.n ?? c.na + '/' + c.nb})`)) : `<p class="empty" style="padding:0">${vacio}</p>`);
-    const mas = (arr, k) => (arr.length > PAGE && !state.abiertos.has(f.t + k) ? `<p class="more"><button type="button" class="btn" data-act="masrel" data-v="${esc(f.t + k)}">Ver las ${arr.length}</button></p>` : '');
-    const verRels = (arr, k) => (state.abiertos.has(f.t + k) ? arr : arr.slice(0, PAGE));
-    return `<div class="foldbody cmpbody">
-      <div><h3>En común</h3><p class="lead" style="margin-bottom:8px">Conceptos que tratan los dos (propuestas de ${esc(a)}/${esc(b)}):</p>${lista(f.comunes, 'No comparten conceptos en este tema.')}
-        <div class="rels" style="margin-top:14px">${verRels(f.co, 'co').map(tarjetaRel).join('') || '<p class="empty" style="padding:0">No hay coincidencias detectadas entre sus propuestas.</p>'}</div>${mas(f.co, 'co')}</div>
-      <div><h3>Dicen lo contrario</h3><div class="rels">${verRels(f.op, 'op').map(tarjetaRel).join('') || '<p class="empty" style="padding:0">No se han detectado oposiciones (el análisis automático detecta pocas).</p>'}</div>${mas(f.op, 'op')}
-        <h3 style="margin-top:18px">Solo ${esc(a)}</h3>${lista(f.soloA, 'Nada exclusivo.')}<h3 style="margin-top:14px">Solo ${esc(b)}</h3>${lista(f.soloB, 'Nada exclusivo.')}</div>
-      <div class="cmpacts"><button type="button" class="btn" data-act="verpuntos" data-p="${esc(a)}" data-v="${esc(f.t)}">Ver propuestas de ${esc(a)} en ${esc(f.t)}</button><button type="button" class="btn" data-act="verpuntos" data-p="${esc(b)}" data-v="${esc(f.t)}">Ver propuestas de ${esc(b)} en ${esc(f.t)}</button></div></div>`;
+  const res = Object.fromEntries(temas.map((t) => [t, resumenPar(a, b, t)]));
+  const orden = temas.slice().sort((x, y) => (res[y].co.length + res[y].op.length) - (res[x].co.length + res[x].op.length) || (res[y].na + res[y].nb) - (res[x].na + res[x].nb));
+  if (!state.cmpTema || !temas.includes(state.cmpTema)) state.cmpTema = orden[0];
+  const t = state.cmpTema, R = res[t], tab = state.cmpTab;
+  const tagA = tagParty(a), tagB = tagParty(b);
+  const pestanas = [['comunes', 'Conceptos en común', R.comunes.length], ['co', 'Coinciden', R.co.length], ['op', 'Se oponen', R.op.length], ['excl', 'Solo uno de los dos', R.soloA.length + R.soloB.length]];
+  const mas = (total, mostrados) => (total > mostrados ? `<p class="more"><button type="button" class="btn" data-act="cmpmas">Mostrar ${Math.min(PASO_CMP, total - mostrados)} más</button></p>` : '');
+  const filaConcepto = (c, clave, ncols) => {
+    const abierto = state.cmpOpen.has(clave);
+    return `<div class="cc"><button type="button" class="cchead${ncols === 2 ? '' : ' uno'}" aria-expanded="${abierto}" data-act="cmpconc" data-v="${esc(clave)}">${chev}<span class="ccn">${esc(c.nombre)}</span>${ncols === 2 ? `<span class="ccv">${c.na}</span><span class="ccv">${c.nb}</span>` : `<span class="ccv">${c.n}</span>`}</button>${abierto ? (ncols === 2
+      ? `<div class="ccbody dos"><div><p class="colp">${tagA}</p>${listaProps(c.idsA, a, c.nombre)}</div><div><p class="colp">${tagB}</p>${listaProps(c.idsB, b, c.nombre)}</div></div>`
+      : `<div class="ccbody">${listaProps(c.ids, c.partido, c.nombre)}</div>`) : ''}</div>`;
   };
+  let cuerpo = '';
+  if (tab === 'comunes') {
+    const n = Math.min(R.comunes.length, state.cmpMas);
+    cuerpo = R.comunes.length
+      ? `<p class="lead" style="margin-bottom:12px">Conceptos que tratan los dos partidos en este tema. Los números son sus propuestas; pulsa un concepto para leerlas lado a lado.</p><div class="cchdr"><span></span><span>Concepto</span><span class="ccv">${tagA}</span><span class="ccv">${tagB}</span></div>${R.comunes.slice(0, n).map((c) => filaConcepto(c, 'c:' + c.k, 2)).join('')}${mas(R.comunes.length, n)}`
+      : '<p class="empty">No comparten conceptos en este tema.</p>';
+  } else if (tab === 'co' || tab === 'op') {
+    const arr = tab === 'co' ? R.co : R.op, n = Math.min(arr.length, state.cmpMas);
+    cuerpo = arr.length
+      ? `<p class="lead" style="margin-bottom:12px">${tab === 'co' ? 'Pares de propuestas que persiguen algo parecido.' : 'Pares de propuestas que plantean cosas contrarias.'} Detectados automáticamente, sin revisión humana.</p><div class="pairhdr"><span>${tagA}</span><span>${tagB}</span></div>${arr.slice(0, n).map((x) => {
+        const [p, q] = ladoRel(x, a), motivo = x.motivo_revision || x.motivo;
+        return `<div class="pairrow"><div><a class="pt" href="${url(p.id)}">${esc(p.texto)}</a>${botonPdf(p.id)}</div><div><a class="pt" href="${url(q.id)}">${esc(q.texto)}</a>${botonPdf(q.id)}</div>${motivo ? `<p class="why"><b>Por qué:</b> ${esc(motivo)}</p>` : ''}</div>`;
+      }).join('')}${mas(arr.length, n)}`
+      : `<p class="empty">${tab === 'co' ? 'No se han detectado coincidencias entre las propuestas de estos partidos en este tema.' : 'No se han detectado oposiciones. El análisis automático detecta pocas, así que su ausencia no prueba que no existan.'}</p>`;
+  } else {
+    const col = (p, arr, otro) => `<div><div class="pairhdr" style="grid-template-columns:1fr"><span>${tagParty(p)} <span class="muted">· ${arr.length} conceptos que no aparecen en ${esc(otro)}</span></span></div>${arr.length ? arr.slice(0, state.cmpMas).map((c) => filaConcepto({ ...c, partido: p }, 'x:' + p + ':' + c.k, 1)).join('') + mas(arr.length, Math.min(arr.length, state.cmpMas)) : '<p class="empty">Ninguno.</p>'}</div>`;
+    cuerpo = `<p class="lead" style="margin-bottom:12px">Conceptos que solo trata uno de los dos partidos en este tema.</p><div class="cmpcols">${col(a, R.soloA, b)}${col(b, R.soloB, a)}</div>`;
+  }
   return page(`
     ${crumb('<span>Comparar</span>')}
-    ${head('Comparar dos partidos', 'Elige dos partidos y abre cada tema para ver en qué coinciden y en qué se oponen.')}
-    <div class="card toolbar"><label>Partido A${select('a', a, nombresPartidos())}</label><label>Partido B${select('b', b, nombresPartidos())}</label>
-      <span class="muted" style="font-size:13px;align-self:center">${totCo} posibles coincidencias y ${totOp} posibles oposiciones en total</span></div>
-    ${a === b ? '<div class="callout">' + info + '<span>Elige dos partidos distintos.</span></div>' : ''}
-    <div class="callout">${info}<span>Las oposiciones son pocas porque el análisis automático prioriza pares con vocabulario parecido. Que no aparezca una oposición no significa que no exista.</span></div>
-    <section class="card" style="padding-top:8px;padding-bottom:8px">${filas.map((f) => {
-      const ab = state.abiertos.has('c:' + f.t);
-      return `<div class="fold"><button type="button" class="foldhead" aria-expanded="${ab}" data-act="toggle" data-v="c:${esc(f.t)}">${chev}${esc(f.t)}<span class="resumen"><span class="tag plain">${f.comunes.length} conceptos comunes</span><span class="tag co">${f.co.length} coinciden</span><span class="tag op">${f.op.length} se oponen</span></span></button>${ab ? cuerpo(f) : ''}</div>`;
-    }).join('')}</section>`);
+    ${head('Comparar dos partidos', 'Elige dos partidos y un tema. Los resultados se muestran siempre con los dos partidos en columnas paralelas.')}
+    <div class="card toolbar"><label>Partido A${select('a', a, nombresPartidos())}</label><button type="button" class="btn sm" data-act="cmpswap" aria-label="Intercambiar partidos" title="Intercambiar">⇄</button><label>Partido B${select('b', b, nombresPartidos())}</label></div>
+    ${a === b ? `<div class="callout">${info}<span>Elige dos partidos distintos.</span></div>` : ''}
+    <div class="cmplayout">
+      <nav class="temalist" aria-label="Temas"><div class="tlh"><span>Tema</span><span class="tlc"><span title="Coinciden">Coinc.</span><span title="Se oponen">Opon.</span></span></div>${orden.map((x) => `<button type="button" class="tl${x === t ? ' on' : ''}" data-act="cmptema" data-v="${esc(x)}"><span class="tln">${esc(x)}</span><span class="tlc"><span class="co">${res[x].co.length}</span><span>${res[x].op.length}</span></span></button>`).join('')}</nav>
+      <section class="cmpmain" aria-label="Resultados de ${esc(t)}">
+        <div class="head"><h2 style="font-size:20px">${esc(t)}</h2><p class="lead">${tagA} ${R.na} propuestas · ${tagB} ${R.nb} propuestas · <button type="button" class="tag plain" data-act="verpuntos" data-p="${esc(a)}" data-v="${esc(t)}">Ver las de ${esc(a)}</button> <button type="button" class="tag plain" data-act="verpuntos" data-p="${esc(b)}" data-v="${esc(t)}">Ver las de ${esc(b)}</button></p></div>
+        <div class="tabs" role="tablist" aria-label="Qué comparar">${pestanas.map(([v, l, n]) => `<button type="button" class="tab" role="tab" aria-selected="${v === tab}" data-act="cmptab" data-v="${v}">${l} <span class="muted">${n}</span></button>`).join('')}</div>
+        <div class="cmpbody2">${cuerpo}</div>
+      </section>
+    </div>`);
 }
 
 /* =====================================================================
@@ -552,8 +576,11 @@ document.addEventListener('click', (e) => {
     case 'ent': state.ptab = el.dataset.p || state.ptab; state.ptema = ''; state.pq = v; state.pmas = PASO; location.hash = '#/puntos'; if (route().r === 'puntos') render(); return;
     case 'ptab': state.ptab = v; state.pmas = PASO; break;
     case 'pmas': state.pmas += PASO; break;
-    case 'toggle': state.abiertos.has(v) ? state.abiertos.delete(v) : state.abiertos.add(v); break;
-    case 'masrel': state.abiertos.add(v); break;
+    case 'cmptema': state.cmpTema = v; state.cmpOpen = new Set(); state.cmpMas = PASO_CMP; break;
+    case 'cmptab': state.cmpTab = v; state.cmpMas = PASO_CMP; break;
+    case 'cmpconc': state.cmpOpen.has(v) ? state.cmpOpen.delete(v) : state.cmpOpen.add(v); break;
+    case 'cmpmas': state.cmpMas += PASO_CMP; break;
+    case 'cmpswap': [state.a, state.b] = [state.b, state.a]; state.cmpOpen = new Set(); break;
     case 'par': state.simA = el.dataset.p; state.simB = v; break;
     case 'simtema': state.simTema = v; break;
   }
@@ -564,6 +591,7 @@ document.addEventListener('change', (e) => {
   if (!k) return;
   state[k] = e.target.value;
   if (k === 'ptema') state.pmas = PASO;
+  if (k === 'a' || k === 'b') { state.cmpOpen = new Set(); state.cmpMas = PASO_CMP; }
   if (k === 'simTema') { state.simA = null; }
   render();
 });
